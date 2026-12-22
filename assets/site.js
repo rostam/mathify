@@ -8,9 +8,10 @@
     a.classList.add('done');
     a.insertAdjacentHTML('beforeend', '<span class="skip">(finished)</span>');
   }
-  const resume = document.querySelector('[data-resume]');
-  const next = links.find(a => !done.includes(a.dataset.lesson));
-  if (resume && done.length && next) { resume.href = next.href; resume.textContent = 'Continue with lesson ' + next.querySelector('.n').textContent; }
+  for (const a of document.querySelectorAll('[data-resume]')) {
+    const all = a.dataset.resume.split(' '), i = all.findIndex(s => !done.includes(s));
+    if (i > 0) { a.href = all[i] + '.html'; a.textContent = 'Continue with lesson ' + (i + 1); }
+  }
   document.querySelector('[data-finish]')?.addEventListener('click', () => {
     const s = document.querySelector('main').dataset.slug;
     if (!done.includes(s)) { done.push(s); save(); }

@@ -1,14 +1,17 @@
 # Mathify
 
-The great theorems of algebraic geometry, explained in 36 short lessons for people who are not mathematicians.
+Two courses for people who are not mathematicians, from first ideas to current research:
+
+- **Algebraic geometry**, 36 lessons
+- **Algebraic topology**, 35 lessons, including homotopy and homology
 
 **Read it here: https://rostam.github.io/mathify/**
 
-Each lesson has a plain-language story, a figure to play with, the theorem, the idea of why it is true, and a short check. Blue always means an equation and pink always means a shape.
+Each lesson has a plain-language story, a figure to play with, the theorem, the idea of why it is true, and a short check. Blue always means algebra and pink always means a shape.
 
 ## Editing
 
-Lessons are text files in `lessons/`. After changing one, rebuild with Node (nothing to install) and commit the result:
+Lessons are text files in `lessons/geometry/` and `lessons/topology/`. After changing one, rebuild with Node (nothing to install) and commit the result:
 
 ```sh
 node build.mjs                        # writes the site to docs/
@@ -22,7 +25,7 @@ GitHub Pages serves the `docs/` folder. Do not edit it by hand, since each build
 | `$x^2 + y_1$` | maths |
 | `{g:circle}`, `{a:degree}` | pink for shapes, blue for algebra |
 | `::: theorem Name` ... `:::` | the highlighted theorem box |
-| `::: demo name` ... `:::` | a figure from `assets/demos.js`, with its caption |
+| `::: demo name` ... `:::` | a figure from `assets/demos.js` or `assets/topology.js`, with its caption |
 | `::: precise`, `::: quiz`, `::: recap` | formal statement, questions, summary |
 
 The fonts, Familjen Grotesk and Literata, are used under the SIL Open Font License.

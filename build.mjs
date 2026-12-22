@@ -1,6 +1,12 @@
-// Turns lessons/*.md into a static site in docs/. No dependencies: `node build.mjs`
+// Turns lessons/<course>/*.md into a static site in docs/. No dependencies: `node build.mjs`
 import fs from 'node:fs';
-const PARTS = [
+const COURSES = [
+  { id: 'geometry', prefix: '', home: 'algebraic-geometry.html', gloss: 'glossary.html', name: 'Algebraic geometry',
+    head: 'Every equation is hiding a shape', lead: 'Learn the great theorems of algebraic geometry in N short lessons. You need no background beyond knowing what $x$ stands for.',
+    pitch: 'Equations draw shapes, and shapes explain equations. Start with a circle and end with Fermat’s Last Theorem and mirror symmetry.',
+    art: 'data-surface', cap: 'This surface comes from one equation. Exactly 27 straight lines lie on it, and [lesson 20](20-twenty-seven-lines.html) explains why. Drag to turn it.',
+    key: '**{a:Blue is always an equation.}** **{g:Pink is always a shape.}** The whole subject is a dictionary between the two, and the colours stay the same in every lesson.',
+    parts: [
   ['Shapes from equations', 'What the subject is about, starting from a circle.'],
   ['Counting where shapes meet', 'Repairing the rules until the count always comes out right.'],
   ['The dictionary', 'Translating between equations and shapes, in both directions.'],
@@ -8,6 +14,19 @@ const PARTS = [
   ['The famous summits', 'Celebrated theorems, now within reach.'],
   ['Modern tools', 'How today’s geometers glue, cover and collect shapes.'],
   ['The living frontier', 'Recent breakthroughs, and what nobody knows yet.'],
+] },
+  { id: 'topology', prefix: 'topology-', home: 'algebraic-topology.html', gloss: 'topology-glossary.html', name: 'Algebraic topology',
+    head: 'What survives when you stretch', lead: 'Learn the great theorems of algebraic topology in N short lessons, from rubber shapes to homology, homotopy and beyond. No background needed.',
+    pitch: 'Bend a shape, stretch it, squash it. Something always stays the same, and algebra can catch it. Start with seven bridges and end with exotic spheres.',
+    art: 'data-hopf', cap: 'Every circle here is linked with every other. This is the Hopf fibration, and [lesson 25](topology-25-hopf-fibration.html) explains it. Drag to turn it.',
+    key: '**{g:Pink is always a shape.}** **{a:Blue is always algebra}**: the numbers and groups that describe it. Topology turns the first into the second, and the colours stay the same in every lesson.',
+    parts: [
+      ['Rubber shapes', 'What stays the same when everything may be stretched.'],
+      ['Homotopy: the language of loops', 'Learning about a shape by walking round it.'],
+      ['Homology: counting holes', 'Turning holes of every size into numbers.'],
+      ['Higher homotopy', 'Wrapping spheres around spheres.'],
+      ['The living frontier', 'Modern theories, real data, and what nobody knows yet.'],
+    ] },
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const math = s => '<span class="m">' + esc(s)
@@ -61,47 +80,56 @@ function parse(file) {
   const [, head, src] = fs.readFileSync(file, 'utf8').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   return { ...Object.fromEntries(head.split('\n').map(l => [l.slice(0, l.indexOf(':')), l.slice(l.indexOf(':') + 1).trim()])), src };
 }
-const lessons = fs.readdirSync('lessons').filter(f => /^\d.*\.md$/.test(f)).sort().map((f, i) =>
-  ({ ...parse('lessons/' + f), n: i + 1, slug: f.replace('.md', '') }));
-const page = ({ title, desc, main, cls = '', scripts = '' }) => `<!doctype html>
+for (const c of COURSES) c.lessons = fs.readdirSync('lessons/' + c.id).filter(f => /^\d.*\.md$/.test(f)).sort().map((f, i) =>
+  ({ ...parse(`lessons/${c.id}/${f}`), n: i + 1, slug: c.prefix + f.replace('.md', '') }));
+const page = ({ title, desc, main, cls = '', scripts = '', course }) => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
 <body class="${cls}"><a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="index.html#lessons">Lessons</a><a href="glossary.html">Glossary</a></nav></header>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site">${course
+  ? `<a href="${course.home}">${course.name}</a><a href="${course.gloss}">Glossary</a>` : COURSES.map(c => `<a href="${c.home}">${c.name}</a>`).join('')}</nav></header>
 ${main}
 <script src="assets/site.js" defer></script>${scripts}</body></html>`;
-const list = (cur, brief) => PARTS.map(([name, blurb], p) => `<section class="part"><div><h${brief ? 2 : 3}>${name}</h${brief ? 2 : 3}>${brief ? '' : `<p>${blurb}</p>`}</div>
-<ol>${lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.n}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.n}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
+const list = (c, cur, brief) => c.parts.map(([name, blurb], p) => `<section class="part"><div><h${brief ? 2 : 3}>${name}</h${brief ? 2 : 3}>${brief ? '' : `<p>${blurb}</p>`}</div>
+<ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.n}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.n}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
+const js = f => `<script src="assets/${f}.js" defer></script>`;
+const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
 
 fs.rmSync('docs', { recursive: true, force: true });
 fs.cpSync('assets', 'docs/assets', { recursive: true });
 fs.writeFileSync('docs/.nojekyll', '');
-const surface = '<script src="assets/surface.js" defer></script>';
 fs.writeFileSync('docs/index.html', page({
-  title: 'Mathify: algebraic geometry in plain language', cls: 'home', scripts: surface,
-  desc: 'A free course on the great theorems of algebraic geometry for people who are not mathematicians.',
-  main: `<main id="main"><section class="hero"><div class="surface" data-surface></div><div class="say">
-<h1>Every equation is hiding a shape</h1>
-<p>Learn the great theorems of algebraic geometry in ${lessons.length} short lessons. You need no background beyond knowing what <span class="m"><i>x</i></span> stands for.</p>
-<p><a class="go" href="${lessons[0].slug}.html" data-resume>Start with lesson 1</a></p></div>
-<p class="cap">This surface comes from one equation. Exactly 27 straight lines lie on it, and <a href="${lessons.find(l => l.src.includes('demo surface')).slug}.html">lesson ${lessons.find(l => l.src.includes('demo surface')).n}</a> explains why. Drag to turn it.</p></section>
-<section class="key"><p><strong class="a">Blue is always an equation.</strong> <strong class="g">Pink is always a shape.</strong> The whole subject is a dictionary between the two, and the colours stay the same in every lesson.</p></section>
-<section id="lessons" class="all"><h2>The lessons</h2><p>Take them in order. Each one uses only what came before it.</p>${list(0, false)}</section></main>` }));
-for (const [i, l] of lessons.entries()) {
-  const prev = lessons[i - 1], next = lessons[i + 1];
-  fs.writeFileSync(`docs/${l.slug}.html`, page({
-    title: `${l.title} | Mathify`, desc: l.blurb, cls: 'lesson',
-    scripts: (l.src.includes('demo surface') ? surface : '') + '<script src="assets/demos.js" defer></script>',
-    main: `<div class="wrap"><nav class="side" aria-label="Lessons">${list(l.n, true)}</nav>
+  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology'),
+  desc: 'Free courses on algebraic geometry and algebraic topology for people who are not mathematicians.',
+  main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Two free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
+<div class="courses">${COURSES.map(c => `<section><div class="surface" ${c.art}></div><h2><a href="${c.home}">${c.name}</a></h2><p>${c.pitch}</p><p class="count">${c.lessons.length} lessons, each with a figure to play with</p><p>${start(c, 'Start with lesson 1')}</p></section>`).join('')}</div>
+<p class="lead">You can take them in either order. If you are unsure, begin with topology: it needs the fewest formulas.</p></main>` }));
+for (const c of COURSES) {
+  const { lessons } = c;
+  fs.writeFileSync('docs/' + c.home, page({
+    title: `${c.name} in plain language | Mathify`, cls: 'home', desc: `A free course on the great theorems of ${c.name.toLowerCase()} for people who are not mathematicians.`,
+    scripts: c.id === 'geometry' ? js('surface') : js('demos') + js('topology'), course: c,
+    main: `<main id="main"><section class="hero"><div class="surface" ${c.art}></div><div class="say">
+<h1>${c.head}</h1><p>${inline(c.lead.replace('N', lessons.length))}</p><p>${start(c, 'Start with lesson 1')}</p></div>
+<p class="cap">${inline(c.cap)}</p></section>
+<section class="key"><p>${inline(c.key)}</p></section>
+<section id="lessons" class="all"><h2>The lessons</h2><p>Take them in order. Each one builds on what came before it.</p>${list(c, 0, false)}</section></main>` }));
+  for (const [i, l] of lessons.entries()) {
+    const prev = lessons[i - 1], next = lessons[i + 1];
+    fs.writeFileSync(`docs/${l.slug}.html`, page({
+      title: `${l.title} | Mathify`, desc: l.blurb, cls: 'lesson', course: c,
+      scripts: (l.src.includes('demo surface') ? js('surface') : '') + js('demos') + (c.id === 'topology' ? js('topology') : ''),
+      main: `<div class="wrap"><nav class="side" aria-label="Lessons">${list(c, l.n, true)}</nav>
 <main id="main" data-slug="${l.slug}"><p class="where">Lesson ${l.n} of ${lessons.length}</p><h1>${esc(l.title)}</h1>
 ${body(l.src)}
-<nav class="step" aria-label="Next and previous">${next ? `<a class="go" href="${next.slug}.html" data-finish>Finish and go to “${esc(next.title)}”</a>` : `<a class="go" href="index.html#lessons" data-finish>Finish the course</a>`}
+<nav class="step" aria-label="Next and previous">${next ? `<a class="go" href="${next.slug}.html" data-finish>Finish and go to “${esc(next.title)}”</a>` : `<a class="go" href="${c.home}#lessons" data-finish>Finish the course</a>`}
 ${prev ? `<a href="${prev.slug}.html">Back to “${esc(prev.title)}”</a>` : ''}</nav></main></div>` }));
+  }
+  const g = parse(`lessons/${c.id}/glossary.md`);
+  const refs = s => s.replace(/\(lesson (\d+)\)/g, (_, n) => `([lesson ${n}](${lessons[n - 1].slug}.html))`);
+  fs.writeFileSync('docs/' + c.gloss, page({ title: `${c.name} glossary | Mathify`, desc: g.blurb, cls: 'gloss', course: c, main:
+    `<main id="main"><h1>${c.name} glossary</h1><p>${inline(g.blurb)}</p><dl>${g.src.trim().split(/\n\s*\n/).map(e => {
+      const [t, ...d] = e.split('\n'); return `<div><dt>${inline(t)}</dt><dd>${inline(refs(d.join(' ')))}</dd></div>`; }).join('')}</dl></main>` }));
+  console.log(`Built ${lessons.length} ${c.id} lessons`);
 }
-const g = parse('lessons/glossary.md');
-const refs = s => s.replace(/\(lesson (\d+)\)/g, (_, n) => `([lesson ${n}](${lessons[n - 1].slug}.html))`);
-fs.writeFileSync('docs/glossary.html', page({ title: 'Glossary | Mathify', desc: g.blurb, cls: 'gloss', main:
-  `<main id="main"><h1>Glossary</h1><p>${inline(g.blurb)}</p><dl>${g.src.trim().split(/\n\s*\n/).map(e => {
-    const [t, ...d] = e.split('\n'); return `<div><dt>${inline(t)}</dt><dd>${inline(refs(d.join(' ')))}</dd></div>`; }).join('')}</dl></main>` }));
-console.log(`Built ${lessons.length} lessons into docs/`);

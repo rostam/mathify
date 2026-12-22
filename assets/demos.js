@@ -469,7 +469,8 @@
       S.say('Free generators needed: <strong>none</strong> for x³ + 1, <strong>one</strong> for x³ − 2, <strong>two</strong> for x³ + 17. The more a curve needs, the faster its line tends to climb.');
     };
   };
-  const start = () => document.querySelectorAll('[data-demo]').forEach(r => { const f = D[r.dataset.demo]; if (!f) return console.error('no demo', r.dataset.demo); f(r); });
-  start();
+  window.Mathify = { C, M, D, fmt, clamp, plural, stage, curve, dot, text, through, slider, pick, button, draggable, orbit, circle3 };
+  // topology.js adds its own figures, so wait until every script has run
+  document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('[data-demo]').forEach(r => { const f = D[r.dataset.demo]; if (!f) return console.error('no demo', r.dataset.demo); f(r); }));
   document.fonts?.load('500 15px Familjen').then(() => stages.forEach(S => S.paint())); // labels need the font
 })();
