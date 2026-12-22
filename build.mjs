@@ -1,7 +1,7 @@
 // Turns lessons/<course>/*.md into a static site in docs/. No dependencies: `node build.mjs`
 import fs from 'node:fs';
 const COURSES = [
-  { id: 'geometry', prefix: '', home: 'algebraic-geometry.html', gloss: 'glossary.html', name: 'Algebraic geometry',
+  { id: 'geometry', prefix: '', home: 'algebraic-geometry.html', gloss: 'glossary.html', open: '36-open-problems.html', name: 'Algebraic geometry',
     head: 'Every equation is hiding a shape', lead: 'Learn the great theorems of algebraic geometry in N short lessons. You need no background beyond knowing what $x$ stands for.',
     pitch: 'Equations draw shapes, and shapes explain equations. Start with a circle and end with Fermat’s Last Theorem and mirror symmetry.',
     art: 'data-surface', cap: 'This surface comes from one equation. Exactly 27 straight lines lie on it, and [lesson 20](20-twenty-seven-lines.html) explains why. Drag to turn it.',
@@ -15,7 +15,7 @@ const COURSES = [
   ['Modern tools', 'How today’s geometers glue, cover and collect shapes.', 'These tools were invented to solve problems that had resisted for centuries. Number theory and physics now use them every day.'],
   ['The living frontier', 'Recent breakthroughs, and what nobody knows yet.', 'This is mathematics in motion, with ideas from physics, prizes still to be won, and results from this very year.'],
 ] },
-  { id: 'topology', prefix: 'topology-', home: 'algebraic-topology.html', gloss: 'topology-glossary.html', name: 'Algebraic topology',
+  { id: 'topology', prefix: 'topology-', home: 'algebraic-topology.html', gloss: 'topology-glossary.html', open: 'topology-35-open-questions.html', name: 'Algebraic topology',
     head: 'What survives when you stretch', lead: 'Learn the great theorems of algebraic topology in N short lessons, from rubber shapes to homology, homotopy and beyond. No background needed.',
     pitch: 'Bend a shape, stretch it, squash it. Something always stays the same, and algebra can catch it. Start with seven bridges and end with exotic spheres.',
     art: 'data-hopf', cap: 'Every circle here is linked with every other. This is the Hopf fibration, and [lesson 25](topology-25-hopf-fibration.html) explains it. Drag to turn it.',
@@ -26,6 +26,19 @@ const COURSES = [
       ['Homology: counting holes', 'Turning holes of every size into numbers.', 'Homology can be computed, so it is the part most used outside mathematics: in data, networks and physics.'],
       ['Higher homotopy', 'Wrapping spheres around spheres.', 'It is the deepest way to compare shapes, and it holds surprises even for the plain sphere. Quantum physics needs it.'],
       ['The living frontier', 'Modern theories, real data, and what nobody knows yet.', 'The two theories join into one. They explain new materials and patient data, and lead to problems that are being solved right now.'],
+    ] },
+  { id: 'differential', prefix: 'differential-', home: 'differential-geometry.html', gloss: 'differential-glossary.html', open: 'differential-35-open-problems.html', name: 'Differential geometry',
+    head: 'How bent is the world?', lead: 'Learn the great theorems of differential geometry in N short lessons, from a bend in the road to curved space and black holes. No background needed.',
+    pitch: 'Measure how things bend, from a path to a pizza slice to the universe. Start with the circle that fits best and end with gravity and hidden dimensions.',
+    art: 'data-bend', cap: 'This surface bends without stretching. An ant living on it would notice nothing, and [lesson 11](differential-11-theorema-egregium.html) explains why. Drag to turn it.',
+    key: '**{g:Pink is always a shape.}** **{a:Blue is always a measurement}**: lengths, angles and curvature. This subject finds out how much the second tells about the first, and the colours stay the same in every lesson.',
+    parts: [
+      ['Bending lines', 'How to measure a bend, and what the bends add up to.', 'One number, curvature, already tells engineers how to build a road. It also gives the first hint that small pieces know about the whole.'],
+      ['Bending surfaces', 'Bowls, saddles, maps and soap films.', 'Here you meet the most surprising theorem in the course: curvature can be felt from the inside. It explains maps, roofs and pizza.'],
+      ['Straight lines on curved surfaces', 'Walking straight ahead where nothing is flat.', 'Triangles and arrows become instruments for measuring a world. The high point joins bending to holes.'],
+      ['Worlds without an outside', 'Geometry in any dimension, with nothing around it.', 'Our universe has no outside that we could look from. This part builds the language for such worlds, and physics speaks it.'],
+      ['Curvature shapes the world', 'What local bending says about the whole.', 'Gravity, the Poincaré conjecture and the notes of a drum all follow from one question: what does curvature force a world to be?'],
+      ['The living frontier', 'Forces, motion, hidden dimensions and open problems.', 'Geometry and physics meet here, and each has solved problems for the other. Some questions were answered this very year.'],
     ] },
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -81,7 +94,7 @@ function parse(file) {
   const [, head, src] = fs.readFileSync(file, 'utf8').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   return { ...Object.fromEntries(head.split('\n').map(l => [l.slice(0, l.indexOf(':')), l.slice(l.indexOf(':') + 1).trim()])), src };
 }
-for (const c of COURSES) c.pages = [[c.prefix + 'theorems.html', 'Theorems'], [c.prefix + 'applications.html', 'Uses'], [c.id === 'geometry' ? '36-open-problems.html' : 'topology-35-open-questions.html', 'Open problems'], [c.gloss, 'Glossary']];
+for (const c of COURSES) c.pages = [[c.prefix + 'theorems.html', 'Theorems'], [c.prefix + 'applications.html', 'Uses'], [c.open, 'Open problems'], [c.gloss, 'Glossary']];
 for (const c of COURSES) c.lessons = fs.readdirSync('lessons/' + c.id).filter(f => /^\d.*\.md$/.test(f)).sort().map((f, i) =>
   ({ ...parse(`lessons/${c.id}/${f}`), n: i + 1, slug: c.prefix + f.replace('.md', '') }));
 // lessons/<course>/extras.md: for each lesson, why it matters and further theorems ("+ Name | statement | what it does")
@@ -112,22 +125,23 @@ ${main}
 const list = (c, cur, brief) => c.parts.map(([name, blurb, why], p) => `<section class="part"><div><h${brief ? 2 : 3}>${name}</h${brief ? 2 : 3}>${brief ? '' : `<p>${blurb}</p><p class="partwhy"><strong>Why it matters.</strong> ${why}</p>`}</div>
 <ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.n}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.n}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
 const js = f => `<script src="assets/${f}.js" defer></script>`;
+const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : ''); // each file builds on the one before
 const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
 
 fs.rmSync('docs', { recursive: true, force: true });
 fs.cpSync('assets', 'docs/assets', { recursive: true });
 fs.writeFileSync('docs/.nojekyll', '');
 fs.writeFileSync('docs/index.html', page({
-  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology'),
-  desc: 'Free courses on algebraic geometry and algebraic topology for people who are not mathematicians.',
-  main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Two free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
+  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature'),
+  desc: 'Free courses on algebraic geometry, algebraic topology and differential geometry for people who are not mathematicians.',
+  main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Three free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
 <div class="courses">${COURSES.map(c => `<section><div class="surface" ${c.art}></div><h2><a href="${c.home}">${c.name}</a></h2><p>${c.pitch}</p><p class="count">${c.lessons.length} lessons, each with a figure to play with</p><p>${start(c, 'Start with lesson 1')}</p></section>`).join('')}</div>
-<p class="lead">You can take them in either order. If you are unsure, begin with topology: it needs the fewest formulas.</p></main>` }));
+<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with differential geometry, which stays closest to everyday things.</p></main>` }));
 for (const c of COURSES) {
   const { lessons } = c;
   fs.writeFileSync('docs/' + c.home, page({
     title: `${c.name} in plain language | Mathify`, cls: 'home', desc: `A free course on the great theorems of ${c.name.toLowerCase()} for people who are not mathematicians.`,
-    scripts: c.id === 'geometry' ? js('surface') : js('demos') + js('topology'), course: c,
+    scripts: c.id === 'geometry' ? js('surface') : figures(c), course: c,
     main: `<main id="main"><section class="hero"><div class="surface" ${c.art}></div><div class="say">
 <h1>${c.head}</h1><p>${inline(c.lead.replace('N', lessons.length))}</p><p>${start(c, 'Start with lesson 1')}</p></div>
 <p class="cap">${inline(c.cap)}</p></section>
@@ -137,7 +151,7 @@ for (const c of COURSES) {
     const prev = lessons[i - 1], next = lessons[i + 1];
     fs.writeFileSync(`docs/${l.slug}.html`, page({
       title: `${l.title} | Mathify`, desc: l.blurb, cls: 'lesson', course: c,
-      scripts: (l.src.includes('demo surface') ? js('surface') : '') + js('demos') + (c.id === 'topology' ? js('topology') : ''),
+      scripts: (l.src.includes('demo surface') ? js('surface') : '') + figures(c),
       main: `<div class="wrap"><nav class="side" aria-label="Lessons">${list(c, l.n, true)}</nav>
 <main id="main" data-slug="${l.slug}"><p class="where">Lesson ${l.n} of ${lessons.length}</p><h1>${esc(l.title)}</h1>
 ${l.part !== prev?.part ? `<p class="opens"><strong>Part ${l.part} starts here: ${c.parts[l.part - 1][0]}.</strong> ${c.parts[l.part - 1][2]}</p>` : ''}
@@ -152,7 +166,7 @@ ${prev ? `<a href="${prev.slug}.html">Back to “${esc(prev.title)}”</a>` : ''
       `<h2>${n}</h2><p>${why}</p><dl>${lessons.filter(l => +l.part === p + 1).map(l => [...l.main, ...l.extra].map(entry(l)).join('')).join('')}</dl>`).join('')}</main>` }));
   const u = parse(`lessons/${c.id}/applications.md`);
   const link = s => s.replace(/\blessons? (\d+(?:(?:, | and )\d+)*)/g, (m, ns) => /geometry\.html/.test(s.slice(Math.max(0, s.indexOf(m) - 160), s.indexOf(m))) ? m : m.replace(/\d+/g, n => `[${n}](${lessons[n - 1].slug}.html)`));
-  fs.writeFileSync('docs/' + c.pages[1][0], page({ title: `${u.title} | Mathify`, desc: u.blurb, cls: 'lesson', course: c, scripts: js('demos') + (c.id === 'topology' ? js('topology') : ''), main:
+  fs.writeFileSync('docs/' + c.pages[1][0], page({ title: `${u.title} | Mathify`, desc: u.blurb, cls: 'lesson', course: c, scripts: figures(c), main:
     `<div class="wrap"><nav class="side" aria-label="Lessons">${list(c, 0, true)}</nav><main id="main"><h1>${u.title}</h1>${body(link(u.src))}<nav class="step"><a class="go" href="${c.home}#lessons">See all the lessons</a></nav></main></div>` }));
   const g = parse(`lessons/${c.id}/glossary.md`);
   const refs = s => s.replace(/\(lesson (\d+)\)/g, (_, n) => `([lesson ${n}](${lessons[n - 1].slug}.html))`);

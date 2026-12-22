@@ -26,6 +26,8 @@
     for (let k = 0; k < n * m; k++) if (!seen[k]) { if (g[k]) { cnt[0]++; fl(k, 1, true); } else if (fl(k, 0, false) > 1) cnt[1]++; } return cnt;
   }
 
+  Object.assign(window.Mathify, { poly, mesh, torus, sphere, lerp, TAU });
+
   /* ---------- part 1 ---------- */
   D.letters = r => {
     const K = { A: 0, R: 0, B: 1, C: 2, S: 2, D: 3, O: 3, T: 4, E: 4, P: 5, X: 6 }, L = Object.keys(K), why = ['one loop with two tails', 'two loops', 'a single line with two ends', 'one loop and nothing else', 'three arms from one point', 'one loop with one tail', 'four arms from one point'];
