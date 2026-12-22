@@ -1,0 +1,28 @@
+# Mathify
+
+The great theorems of algebraic geometry, explained in 23 short lessons for people who are not mathematicians.
+
+**Read it here: https://rostam.github.io/mathify/**
+
+Each lesson has a plain-language story, a figure to play with, the theorem, the idea of why it is true, and a short check. Blue always means an equation and pink always means a shape.
+
+## Editing
+
+Lessons are text files in `lessons/`. After changing one, rebuild with Node (nothing to install) and commit the result:
+
+```sh
+node build.mjs                        # writes the site to docs/
+python3 -m http.server -d docs 8000   # preview at http://localhost:8000
+```
+
+GitHub Pages serves the `docs/` folder. Do not edit it by hand, since each build replaces it.
+
+| In a lesson file | Meaning |
+| --- | --- |
+| `$x^2 + y_1$` | maths |
+| `{g:circle}`, `{a:degree}` | pink for shapes, blue for algebra |
+| `::: theorem Name` ... `:::` | the highlighted theorem box |
+| `::: demo name` ... `:::` | a figure from `assets/demos.js`, with its caption |
+| `::: precise`, `::: quiz`, `::: recap` | formal statement, questions, summary |
+
+The fonts, Familjen Grotesk and Literata, are used under the SIL Open Font License.
