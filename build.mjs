@@ -7,13 +7,13 @@ const COURSES = [
     art: 'data-surface', cap: 'This surface comes from one equation. Exactly 27 straight lines lie on it, and [lesson 20](20-twenty-seven-lines.html) explains why. Drag to turn it.',
     key: '**{a:Blue is always an equation.}** **{g:Pink is always a shape.}** The whole subject is a dictionary between the two, and the colours stay the same in every lesson.',
     parts: [
-  ['Shapes from equations', 'What the subject is about, starting from a circle.'],
-  ['Counting where shapes meet', 'Repairing the rules until the count always comes out right.'],
-  ['The dictionary', 'Translating between equations and shapes, in both directions.'],
-  ['Corners, holes and arithmetic', 'What makes one curve different from another.'],
-  ['The famous summits', 'Celebrated theorems, now within reach.'],
-  ['Modern tools', 'How today’s geometers glue, cover and collect shapes.'],
-  ['The living frontier', 'Recent breakthroughs, and what nobody knows yet.'],
+  ['Shapes from equations', 'What the subject is about, starting from a circle.', 'Everything later rests on one habit: seeing an equation and a shape as the same thing.'],
+  ['Counting where shapes meet', 'Repairing the rules until the count always comes out right.', 'Knowing how many answers to expect is often worth more than one answer. Robots, cameras and codes rely on such counts.'],
+  ['The dictionary', 'Translating between equations and shapes, in both directions.', 'This is where pictures become proofs. Once the dictionary is exact, a computer can work with shapes.'],
+  ['Corners, holes and arithmetic', 'What makes one curve different from another.', 'Two numbers, dimension and genus, decide most of what a curve can do. Secure messages depend on this part too.'],
+  ['The famous summits', 'Celebrated theorems, now within reach.', 'Here the pieces come together, and holes turn out to control fractions. Fermat’s Last Theorem is one of the results.'],
+  ['Modern tools', 'How today’s geometers glue, cover and collect shapes.', 'These tools were invented to solve problems that had resisted for centuries. Number theory and physics now use them every day.'],
+  ['The living frontier', 'Recent breakthroughs, and what nobody knows yet.', 'This is mathematics in motion, with ideas from physics, prizes still to be won, and results from this very year.'],
 ] },
   { id: 'topology', prefix: 'topology-', home: 'algebraic-topology.html', gloss: 'topology-glossary.html', name: 'Algebraic topology',
     head: 'What survives when you stretch', lead: 'Learn the great theorems of algebraic topology in N short lessons, from rubber shapes to homology, homotopy and beyond. No background needed.',
@@ -21,11 +21,11 @@ const COURSES = [
     art: 'data-hopf', cap: 'Every circle here is linked with every other. This is the Hopf fibration, and [lesson 25](topology-25-hopf-fibration.html) explains it. Drag to turn it.',
     key: '**{g:Pink is always a shape.}** **{a:Blue is always algebra}**: the numbers and groups that describe it. Topology turns the first into the second, and the colours stay the same in every lesson.',
     parts: [
-      ['Rubber shapes', 'What stays the same when everything may be stretched.'],
-      ['Homotopy: the language of loops', 'Learning about a shape by walking round it.'],
-      ['Homology: counting holes', 'Turning holes of every size into numbers.'],
-      ['Higher homotopy', 'Wrapping spheres around spheres.'],
-      ['The living frontier', 'Modern theories, real data, and what nobody knows yet.'],
+      ['Rubber shapes', 'What stays the same when everything may be stretched.', 'You learn to ask what really matters about a shape. A single number already sorts all closed surfaces.'],
+      ['Homotopy: the language of loops', 'Learning about a shape by walking round it.', 'Here shapes get an algebra of their own for the first time. It settles questions about knots, coffee and markets.'],
+      ['Homology: counting holes', 'Turning holes of every size into numbers.', 'Homology can be computed, so it is the part most used outside mathematics: in data, networks and physics.'],
+      ['Higher homotopy', 'Wrapping spheres around spheres.', 'It is the deepest way to compare shapes, and it holds surprises even for the plain sphere. Quantum physics needs it.'],
+      ['The living frontier', 'Modern theories, real data, and what nobody knows yet.', 'The two theories join into one. They explain new materials and patient data, and lead to problems that are being solved right now.'],
     ] },
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -63,13 +63,14 @@ function quiz(src) {
       <p class="why" role="status" hidden>${inline(lines.filter(l => l.startsWith('> ')).map(l => l.slice(2)).join(' '))}</p></fieldset>`;
   }).join('\n');
 }
+const anchor = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 function body(src) {
   return src.split(/^(:::[\s\S]*?^:::)$/m).map(p => {
     const m = p.match(/^::: ?(\w+) ?(.*)\n([\s\S]*?):::$/);
     if (!m) return p.trim() ? blocks(p) : '';
     const [, kind, arg, inner] = m;
     if (kind === 'demo') return `<figure class="demo" data-demo="${arg}"><figcaption>${inline(inner.trim())}</figcaption></figure>`;
-    if (kind === 'theorem') return `<section class="theorem"><h2>${inline(arg)}</h2>${blocks(inner)}</section>`;
+    if (kind === 'theorem') return `<section class="theorem" id="${anchor(arg)}"><h2>${inline(arg)}</h2>${blocks(inner)}</section>`;
     if (kind === 'precise') return `<details><summary>How a mathematician would write it</summary>${blocks(inner)}</details>`;
     if (kind === 'recap') return `<section class="recap"><h2>Take away</h2>${blocks(inner)}</section>`;
     if (kind === 'quiz') return `<section class="quiz"><h2>Check yourself</h2>${quiz(inner)}</section>`;
@@ -80,18 +81,35 @@ function parse(file) {
   const [, head, src] = fs.readFileSync(file, 'utf8').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   return { ...Object.fromEntries(head.split('\n').map(l => [l.slice(0, l.indexOf(':')), l.slice(l.indexOf(':') + 1).trim()])), src };
 }
+for (const c of COURSES) c.pages = [[c.prefix + 'theorems.html', 'Theorems'], [c.prefix + 'applications.html', 'Uses'], [c.id === 'geometry' ? '36-open-problems.html' : 'topology-35-open-questions.html', 'Open problems'], [c.gloss, 'Glossary']];
 for (const c of COURSES) c.lessons = fs.readdirSync('lessons/' + c.id).filter(f => /^\d.*\.md$/.test(f)).sort().map((f, i) =>
   ({ ...parse(`lessons/${c.id}/${f}`), n: i + 1, slug: c.prefix + f.replace('.md', '') }));
+// lessons/<course>/extras.md: for each lesson, why it matters and further theorems ("+ Name | statement | what it does")
+for (const c of COURSES) {
+  for (const e of fs.readFileSync(`lessons/${c.id}/extras.md`, 'utf8').split(/^@ /m).slice(1)) {
+    const [n, why, ...rest] = e.trim().split('\n').filter(Boolean), l = c.lessons[n - 1];
+    l.why = why; l.extra = rest.map(r => { const x = r.replace(/^\+ /, '').split(' | '); if (x.length !== 3) throw Error('bad extra: ' + r); return x; });
+  }
+  for (const l of c.lessons) {
+    if (!l.why) throw Error('no "why" for ' + l.slug);
+    l.main = [...l.src.matchAll(/^::: theorem (.*)\n([\s\S]*?)^:::$/gm)].map(m => [m[1], m[2].trim().split('\n\n')[0]]);
+  }
+}
+const lessonBody = l => {
+  const at = l.src.search(/^::: quiz/m), [a, b] = [l.src.slice(0, at), l.src.slice(at)];
+  const more = l.extra.length ? `<section class="also"><h2>Also worth knowing</h2>${l.extra.map(([t, s, u]) => `<div class="fact" id="${anchor(t)}"><h3>${inline(t)}</h3><p>${inline(s)}</p><p class="use">${inline(u)}</p></div>`).join('')}</section>` : '';
+  return `${body(a)}${more}<section class="matters"><h2>Why it matters</h2><p>${inline(l.why)}</p></section>${body(b)}`;
+};
 const page = ({ title, desc, main, cls = '', scripts = '', course }) => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
 <body class="${cls}"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site">${course
-  ? `<a href="${course.home}">${course.name}</a><a href="${course.gloss}">Glossary</a>` : COURSES.map(c => `<a href="${c.home}">${c.name}</a>`).join('')}</nav></header>
+  ? `<a href="${course.home}">${course.name}</a>${course.pages.map(([f, t]) => `<a href="${f}">${t}</a>`).join('')}` : COURSES.map(c => `<a href="${c.home}">${c.name}</a>`).join('')}</nav></header>
 ${main}
 <script src="assets/site.js" defer></script>${scripts}</body></html>`;
-const list = (c, cur, brief) => c.parts.map(([name, blurb], p) => `<section class="part"><div><h${brief ? 2 : 3}>${name}</h${brief ? 2 : 3}>${brief ? '' : `<p>${blurb}</p>`}</div>
+const list = (c, cur, brief) => c.parts.map(([name, blurb, why], p) => `<section class="part"><div><h${brief ? 2 : 3}>${name}</h${brief ? 2 : 3}>${brief ? '' : `<p>${blurb}</p><p class="partwhy"><strong>Why it matters.</strong> ${why}</p>`}</div>
 <ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.n}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.n}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
 const js = f => `<script src="assets/${f}.js" defer></script>`;
 const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
@@ -114,7 +132,7 @@ for (const c of COURSES) {
 <h1>${c.head}</h1><p>${inline(c.lead.replace('N', lessons.length))}</p><p>${start(c, 'Start with lesson 1')}</p></div>
 <p class="cap">${inline(c.cap)}</p></section>
 <section class="key"><p>${inline(c.key)}</p></section>
-<section id="lessons" class="all"><h2>The lessons</h2><p>Take them in order. Each one builds on what came before it.</p>${list(c, 0, false)}</section></main>` }));
+<section id="lessons" class="all"><h2>The lessons</h2><p>Take them in order. Each one builds on what came before it.</p><p>You can also look things up: ${`<a href="${c.pages[0][0]}">all the theorems</a>, <a href="${c.pages[1][0]}">what it is used for</a>, and <a href="${c.pages[2][0]}">what is still open</a>`}.</p>${list(c, 0, false)}</section></main>` }));
   for (const [i, l] of lessons.entries()) {
     const prev = lessons[i - 1], next = lessons[i + 1];
     fs.writeFileSync(`docs/${l.slug}.html`, page({
@@ -122,10 +140,20 @@ for (const c of COURSES) {
       scripts: (l.src.includes('demo surface') ? js('surface') : '') + js('demos') + (c.id === 'topology' ? js('topology') : ''),
       main: `<div class="wrap"><nav class="side" aria-label="Lessons">${list(c, l.n, true)}</nav>
 <main id="main" data-slug="${l.slug}"><p class="where">Lesson ${l.n} of ${lessons.length}</p><h1>${esc(l.title)}</h1>
-${body(l.src)}
+${l.part !== prev?.part ? `<p class="opens"><strong>Part ${l.part} starts here: ${c.parts[l.part - 1][0]}.</strong> ${c.parts[l.part - 1][2]}</p>` : ''}
+${lessonBody(l)}
 <nav class="step" aria-label="Next and previous">${next ? `<a class="go" href="${next.slug}.html" data-finish>Finish and go to “${esc(next.title)}”</a>` : `<a class="go" href="${c.home}#lessons" data-finish>Finish the course</a>`}
 ${prev ? `<a href="${prev.slug}.html">Back to “${esc(prev.title)}”</a>` : ''}</nav></main></div>` }));
   }
+  const entry = l => ([t, s, u]) => `<div><dt><a href="${l.slug}.html#${anchor(t)}">${inline(t)}</a></dt><dd>${inline(s)}${u ? ` <span class="use">${inline(u)}</span>` : ''} <span class="from">Lesson ${l.n}</span></dd></div>`;
+  const total = lessons.reduce((s, l) => s + l.main.length + l.extra.length, 0);
+  fs.writeFileSync('docs/' + c.pages[0][0], page({ title: `Theorems of ${c.name.toLowerCase()} | Mathify`, desc: `The important theorems and lemmas of ${c.name.toLowerCase()} in plain language.`, cls: 'gloss', course: c, main:
+    `<main id="main"><h1>The theorems of ${c.name.toLowerCase()}</h1><p>All ${total} results in the course, in plain words. A <em>lemma</em> is a helper: a small theorem that is proved so that it can be used in larger proofs. Some lemmas end up more famous than the theorems they helped.</p>${c.parts.map(([n, , why], p) =>
+      `<h2>${n}</h2><p>${why}</p><dl>${lessons.filter(l => +l.part === p + 1).map(l => [...l.main, ...l.extra].map(entry(l)).join('')).join('')}</dl>`).join('')}</main>` }));
+  const u = parse(`lessons/${c.id}/applications.md`);
+  const link = s => s.replace(/\blessons? (\d+(?:(?:, | and )\d+)*)/g, (m, ns) => /geometry\.html/.test(s.slice(Math.max(0, s.indexOf(m) - 160), s.indexOf(m))) ? m : m.replace(/\d+/g, n => `[${n}](${lessons[n - 1].slug}.html)`));
+  fs.writeFileSync('docs/' + c.pages[1][0], page({ title: `${u.title} | Mathify`, desc: u.blurb, cls: 'lesson', course: c, scripts: js('demos') + (c.id === 'topology' ? js('topology') : ''), main:
+    `<div class="wrap"><nav class="side" aria-label="Lessons">${list(c, 0, true)}</nav><main id="main"><h1>${u.title}</h1>${body(link(u.src))}<nav class="step"><a class="go" href="${c.home}#lessons">See all the lessons</a></nav></main></div>` }));
   const g = parse(`lessons/${c.id}/glossary.md`);
   const refs = s => s.replace(/\(lesson (\d+)\)/g, (_, n) => `([lesson ${n}](${lessons[n - 1].slug}.html))`);
   fs.writeFileSync('docs/' + c.gloss, page({ title: `${c.name} glossary | Mathify`, desc: g.blurb, cls: 'gloss', course: c, main:

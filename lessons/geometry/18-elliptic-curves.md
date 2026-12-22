@@ -33,7 +33,7 @@ If P and Q have fraction coordinates, so does P + Q. So from a few points you ca
 All the points with {a:fraction coordinates} on an elliptic curve whose equation uses only fractions can be built from a {a:finite starter kit}, using only this addition.
 :::
 
-Nobody knows a method that is guaranteed to find the starter kit for every curve. A related question, the Birch and Swinnerton-Dyer conjecture, carries a prize of one million dollars.
+Mordell's proof does not tell you how to find the starter kit. How large must it be? That is the Birch and Swinnerton-Dyer conjecture, which carries a prize of one million dollars. A proof was announced in December 2026 and is being checked ([lesson 36](36-open-problems.html)).
 
 ## You used one today
 

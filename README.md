@@ -28,4 +28,6 @@ GitHub Pages serves the `docs/` folder. Do not edit it by hand, since each build
 | `::: demo name` ... `:::` | a figure from `assets/demos.js` or `assets/topology.js`, with its caption |
 | `::: precise`, `::: quiz`, `::: recap` | formal statement, questions, summary |
 
+`extras.md` in each folder holds, for every lesson, why it matters and further theorems and lemmas. The build puts them into the lessons and into the list of theorems. `applications.md` is the page on uses. The open problems are in the last lesson of each course and carry a date, so please check them again from time to time.
+
 The fonts, Familjen Grotesk and Literata, are used under the SIL Open Font License.

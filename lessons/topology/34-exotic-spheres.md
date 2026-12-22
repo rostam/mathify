@@ -31,7 +31,7 @@ In every dimension {a:except possibly 4}, there are only {a:finitely many} smoot
 
 ## The strange case of four
 
-Dimension 4 is the exception. Nobody knows whether an exotic 4-sphere exists. And for ordinary four-dimensional *space* the situation is extraordinary. In every other dimension, flat space allows just one kind of calculus. In dimension 4 there are {a:uncountably many}. This was shown in the 1980s, starting from the work of Simon Donaldson and Michael Freedman. Dimension 4, as it happens, is the dimension of space and time together.
+Dimension 4 is the exception. For a long time nobody knew whether an exotic 4-sphere exists. In December 2026 two groups announced that one does. Their proofs have passed checks by computer, and mathematicians are now reading them ([lesson 35](topology-35-open-questions.html)). For ordinary four-dimensional *space* the situation is extraordinary. In every other dimension, flat space allows just one kind of calculus. In dimension 4 there are {a:uncountably many}. This was shown in the 1980s, starting from the work of Simon Donaldson and Michael Freedman. Dimension 4, as it happens, is the dimension of space and time together.
 
 ::: precise
 The group $Θ_n$ of oriented homotopy $n$-spheres up to $h$-cobordism is finite for $n ≠ 4$ in this sense, with $Θ_7 = ℤ/28$. It is an extension of a subgroup of coker $J$ by the cyclic group $bP_{n+1}$.
@@ -43,10 +43,10 @@ What is exotic about an exotic sphere?
 - [x] It is a sphere as rubber, but not smoothly
 > Homology, homotopy and rubber geometry cannot see the difference.
 
-In which dimension is the question of exotic spheres still open?
+Which dimension was the last to resist the question "is there an exotic sphere at all?"
 - [x] 4
 - [ ] 7
-> In dimension 7 the answer is known exactly: 28.
+> In dimension 7 the answer has been known since the 1960s: 28 smooth spheres. How many there are in dimension 4 is not known.
 :::
 
 ::: recap

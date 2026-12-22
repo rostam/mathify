@@ -1,37 +1,50 @@
 ---
-title: What nobody knows
+title: What nobody knows yet
 part: 7
-blurb: Five open problems you can now understand, and where to read more.
+blurb: Open problems, the breakthroughs of 2026, and where to read more.
 ---
-After 35 lessons you have reached the edge of the map. Here are five questions that, as far as this course knows, are still open. A few lessons ago you could not even have read them.
+After 35 lessons you have reached the edge of the map. A few lessons ago you could not even have read these questions.
 
-## 1. Can counting dots tell you how many fraction points there are?
+The edge is moving fast. In 2026 several famous problems got answers, many of them found with the help of artificial intelligence. Some of those answers have been checked by computer but not yet fully read by people. This page gives the state on **22 December 2026**, so look for news before you rely on it.
 
-Mordell's theorem gives each {g:elliptic curve} a finite starter kit (lesson 18). Some of its points can be added to themselves forever without returning. The number of those you need is called the {a:rank}. If it is 0, there are only finitely many fraction points.
+## Still open
 
-How do you find the rank? In the early 1960s Bryan Birch and Peter Swinnerton-Dyer had an early computer count points on many clocks. For each clock they divided the count by $p$, then multiplied all the results together.
+- **The Hodge conjecture** (lesson 32). Which holes are made by polynomials? It carries a prize of a million dollars. It is known for some families, such as certain doughnuts of complex dimension 4, by work of Eyal Markman, but not in general.
+- **Untangling on a clock** (lesson 15). Hironaka's theorem works over the complex numbers. In clock arithmetic it is known up to dimension 3. From dimension 4 on, there is no generally accepted proof.
+- **The Jacobian conjecture in the plane.** Take a rule that moves the points of the plane, made of polynomials. If it never folds or squashes, even close up, can it always be undone by polynomials? With two variables nobody knows. The story with three is told below.
+- **Which cubic shapes have a dial?** A smooth cubic curve has none, and a smooth cubic surface always does. For cubics of dimension 4 a typical one has none, according to a 2025 paper by Ludmil Katzarkov, Maxim Kontsevich, Tony Pantev and Tony Yue Yu. Yet some special ones do, and we still have no complete test for telling which.
+- **Abundance.** The plan for sorting all shapes (lesson 33) has a last step, called the abundance conjecture. It is proved up to dimension 3 and open above.
+- **Why mirrors?** Kontsevich's explanation of mirror symmetry (lesson 34) is proved in many examples, but not in general.
+
+## Answered in 2026
+
+**The Jacobian conjecture in three variables is false.** It was stated in 1939 and believed by many. In July 2026 Levent Alpöge published a rule with three variables, found with an AI model. It never folds or squashes anywhere, yet it sends three different points to the same place. We checked this for ourselves with exact arithmetic, and you could do it by hand:
+
+$$(0, 0, -1/4), (1, -3/2, 13/2), (-1, 3/2, 13/2)$$
+
+All three go to $(-1/4, 0, 0)$.
+
+::: precise
+The map is $F = ((1 + xy)^3z + y^2(1 + xy)(4 + 3xy), y + 3x(1 + xy)^2z + 3xy^2(4 + 3xy), 2x - 3x^2y - x^3z)$. Its Jacobian determinant is the constant $-2$.
+:::
+
+**Nagata's conjecture.** How low can the degree of a curve be if it has to pass several times through many given points? Masayoshi Nagata gave his guess in 1959. A proof by OpenAI was rewritten and examined by the geometer Thomas Eckl in December 2026.
+
+## Announced, and still being read
+
+These proofs were written in a language that a computer can check line by line, and an independent run of those checks at MIT was passed. That is strong evidence. What remains is for people to read them, and to confirm that the computer's version says what we mean.
+
+**Dots on clocks and fraction points.** Mordell's theorem gives each {g:elliptic curve} a finite starter kit (lesson 18). The number of points in it that never return to zero is the {a:rank}. In the early 1960s Bryan Birch and Peter Swinnerton-Dyer had a computer count points on many clocks. For each clock they divided the count by $p$, then multiplied the results.
 
 ::: demo bsd
 Include more and more clocks. Which curve climbs fastest?
 :::
 
-A curve with many fraction points should have slightly more dots on every clock, so its product should grow faster. The figure is a rough guide, since the lines wobble. The exact statement is the **Birch and Swinnerton-Dyer conjecture**, worth a million dollars. It is known in many cases of rank 0 and 1. Beyond that, very little is proved.
+A curve with many fraction points should have slightly more dots on every clock, so its product should grow faster. The figure is a rough guide, since the lines wobble. The exact statement about the rank is the **Birch and Swinnerton-Dyer conjecture**. OpenAI announced a proof on 19 December 2026. The million-dollar prize has not been awarded, and a finer formula in the same conjecture remains open for elliptic curves over the fractions.
 
-## 2. Does every shadow have a shape?
+**Few fraction points on saddle shapes.** Faltings settled it for curves (lesson 22). The **Bombieri–Lang conjecture** says that in every dimension, the {a:fraction points} of a saddle-shaped {g:variety} are confined to a {g:smaller shape} inside it. A proof was announced in December 2026, as part of a larger statement called Vojta's conjecture.
 
-The **Hodge conjecture** from lesson 32. When is a hole of the right type made by polynomials?
-
-## 3. Can singular points always be untangled on a clock?
-
-Hironaka's theorem (lesson 15) works over the complex numbers. In clock arithmetic it is known up to dimension 3. In dimension 4 and above there is no generally accepted proof.
-
-## 4. Do saddle-shaped varieties have few fraction points?
-
-Faltings settled it for curves (lesson 22). The **Bombieri–Lang conjecture** says that in every dimension, the {a:fraction points} of a saddle-shaped {g:variety} are confined to a {g:smaller shape} inside it. For surfaces it is already open in general.
-
-## 5. Can we find all the fraction points?
-
-Faltings says a curve with two or more holes has finitely many. But no known method is guaranteed to list them for every curve, and to *know* that the list is complete.
+**Finding every fraction point.** Faltings' theorem says a list is finite but not when it is complete. The same December work includes statements with explicit limits. Whether they lead to a practical method is not yet clear.
 
 ## What holds it all together
 
@@ -50,7 +63,7 @@ Every question about {g:shapes} is a question about {a:equations}, and the other
 
 In rising order of difficulty:
 
-- *Elliptic Tales* by Avner Ash and Robert Gross. For general readers, and leads up to question 1.
+- *Elliptic Tales* by Avner Ash and Robert Gross. For general readers, and leads up to the Birch and Swinnerton-Dyer conjecture.
 - *Algebraic Geometry: A Problem Solving Approach* by Thomas Garrity and others. Learn by doing, starting with conics.
 - *Ideals, Varieties, and Algorithms* by David Cox, John Little and Donal O'Shea. A friendly first textbook with computers.
 - *Undergraduate Algebraic Geometry* by Miles Reid. Short and lively, and it includes the 27 lines.
@@ -58,17 +71,22 @@ In rising order of difficulty:
 - *The Rising Sea* by Ravi Vakil. The modern theory in full.
 
 ::: quiz
-What would a proof of the Birch and Swinnerton-Dyer conjecture connect?
+What does the Birch and Swinnerton-Dyer conjecture connect?
 - [x] Dots on clocks and the supply of fraction points
 - [ ] Holes and knots
-> Counting in finite worlds would reveal how large the starter kit must be.
+> Counting in finite worlds reveals how large the starter kit must be.
 
-Faltings' theorem says a certain list is finite. What is still missing?
+A computer has checked a proof line by line. What do people still have to confirm?
+- [x] That the statement it checked is the one we care about, and why it is true
+- [ ] Every single line, by hand, before anything can be believed
+> The computer guarantees the steps. It cannot tell you whether the question was put to it correctly, and it does not explain.
+
+What does Faltings' theorem leave out?
 - [ ] A proof that the list exists
 - [x] A sure way to know when the list is complete
 > It is the theme of lesson 4 again: knowing that something is finite is not the same as finding it.
 :::
 
 ::: recap
-The subject is alive. Its open questions use the same ideas you met with a circle and a line.
+The subject is alive and moving fast. Its open questions use the same ideas you met with a circle and a line.
 :::

@@ -321,6 +321,17 @@
       [['P', p], ['Q', q]].forEach(([n, a]) => { dot(S, a.x, a.y, 9, C.alg, '#fff'); text(S, n, S.X(a.x) - 8, S.Y(a.y) - 16, { weight: 700, size: 17, align: 'right' }); });
     };
   };
+  D.arm = r => {
+    const S = stage(r, { half: 5.4, label: 'A robot arm with two rods reaching for a target' }), A = 2.6, B = 1.8, P = [{ x: 2.6, y: 1.6 }], c2 = (x, y, q) => curve(S, (u, v) => (u - x) ** 2 + (v - y) ** 2 - q * q, C.geo, 1.5);
+    draggable(S, P, (p, x, y) => { p.x = clamp(x, -5, 5); p.y = clamp(y, -3.2, 3.2); });
+    const rod = (a, b, col, w) => { const { c } = S; c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); c.moveTo(S.X(a[0]), S.Y(a[1])); c.lineTo(S.X(b[0]), S.Y(b[1])); c.stroke(); };
+    S.draw = () => {
+      const [p] = P, d = Math.hypot(p.x, p.y), t = (A * A - B * B + d * d) / (2 * d), h2 = A * A - t * t; c2(0, 0, A); c2(p.x, p.y, B);
+      if (d > .01 && h2 >= 0) { const h = Math.sqrt(h2), ux = p.x / d, uy = p.y / d; [[-1, '#8D93B8'], [1, C.ink]].forEach(([s, col]) => { const e = [ux * t - uy * h * s, uy * t + ux * h * s]; rod([0, 0], e, col, 7); rod(e, [p.x, p.y], col, 7); dot(S, e[0], e[1], 8); }); }
+      dot(S, 0, 0, 9, C.ink); dot(S, p.x, p.y, 10, C.alg, '#fff'); text(S, 'target', S.X(p.x) + 15, S.Y(p.y) + 5, { weight: 700, size: 16 });
+      const near = Math.min(A + B - d, d - (A - B)); S.say(near < 0 ? (d > A + B ? '<strong>Out of reach.</strong> The circles do not meet, so there is no solution among ordinary numbers.' : '<strong>Too close.</strong> One circle lies inside the other, so there is no solution among ordinary numbers.') : near < .06 ? '<strong>The two solutions have almost merged.</strong> The arm is nearly straight or folded: a singular position.' : 'The elbow can be at either yellow point, so there are <strong>two solutions</strong>.');
+    };
+  };
   D.rr = r => {
     const S = stage(r, { half: 5, grid: false, ratio: .5, label: 'A chart of how many functions are allowed' }), g = slider(S, 'Holes in the surface', 0, 5, 1, 1, v => v), d = slider(S, 'Poles you allow', 0, 12, 1, 4, v => v);
     const lo = (d, g) => Math.max(1, d - g + 1), hi = (d, g) => d > 2 * g - 2 ? d - g + 1 : Math.floor(d / 2) + 1;

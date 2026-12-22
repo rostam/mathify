@@ -27,7 +27,7 @@ The centre line is special. Suppose you have a surface, and a curve drawn on it 
 
 Now turn it round. Suppose something sits on the centre line and is described by fractions. Must it come from shapes drawn by polynomials?
 
-**The Hodge conjecture** says yes. It was stated in 1950 and nobody has proved it. For curves on surfaces it is a theorem, due to Solomon Lefschetz in 1924. In general, there is a prize of one million dollars.
+**The Hodge conjecture** says yes. It was stated in 1950, and there is no proof of the general case. For curves on surfaces it is a theorem, due to Solomon Lefschetz in 1924. In general, there is a prize of one million dollars.
 
 The difficulty is that you must *produce* a shape from a mere shadow of one. No general method is known.
 
