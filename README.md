@@ -1,6 +1,6 @@
 # Mathify
 
-The great theorems of algebraic geometry, explained in 23 short lessons for people who are not mathematicians.
+The great theorems of algebraic geometry, explained in 36 short lessons for people who are not mathematicians.
 
 **Read it here: https://rostam.github.io/mathify/**
 

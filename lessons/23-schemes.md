@@ -39,17 +39,11 @@ This was the language in which the Weil conjectures, Faltings' theorem and Ferma
 For a commutative ring $R$ with 1, the affine scheme $Spec R$ is the set of prime ideals of $R$ with the Zariski topology and its structure sheaf. The functor $Spec$ is an equivalence between the opposite of the category of commutative rings and the category of affine schemes. $Spec$ of the integers has the primes, and one extra "generic" point for the zero ideal.
 :::
 
-## Where you are now
+## Halfway up the mountain
 
-You started with a point asking to be let into a circle. You have since met the central theorems of a subject that takes most mathematicians years to enter. You have the ideas. The full proofs are there when you want them.
+You started with a point asking to be let into a circle. You have now met the central classical theorems of the subject. This is a good place to rest.
 
-To go further, in rising order of difficulty:
-
-- *Elliptic Tales* by Avner Ash and Robert Gross. For general readers.
-- *Algebraic Geometry: A Problem Solving Approach* by Thomas Garrity and others. Learn by doing, starting with conics.
-- *Ideals, Varieties, and Algorithms* by David Cox, John Little and Donal O'Shea. A friendly first textbook with computers.
-- *Undergraduate Algebraic Geometry* by Miles Reid. Short and lively, and it includes the 27 lines.
-- *The Rising Sea* by Ravi Vakil. The modern theory in full.
+If you want to go on, the next lessons are a step harder, but the approach stays the same: an everyday idea, a figure to play with, then the theorem. Part 6 shows the tools that geometers use today. Part 7 visits recent breakthroughs and questions that are still open.
 
 ::: quiz
 Where is the number 15, seen as a function, equal to zero?

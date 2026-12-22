@@ -359,6 +359,116 @@
       S.say(`The points of the shape are primes (pink). Above each prime stands the remainder when ${n.v} is divided by it. ` + (z.length ? `The number ${n.v} <strong>is zero at ${z.join(', ')}</strong>: exactly the primes shown here that divide it.` : `The number ${n.v} is not zero at any prime shown here.`));
     };
   };
+  D.glue = r => {
+    const S = stage(r, { half: 4.4, label: 'Two overlapping pieces of a curve' }), s = slider(S, 'Height of the right-hand piece', -2, 2, .1, 1.2), f = x => Math.sin(x * 1.1) + x / 5;
+    S.draw = () => {
+      const c = S.c, ok = Math.abs(s.v) < 1e-9; c.fillStyle = '#FFF3CF'; c.fillRect(S.X(-1), 0, S.X(1) - S.X(-1), S.H); text(S, 'overlap', S.X(0), 20, { align: 'center', size: 14 });
+      const run = (a, b, h, col, w) => { c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); for (let x = a; x <= b + .001; x += .04) c.lineTo(S.X(x), S.Y(f(x) + h)); c.stroke(); };
+      run(-4, 1, 0, C.alg, 8); run(-1, 4, s.v, ok ? C.alg : '#8294EE', ok ? 8 : 4);
+      S.say(ok ? '<strong>They agree on the whole overlap</strong>, so they glue into one function, and in only one way.' : `On the overlap the two pieces disagree by ${fmt(Math.abs(s.v))}. They cannot be parts of one function.`);
+    };
+  };
+  D.stairs = r => {
+    const S = stage(r, { half: 4.2, grid: false, ratio: .68, cy: .2, label: 'Four staircases joined in a loop' }), h = [2, 1, -1, 1].map((v, i) => slider(S, `Staircase ${i + 1}`, -3, 3, 1, v, x => (x > 0 ? 'up ' : x < 0 ? 'down ' : 'level ') + (x ? Math.abs(x) : ''))), o = orbit(S, .5, .5);
+    S.draw = () => {
+      const P = [[-2, -2], [2, -2], [2, 2], [-2, 2], [-2, -2]], k = .42; let z = 0; o.path(P.map(p => [...p, 0]), C.axis, 2, [6, 5]);
+      h.forEach((s, i) => { const [a, b] = [P[i], P[i + 1]], pts = [], n = 8; for (let j = 0; j < n; j++) for (const [t, u] of [[j, j], [j + 1, j]]) pts.push([a[0] + (b[0] - a[0]) * t / n, a[1] + (b[1] - a[1]) * t / n, (z + s.v * u / (n - 1)) * k]); o.path(pts, C.geo, 5); z += s.v; });
+      const a = o.p([-2, -2, 0]), b = o.p([-2, -2, z * k]); if (z) { o.path([[-2, -2, 0], [-2, -2, z * k]], C.sun, 6); dot(S, b[0], b[1], 8); } dot(S, a[0], a[1], 9, '#fff');
+      S.say(z ? `Each staircase is fine by itself. After one lap you are <strong>${Math.abs(z)} ${z > 0 ? 'above' : 'below'}</strong> where you began (yellow). No choice of floor heights can fix that.` : '<strong>The loop closes.</strong> The total climb is zero, so every corner can be given a height that fits.');
+    };
+  };
+  D.wave = r => {
+    const S = stage(r, { half: 5, grid: false, label: 'A sine wave crossed by a horizontal line' }), z = slider(S, 'Zoom out', 1, 12, .5, 1, v => '×' + v);
+    S.draw = () => {
+      const c = S.c, L = 5 * z.v, k = S.W / 2 / L, y = v => S.H / 2 - v * Math.max(22, S.H * .3 / Math.sqrt(z.v)); c.strokeStyle = C.geo; c.lineWidth = 3; c.beginPath(); for (let p = 0; p <= S.W; p++) c.lineTo(p, y(Math.sin((p - S.W / 2) / k))); c.stroke(); c.beginPath(); c.moveTo(0, y(0)); c.lineTo(S.W, y(0)); c.stroke();
+      const n = Math.floor(L / Math.PI); for (let i = -n; i <= n; i++) { c.beginPath(); c.arc(S.W / 2 + i * Math.PI * k, y(0), z.v > 5 ? 4 : 7, 0, 7); c.fillStyle = C.sun; c.fill(); c.strokeStyle = C.ink; c.lineWidth = 1.5; c.stroke(); }
+      S.say(`Crossings in view: <strong>${2 * n + 1}</strong>. So if a polynomial drew this wave, its degree would be at least ${2 * n + 1}. Zoom out further and that number keeps growing.`);
+    };
+  };
+  D.monodromy = r => {
+    const S = stage(r, { half: 6.4, grid: false, ratio: .5, label: 'A number walking round zero, and its roots moving' }), n = slider(S, 'Which root', 2, 6, 1, 2, v => ['', '', 'square', 'cube', 'fourth', 'fifth', 'sixth'][v]), t = slider(S, 'Laps walked', 0, 6, .05, 0, v => fmt(v, 2)), cols = [C.sun, C.geo, C.alg, '#0E8A6B', '#8A4FD0', '#E77CA6'];
+    S.draw = () => {
+      const c = S.c, N = n.v, R = 2, ring = x => { c.strokeStyle = C.axis; c.lineWidth = 1.5; c.beginPath(); c.arc(S.X(x), S.Y(-.2), R * S.k, 0, 7); c.stroke(); }; ring(-3.2); ring(3.2);
+      text(S, 'the number c', S.X(-3.2), 20, { align: 'center' }); text(S, 'its roots', S.X(3.2), 20, { align: 'center' }); const a = t.v * 2 * Math.PI; dot(S, -3.2, -.2, 3, C.ink); dot(S, -3.2 + R * Math.cos(a), -.2 + R * Math.sin(a), 9, C.ink);
+      for (let i = 0; i < N; i++) { const b = i * 2 * Math.PI / N; c.setLineDash([3, 3]); dot(S, 3.2 + R * Math.cos(b), -.2 + R * Math.sin(b), 13, '#fff', cols[i]); c.setLineDash([]); } for (let i = 0; i < N; i++) { const b = (a + i * 2 * Math.PI) / N; dot(S, 3.2 + R * Math.cos(b), -.2 + R * Math.sin(b), 8, cols[i]); }
+      const w = Math.abs(t.v - Math.round(t.v)) < .001, l = Math.round(t.v); S.say(!t.v ? 'Dashed rings mark where each root starts. Walk one full lap.' : !w ? 'The roots are on the move.' : l % N ? `The number is back where it began, but <strong>the roots have changed places</strong>. It takes ${N} laps to bring them all home.` : `After ${l} laps every root is home again.`);
+    };
+  };
+  D.fourlines = r => {
+    const S = stage(r, { half: 3.6, grid: false, ratio: .75, label: 'Three lines on a hyperboloid, a fourth line, and the lines meeting all four' }), s = slider(S, 'Move the fourth line', 0, 1.4, .02, .4, v => fmt(v, 2)), o = orbit(S, .5, .3), q = .35, Z = 1.9;
+    const rule = (f, e) => [-Z, Z].map(u => [Math.cos(f) - u * Math.sin(f), Math.sin(f) + u * Math.cos(f), e * u]);
+    S.draw = () => {
+      for (const z of [-1.9, -.95, 0, .95, 1.9]) o.path(circle3(t => [Math.hypot(1, z) * Math.cos(t), Math.hypot(1, z) * Math.sin(t), z]), C.grid, 1.5); for (let i = 0; i < 18; i++) o.path(rule(i * Math.PI / 9, 1), C.grid, 1);
+      for (const f of [.3, 2.3, 4.4]) o.path(rule(f, 1), C.geo, 4); o.path([[s.v, -3, -3 * q], [s.v, 3, 3 * q]], C.ink, 4);
+      const d = (1 - s.v ** 2) / (1 - q * q), T = d < -1e-9 ? [] : d < 1e-9 ? [0] : [Math.sqrt(d), -Math.sqrt(d)];
+      for (const t of T) { const z = q * t, f = Math.atan2(t, s.v) - Math.atan(-z), L = rule(f, -1); o.path(L, C.sun, 6); const p = o.p([s.v, t, z]); dot(S, p[0], p[1], 7); }
+      S.say(T.length === 2 ? 'Pink: three lines. Black: the fourth. Yellow: <strong>exactly two lines</strong> meet all four. Drag to look around.' : T.length ? 'The fourth line just touches the surface. The two answers have merged into one, counted twice.' : 'The fourth line misses the surface, so both answers have become complex. There are still two.');
+    };
+  };
+  D.moduli = r => {
+    const S = stage(r, { half: 8, grid: false, ratio: .5, label: 'A map of cubic curves on the left and the chosen curve on the right' }), p = { x: -6, y: 1 };
+    draggable(S, [p], (q, x, y) => { q.x = clamp(Math.round(x * 10) / 10, -7.5, -.6); q.y = clamp(Math.round(y * 10) / 10, -3.2, 3.2); if (Math.hypot(q.x + 4, q.y) < .25) { q.x = -4; q.y = 0; } });
+    S.draw = () => {
+      const c = S.c, a = p.x + 4, b = p.y; c.fillStyle = '#F4F6FD'; c.fillRect(0, 0, S.W / 2, S.H); for (const [x, w] of [[-4, 3.5], [4, 4]]) { c.strokeStyle = C.axis; c.lineWidth = 1; c.beginPath(); c.moveTo(S.X(x - w), S.Y(0)); c.lineTo(S.X(x + w), S.Y(0)); c.moveTo(S.X(x), 28); c.lineTo(S.X(x), S.H - 6); c.stroke(); }
+      c.strokeStyle = C.alg; c.lineWidth = 3; c.beginPath(); for (let t = -1.35; t <= 1.3501; t += .03) c.lineTo(S.X(-4 - 3 * t * t / 1.6), S.Y(2 * t ** 3 / 1.6 ** 1.5)); c.stroke();
+      c.save(); c.beginPath(); c.rect(S.W / 2, 0, S.W / 2, S.H); c.clip(); curve(S, (x, y) => y * y - (x - 4) ** 3 - a * (x - 4) - b); c.restore(); text(S, 'the map', 12, 20); text(S, 'the curve at your point', S.W / 2 + 12, 20); dot(S, p.x, p.y, 10);
+      const D = 4 * a ** 3 + 27 * b * b; S.say(`${M(`y^2 = x^3 ${a < 0 ? '-' : '+'} ${fmt(Math.abs(a))}x ${b < 0 ? '-' : '+'} ${fmt(Math.abs(b))}`)}. ` + (!a && !b ? '<strong>A cusp.</strong> You are at the sharpest point of the map.' : Math.abs(D) < .35 + Math.abs(b) * .7 ? 'You are on or very near the blue border, where curves become singular.' : D < 0 ? 'Smooth, in two visible pieces.' : 'Smooth, in one visible piece.'));
+    };
+  };
+  D.five = r => {
+    const S = stage(r, { half: 4.6, label: 'A conic through five points' }), P = [[-2.4, .4], [-1, 1.8], [1.4, 1.6], [2.6, -.4], [-.4, -1.7]].map(([x, y]) => ({ x, y })); draggable(S, P);
+    const det = m => { m = m.map(v => [...v]); let d = 1; for (let i = 0; i < 5; i++) { let k = i; for (let j = i; j < 5; j++) if (Math.abs(m[j][i]) > Math.abs(m[k][i])) k = j; if (Math.abs(m[k][i]) < 1e-12) return 0; if (k !== i) { [m[i], m[k]] = [m[k], m[i]]; d = -d; } d *= m[i][i]; for (let j = i + 1; j < 5; j++) { const f = m[j][i] / m[i][i]; for (let l = i; l < 5; l++) m[j][l] -= f * m[i][l]; } } return d; };
+    S.draw = () => {
+      const A = P.map(({ x, y }) => [x * x, x * y, y * y, x, y, 1]), q = [0, 1, 2, 3, 4, 5].map(j => (j % 2 ? -1 : 1) * det(A.map(v => v.filter((_, i) => i !== j)))); curve(S, (x, y) => q[0] * x * x + q[1] * x * y + q[2] * y * y + q[3] * x + q[4] * y + q[5]); P.forEach(p => dot(S, p.x, p.y, 9));
+      const n = Math.max(...q.map(Math.abs)), e = (q[1] ** 2 - 4 * q[0] * q[2]) / n / n; S.say(n < 1e-6 ? 'Four of these points are in line, so many conics fit. Move one away.' : `<strong>One conic</strong> passes through your five points: ${e < 0 ? 'an ellipse' : 'a hyperbola, or very nearly another conic'}.`);
+    };
+  };
+  D.tropical = r => {
+    const S = stage(r, { half: 5, label: 'Two tropical lines' }), P = [{ x: -1.5, y: .5 }, { x: 1, y: -1 }], dirs = [[-1, 0], [0, -1], [1, 1]]; draggable(S, P, (p, x, y) => { p.x = clamp(Math.round(x * 4) / 4, -4, 4); p.y = clamp(Math.round(y * 4) / 4, -2.6, 2.6); });
+    S.draw = () => {
+      const c = S.c; P.forEach((p, i) => { c.strokeStyle = i ? '#E77CA6' : C.geo; c.lineWidth = 5; c.lineCap = 'round'; for (const d of dirs) { c.beginPath(); c.moveTo(S.X(p.x), S.Y(p.y)); c.lineTo(S.X(p.x + d[0] * 20), S.Y(p.y + d[1] * 20)); c.stroke(); } });
+      // stable meeting point: nudge the second line in a generic direction and take the limit
+      const e = 1e-6, q = { x: P[1].x + e, y: P[1].y + e * 2.7 }, X = []; for (const a of dirs) for (const b of dirs) { const k = a[0] * b[1] - a[1] * b[0]; if (!k) continue; const u = q.x - P[0].x, v = q.y - P[0].y, s = (u * b[1] - v * b[0]) / k, t = (u * a[1] - v * a[0]) / k; if (s >= 0 && t >= 0) X.push([P[0].x + s * a[0], P[0].y + s * a[1]]); }
+      P.forEach(p => dot(S, p.x, p.y, 6, '#fff')); X.forEach(x => dot(S, ...x, 10)); const dx = P[1].x - P[0].x, dy = P[1].y - P[0].y, over = !dx || !dy || dx === dy;
+      S.say((over ? 'These two overlap along a whole ray. Nudge one a tiny bit and a single meeting point is left, so we use that one.' : 'Two tropical lines, <strong>one meeting point</strong>.') + ' Drag the white corners to try to break the rule.');
+    };
+  };
+  const diamond = (S, rows, hot = () => false) => { const n = rows.length, g = Math.min(S.H / (n + .4), 58), w = Math.min(g * 1.3, S.W / (n / 2 + 2.5)); rows.forEach((R, i) => { const y = S.H / 2 + (i - (n - 1) / 2) * g; R.forEach((v, j) => { const x = S.W / 2 + (j - (R.length - 1) / 2) * w, h = hot(i, j); S.c.beginPath(); S.c.arc(x, y, g * .43, 0, 7); S.c.fillStyle = h ? C.sun : v ? '#F9DCE7' : '#F4F6FD'; S.c.fill(); text(S, v, x, y + 6, { align: 'center', size: 17, weight: 700, col: v ? C.ink : C.axis }); }); if (S.W > 520) text(S, `size ${i}`, 14, y + 5, { size: 14, col: C.soft }); }); };
+  D.hodge = r => {
+    const A = [['Sphere', [[1], [0, 0], [1]], 'No loops at all, so the middle row is empty.'], ['Doughnut', [[1], [1, 1], [1]], 'Two independent loops, round the ring and through the hole. They are shared equally, one on each side.'], ['Three holes', [[1], [3, 3], [1]], 'Each hole gives two loops. That makes 6, shared as 3 and 3.'], ['Projective plane', [[1], [0, 0], [0, 1, 0], [0, 0], [1]], 'Everything lies on the centre line. There is one class in the middle, and a straight line represents it.'], ['K3 surface', [[1], [0, 0], [1, 20, 1], [0, 0], [1]], 'The middle row adds up to 22. The outer 1s are the part no algebraic curve can reach.']];
+    const S = stage(r, { grid: false, ratio: .55, label: 'A Hodge diamond' }), p = pick(S, A.map(a => a[0]), 1); S.draw = () => { diamond(S, A[p.v][1]); S.say(A[p.v][2] + ' Notice that left and right always mirror each other.'); };
+  };
+  D.kinds = r => {
+    const S = stage(r, { grid: false, ratio: .42, label: 'A scale with three zones' }), m = slider(S, 'Dimension of the shape', 1, 4, 1, 1, v => v), d = slider(S, 'Degree of its equation', 1, 9, 1, 3, v => v);
+    S.draw = () => {
+      const { c, W, H } = S, b = m.v + 2, x0 = 18, w = (W - 36) / 9, y = H * .36, h = H * .26; for (let i = 1; i <= 9; i++) { c.fillStyle = i < b ? '#F3B3CA' : i === b ? C.sun : '#AEBBF3'; c.fillRect(x0 + (i - 1) * w + 2, y, w - 4, h); text(S, i, x0 + (i - .5) * w, y + h + 22, { align: 'center', size: 15, weight: i === d.v ? 700 : 500 }); if (i === d.v) { c.strokeStyle = C.ink; c.lineWidth = 4; c.strokeRect(x0 + (i - 1) * w + 3, y + 1, w - 6, h - 2); } }
+      text(S, 'round', x0 + 4, y - 12, { col: C.geo, weight: 700 }); text(S, 'flat', x0 + (b - .5) * w, y - 12, { align: 'center', weight: 700 }); text(S, 'saddle', W - x0 - 4, y - 12, { col: C.alg, weight: 700, align: 'right' }); text(S, 'degree', W / 2, H - 10, { align: 'center', size: 14, col: C.soft });
+      S.say(`Compare the degree ${d.v} with ${m.v} + 2 = ${b}. ` + (d.v < b ? '<strong>Smaller, so round.</strong> Full of curves that a single dial can draw.' : d.v === b ? '<strong>Equal, so flat.</strong> ' + ['', 'This is an elliptic curve.', 'This is a K3 surface.', 'This is the quintic of lesson 34.', 'A Calabi–Yau shape of dimension 4.'][m.v] : '<strong>Bigger, so saddle-shaped.</strong> This is the most common kind, called general type.'));
+    };
+  };
+  D.mirror = r => {
+    const A = [[1], [0, 0], [0, 1, 0], [1, 101, 101, 1], [0, 1, 0], [0, 0], [1]], B = [[1], [0, 0], [0, 101, 0], [1, 1, 1, 1], [0, 101, 0], [0, 0], [1]], S = stage(r, { grid: false, ratio: .66, label: 'The Hodge diamonds of the quintic and its mirror' }), p = pick(S, ['The quintic', 'Its mirror']);
+    S.draw = () => { diamond(S, p.v ? B : A, (i, j) => (i === 2 || i === 4) && j === 1 || i === 3 && (j === 1 || j === 2)); S.say(p.v ? '<strong>The yellow numbers have swapped.</strong> The mirror has 101 ways to change its sizes and only 1 way to change its equation.' : 'The quintic has 1 way to change its sizes (top yellow) and 101 ways to change its equation (middle yellow).'); };
+  };
+  D.modular = r => {
+    const N = 98, q = Array(N).fill(0); q[1] = 1; const times = k => { for (let i = N - 1; i >= k; i--) q[i] -= q[i - k]; }; for (let k = 1; k < N; k++) for (let t = 0; t < 2; t++) { times(k); if (11 * k < N) times(11 * k); }
+    const ps = [2, 3, 5, 7, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97], ap = p => { let n = 1; for (let x = 0; x < p; x++) for (let y = 0; y < p; y++) if ((y * y + y - x ** 3 + x * x) % p === 0) n++; return p + 1 - n; }, a = ps.map(ap);
+    const S = stage(r, { grid: false, ratio: .52, label: 'Two rows of bars, one from counting points and one from the product' }), s = slider(S, 'Hours on the clock', 0, ps.length - 1, 1, 4, i => ps[i]);
+    S.draw = () => {
+      const { c, W, H } = S, w = (W - 24) / ps.length; [[a, C.geo, '#F3B3CA', 'from counting points'], [ps.map(p => q[p]), C.alg, '#AEBBF3', 'from the product']].forEach(([v, hot, col, name], j) => { const y = H * (j ? .77 : .29), k = H * .2 / 18; c.strokeStyle = C.axis; c.lineWidth = 1; c.beginPath(); c.moveTo(12, y); c.lineTo(W - 12, y); c.stroke(); v.forEach((n, i) => { c.fillStyle = i === s.v ? hot : col; c.fillRect(12 + i * w + w * .15, Math.min(y, y - n * k), w * .7, Math.max(2, Math.abs(n) * k)); }); text(S, name, 14, j ? H * .55 : 18, { size: 14, col: hot, weight: 700 }); });
+      const p = ps[s.v], n = a[s.v], m = v => String(v).replace('-', '−'); S.say(`On a ${p}-hour clock the curve has ${p + 1 - n} points. The guess is ${p + 1}, so it misses by <strong>${m(n)}</strong>. The number in front of ${M(`q^{${p}}`)} in the product is <strong>${m(q[p])}</strong>.`);
+    };
+  };
+  D.bsd = r => {
+    const A = [[1, 'no free generators', '#8A4FD0'], [-2, 'one', C.geo], [17, 'two', C.alg]], L = 1500, pr = []; for (let i = 2; i < L; i++) if (pr.every(p => i % p)) pr.push(i);
+    const data = A.map(([k]) => { let v = 1; const o = []; for (const p of pr) { if (6 * k % p === 0) continue; const s = new Uint8Array(p); for (let y = 0; y < p; y++) s[y * y % p]++; let n = 1; for (let x = 0; x < p; x++) n += s[(((x * x % p) * x + k) % p + p) % p]; v *= n / p; o.push([p, v]); } return o; });
+    const S = stage(r, { grid: false, ratio: .58, label: 'Three running products of point counts' }), t = slider(S, 'Clocks up to', 10, L, 10, 400, v => v);
+    S.draw = () => {
+      const { c, W, H } = S, l = 14, rr = W - 118, top = 1.08 * Math.max(...data.flat().filter(d => d[0] <= t.v).map(d => d[1])), X = p => l + (rr - l) * Math.log(p / 4) / Math.log(t.v / 4), Y = v => H - 16 - (H - 36) * v / top; c.strokeStyle = C.axis; c.lineWidth = 1; c.beginPath(); c.moveTo(l, 12); c.lineTo(l, H - 16); c.lineTo(rr, H - 16); c.stroke(); const ends = [];
+      data.forEach((d, i) => { c.strokeStyle = A[i][2]; c.lineWidth = 3; c.beginPath(); let e; for (const [p, v] of d) if (p <= t.v) c.lineTo(X(p), e = Y(v)); c.stroke(); ends.push([e, i]); }); let prev = 1e9; ends.sort((a, b) => b[0] - a[0]).forEach(([y, i]) => { y = Math.min(y, prev - 18); prev = y; text(S, ['y² = x³ + 1', 'y² = x³ − 2', 'y² = x³ + 17'][i], rr + 8, y + 5, { size: 14, col: A[i][2], weight: 700 }); });
+      S.say('Free generators needed: <strong>none</strong> for x³ + 1, <strong>one</strong> for x³ − 2, <strong>two</strong> for x³ + 17. The more a curve needs, the faster its line tends to climb.');
+    };
+  };
   const start = () => document.querySelectorAll('[data-demo]').forEach(r => { const f = D[r.dataset.demo]; if (!f) return console.error('no demo', r.dataset.demo); f(r); });
   start();
   document.fonts?.load('500 15px Familjen').then(() => stages.forEach(S => S.paint())); // labels need the font

@@ -6,12 +6,14 @@ const PARTS = [
   ['The dictionary', 'Translating between equations and shapes, in both directions.'],
   ['Corners, holes and arithmetic', 'What makes one curve different from another.'],
   ['The famous summits', 'Celebrated theorems, now within reach.'],
+  ['Modern tools', 'How today’s geometers glue, cover and collect shapes.'],
+  ['The living frontier', 'Recent breakthroughs, and what nobody knows yet.'],
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const math = s => '<span class="m">' + esc(s)
   .replace(/\^\{([^}]*)\}|\^(\S)/g, (_, a, b) => `⟦${a ?? b}⟧`)
   .replace(/_\{([^}]*)\}|_(\S)/g, (_, a, b) => `⟪${a ?? b}⟫`)
-  .replace(/&(?:amp|lt|gt);|deg|dim|Spec|[A-Za-zℓ]/g, c => c.length > 1 ? c : `<i>${c}</i>`)
+  .replace(/&(?:amp|lt|gt);|deg|dim|Spec|max|[A-Za-zℓ]/g, c => c.length > 1 ? c : `<i>${c}</i>`)
   .replace(/-/g, '−').replace(/\*/g, '·')
   .replace(/⟦/g, '<sup>').replace(/⟧/g, '</sup>').replace(/⟪/g, '<sub>').replace(/⟫/g, '</sub>') + '</span>';
 const inline = s => {
