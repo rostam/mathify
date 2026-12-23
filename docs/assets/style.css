@@ -92,6 +92,7 @@ dl div{display:grid;grid-template-columns:14rem 1fr;gap:.2rem 2rem;padding:1rem 
 .courses{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(2.5rem,5vw,5rem) clamp(2rem,6vw,6rem);margin:2.5rem 0 3.5rem;max-width:76rem}
 .courses .surface{aspect-ratio:1;max-width:25rem}.courses h2{font-size:clamp(1.8rem,2.4vw,2.4rem);margin:1.2rem 0 .8rem}.courses h2 a{color:inherit;text-decoration:none}.courses h2 a:hover{text-decoration:underline}
 .courses p{max-width:30em}.courses .count{color:var(--soft);font-family:var(--head)}
+@media(min-width:50.01rem){.courses>:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(2rem,6vw,6rem);grid-template-rows:1fr auto auto auto 1fr}.courses>:last-child:nth-child(odd) .surface{grid-row:1/6;width:100%}.courses>:last-child:nth-child(odd)>:not(.surface){grid-column:2}.courses>:last-child:nth-child(odd) h2{align-self:end}}
 @media(max-width:50rem){.courses{grid-template-columns:1fr}.top nav{gap:1rem;font-size:.95rem}}
 @media(max-width:26rem){.hub .top nav a,.top nav a{white-space:nowrap}.top{padding-top:.9rem;flex-wrap:wrap;gap:.2rem 1rem}}
 .also{margin:3rem 0 0}.also>h2,.matters h2{font-size:1.45rem;margin-bottom:.8rem}

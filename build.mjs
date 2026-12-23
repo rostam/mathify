@@ -53,6 +53,20 @@ const COURSES = [
       ['Strong networks and polynomials', 'The best connections, and formulas that count.', 'Cheap networks that do not break are wanted everywhere. The polynomials that helped to find them also describe knots and magnets.'],
       ['The living frontier', 'Quantum walks, thin copies and open problems.', 'Networks are getting larger and computers stranger. Here you see what is being worked on, and what was announced this very year.'],
     ] },
+  { id: 'mirzakhani', prefix: 'mirzakhani-', home: 'mirzakhani.html', gloss: 'mirzakhani-glossary.html', open: 'mirzakhani-28-open-problems.html', name: 'The ideas of Maryam Mirzakhani', nav: 'Maryam Mirzakhani',
+    desc: 'A free course that explains the theorems for which Maryam Mirzakhani received the Fields Medal, step by step and without any background.',
+    head: 'The shapes of Maryam Mirzakhani', lead: 'Understand the theorems behind her Fields Medal in N short lessons, from a rubber band on a pretzel to the magic wand theorem. No background needed.',
+    pitch: 'She counted loops on one surface by looking at the space of all surfaces. Follow her three great ideas, step by step, to the theorems that won the Fields Medal.',
+    art: 'data-pretzel', cap: 'Three loops cut this surface into two pairs of pants. [Lesson 6](mirzakhani-06-pairs-of-pants.html) explains why she needed them. Drag to turn it.',
+    key: '**{g:Pink is always a shape}**: surfaces, loops and paths. **{a:Blue is always a number}** or a formula, such as a length, a volume or a count. Her great art was to turn one into the other, and the colours stay the same in every lesson.',
+    parts: [
+      ['Surfaces and loops', 'Holes, saddles, rubber bands and trousers.', 'These are the things she drew on her large sheets of paper. With them you can follow everything that comes later.'],
+      ['The space of all shapes', 'A map on which every point is a surface.', 'This change of viewpoint is behind all her work: do not study one shape, study all of them at once.'],
+      ['First idea: volumes', 'How large is the space of shapes?', 'She found a way to measure these spaces exactly. On the way she proved a famous conjecture from physics once more.'],
+      ['Second idea: counting', 'How many simple loops are there?', 'This is her best-known theorem. To count on one surface, she travels through all of them.'],
+      ['Third idea: motion', 'Earthquakes, billiards and the magic wand.', 'What happens to a shape that changes forever? The answer was expected to be wild. She proved that it is tidy.'],
+      ['Her legacy', 'What grew from it, and what is still open.', 'Her ideas are at work in physics and geometry today. Some of her questions are still waiting.'],
+    ] },
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const math = s => '<span class="m">' + esc(s)
@@ -132,28 +146,29 @@ const page = ({ title, desc, main, cls = '', scripts = '', course }) => `<!docty
 <link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
 <body class="${cls}"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site">${course
-  ? `<a href="${course.home}">${course.name}</a>${course.pages.map(([f, t]) => `<a href="${f}">${t}</a>`).join('')}` : COURSES.map(c => `<a href="${c.home}">${c.name}</a>`).join('')}</nav></header>
+  ? `<a href="${course.home}">${course.nav || course.name}</a>${course.pages.map(([f, t]) => `<a href="${f}">${t}</a>`).join('')}` : COURSES.map(c => `<a href="${c.home}">${c.nav || c.name}</a>`).join('')}</nav></header>
 ${main}
 <script src="assets/site.js" defer></script>${scripts}</body></html>`;
 const list = (c, cur, brief) => c.parts.map(([name, blurb, why], p) => `<section class="part"><div><h${brief ? 2 : 3}>${name}</h${brief ? 2 : 3}>${brief ? '' : `<p>${blurb}</p><p class="partwhy"><strong>Why it matters.</strong> ${why}</p>`}</div>
 <ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.n}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.n}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
 const js = f => `<script src="assets/${f}.js" defer></script>`;
-const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : ''); // each file builds on the one before
+const low = c => c.nav || c.name.toLowerCase(); // a person's name keeps its capitals
+const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('moduli') : ''); // each file builds on the one before
 const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
 
 fs.rmSync('docs', { recursive: true, force: true });
 fs.cpSync('assets', 'docs/assets', { recursive: true });
 fs.writeFileSync('docs/.nojekyll', '');
 fs.writeFileSync('docs/index.html', page({
-  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network'),
-  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry and algebraic graph theory for people who are not mathematicians.',
-  main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Four free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
+  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network') + js('moduli'),
+  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, algebraic graph theory and the work of Maryam Mirzakhani for people who are not mathematicians.',
+  main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Five free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
 <div class="courses">${COURSES.map(c => `<section><div class="surface" ${c.art}></div><h2><a href="${c.home}">${c.name}</a></h2><p>${c.pitch}</p><p class="count">${c.lessons.length} lessons, each with a figure to play with</p><p>${start(c, 'Start with lesson 1')}</p></section>`).join('')}</div>
-<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with graph theory, which needs only dots and lines.</p></main>` }));
+<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with graph theory, which needs only dots and lines. The course on Maryam Mirzakhani explains everything it needs on the way.</p></main>` }));
 for (const c of COURSES) {
   const { lessons } = c;
   fs.writeFileSync('docs/' + c.home, page({
-    title: `${c.name} in plain language | Mathify`, cls: 'home', desc: `A free course on the great theorems of ${c.name.toLowerCase()} for people who are not mathematicians.`,
+    title: `${c.name} in plain language | Mathify`, cls: 'home', desc: c.desc || `A free course on the great theorems of ${low(c)} for people who are not mathematicians.`,
     scripts: c.id === 'geometry' ? js('surface') : figures(c), course: c,
     main: `<main id="main"><section class="hero"><div class="surface" ${c.art}></div><div class="say">
 <h1>${c.head}</h1><p>${inline(c.lead.replace('N', lessons.length))}</p><p>${start(c, 'Start with lesson 1')}</p></div>
@@ -174,8 +189,8 @@ ${prev ? `<a href="${prev.slug}.html">Back to “${esc(prev.title)}”</a>` : ''
   }
   const entry = l => ([t, s, u]) => `<div><dt><a href="${l.slug}.html#${anchor(t)}">${inline(t)}</a></dt><dd>${inline(s)}${u ? ` <span class="use">${inline(u)}</span>` : ''} <span class="from">Lesson ${l.n}</span></dd></div>`;
   const total = lessons.reduce((s, l) => s + l.main.length + l.extra.length, 0);
-  fs.writeFileSync('docs/' + c.pages[0][0], page({ title: `Theorems of ${c.name.toLowerCase()} | Mathify`, desc: `The important theorems and lemmas of ${c.name.toLowerCase()} in plain language.`, cls: 'gloss', course: c, main:
-    `<main id="main"><h1>The theorems of ${c.name.toLowerCase()}</h1><p>All ${total} results in the course, in plain words. A <em>lemma</em> is a helper: a small theorem that is proved so that it can be used in larger proofs. Some lemmas end up more famous than the theorems they helped.</p>${c.parts.map(([n, , why], p) =>
+  fs.writeFileSync('docs/' + c.pages[0][0], page({ title: `${c.nav ? 'Theorems in the Maryam Mirzakhani course' : 'Theorems of ' + low(c)} | Mathify`, desc: `The important theorems and lemmas of ${low(c)} in plain language.`, cls: 'gloss', course: c, main:
+    `<main id="main"><h1>${c.nav ? 'The theorems of this course' : 'The theorems of ' + low(c)}</h1><p>All ${total} results in the course, in plain words. A <em>lemma</em> is a helper: a small theorem that is proved so that it can be used in larger proofs. Some lemmas end up more famous than the theorems they helped.</p>${c.parts.map(([n, , why], p) =>
       `<h2>${n}</h2><p>${why}</p><dl>${lessons.filter(l => +l.part === p + 1).map(l => [...l.main, ...l.extra].map(entry(l)).join('')).join('')}</dl>`).join('')}</main>` }));
   const u = parse(`lessons/${c.id}/applications.md`);
   const link = s => s.replace(/\blessons? (\d+(?:(?:, | and )\d+)*)/g, (m, ns) => /geometry\.html/.test(s.slice(Math.max(0, s.indexOf(m) - 160), s.indexOf(m))) ? m : m.replace(/\d+/g, n => `[${n}](${lessons[n - 1].slug}.html)`));
@@ -183,8 +198,8 @@ ${prev ? `<a href="${prev.slug}.html">Back to “${esc(prev.title)}”</a>` : ''
     `<div class="wrap"><nav class="side" aria-label="Lessons">${list(c, 0, true)}</nav><main id="main"><h1>${u.title}</h1>${body(link(u.src))}<nav class="step"><a class="go" href="${c.home}#lessons">See all the lessons</a></nav></main></div>` }));
   const g = parse(`lessons/${c.id}/glossary.md`);
   const refs = s => s.replace(/\(lesson (\d+)\)/g, (_, n) => `([lesson ${n}](${lessons[n - 1].slug}.html))`);
-  fs.writeFileSync('docs/' + c.gloss, page({ title: `${c.name} glossary | Mathify`, desc: g.blurb, cls: 'gloss', course: c, main:
-    `<main id="main"><h1>${c.name} glossary</h1><p>${inline(g.blurb)}</p><dl>${g.src.trim().split(/\n\s*\n/).map(e => {
+  fs.writeFileSync('docs/' + c.gloss, page({ title: `${c.nav || c.name} glossary | Mathify`, desc: g.blurb, cls: 'gloss', course: c, main:
+    `<main id="main"><h1>${c.nav ? 'Glossary' : c.name + ' glossary'}</h1><p>${inline(g.blurb)}</p><dl>${g.src.trim().split(/\n\s*\n/).map(e => {
       const [t, ...d] = e.split('\n'); return `<div><dt>${inline(t)}</dt><dd>${inline(refs(d.join(' ')))}</dd></div>`; }).join('')}</dl></main>` }));
   console.log(`Built ${lessons.length} ${c.id} lessons`);
 }
