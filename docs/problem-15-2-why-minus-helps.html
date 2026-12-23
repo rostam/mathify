@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why minus helps | Mathify</title><meta name="description" content="Cancelling makes it fast.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Plus is harder than minus</h2></div>
+<ol><li value="1"><a href="problem-15-1-two-twins.html" data-lesson="problem-15-1-two-twins"><span class="n">1</span><span class="t">Two twins</span></a></li><li value="2"><a href="problem-15-2-why-minus-helps.html" data-lesson="problem-15-2-why-minus-helps" aria-current="page"><span class="n">2</span><span class="t">Why minus helps</span></a></li><li value="3"><a href="problem-15-3-counting-pairs.html" data-lesson="problem-15-3-counting-pairs"><span class="n">3</span><span class="t">Counting pairs</span></a></li><li value="4"><a href="problem-15-4-long-sums-short-ways.html" data-lesson="problem-15-4-long-sums-short-ways"><span class="n">4</span><span class="t">Long sums, short ways</span></a></li><li value="5"><a href="problem-15-5-plus-is-harder.html" data-lesson="problem-15-5-plus-is-harder"><span class="n">5</span><span class="t">Plus is harder</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-15-2-why-minus-helps"><p class="where"><a href="plus-and-minus.html">Plus is harder than minus</a>, lesson 2 of 5</p><h1>Why minus helps</h1>
+
+<p>How does a computer find a determinant without adding up all products? It uses a trick that you may know from solving equations.</p>
+<p>You may <strong>subtract a multiple of one row from another</strong>, and the determinant does not change. So you create zeros, one after another, until everything below the diagonal is zero. Then only <span class="g">one single choice</span> is left whose product is not zero: the diagonal. You multiply these numbers, and that is it.</p>
+<section class="theorem" id="elimination"><h2>Elimination</h2><p>The <span class="a">determinant</span> of a table with <span class="m"><i>n</i></span> rows can be found in about <span class="a"><span class="m"><i>n</i><sup>3</sup></span> steps</span>.</p></section>
+<p>It works because of the minus signs. If you add a row to another, extra products appear, but they cancel in pairs. With the permanent they <strong>do not cancel</strong>. They pile up, and the trick fails.</p>
+<figure class="demo" data-demo="px-work"><figcaption>Make the table larger. Compare the work for the two twins.</figcaption></figure>
+<p>For the permanent there are tricks too. The best known is due to Herbert Ryser (1963) and needs about <span class="a"><span class="m"><i>n</i> × 2<sup><i>n</i></sup></span></span> steps. That is far better than <span class="m"><i>n</i>!</span>, but it still <strong>doubles with each row</strong>.</p>
+<p>Is there perhaps a clever trick for the permanent that nobody has found? For decades people searched for a way to write the permanent as a determinant, for example by changing some signs. For two rows that works. George Pólya asked about it as early as 1913. For three rows and more no choice of signs will do.</p>
+<details><summary>How a mathematician would write it</summary><p>Gaussian elimination uses <span class="m"><i>O</i>(<i>n</i><sup>3</sup>)</span> operations. Ryser's formula sums over the <span class="m">2<sup><i>n</i></sup></span> subsets of columns. Over a field in which <span class="m">1 + 1 = 0</span> plus and minus are the same, and so are both twins.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="po-lya-s-question-szego-1913"><h3>Pólya's question (Szegő, 1913)</h3><p>From <span class="a">3 rows</span> on, no <span class="g">choice of signs</span> turns the permanent into the determinant of the same table.</p><p class="use">With larger tables it can be done. The question is how much larger.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Cancelling is the secret of many fast methods. Whoever understands where it is missing also understands why some calculations stay slow.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why does the trick with rows fail for the permanent?</legend><button type="button" data-ok="1">The extra products do not cancel</button><button type="button" data-ok="0">The permanent has more products</button>
+      <p class="why" role="status" hidden>Without minus signs, nothing disappears.</p></fieldset>
+<fieldset class="q"><legend>What does Ryser's method cost?</legend><button type="button" data-ok="1">The work about doubles with each row</button><button type="button" data-ok="0">About as much as a determinant</button>
+      <p class="why" role="status" hidden>It is much better than trying everything, but still hopeless for large tables.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Thanks to its minus signs the determinant can be calculated quickly by making zeros. For the permanent only methods are known whose work doubles with each row.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-15-3-counting-pairs.html" data-finish>Finish and go to “Counting pairs”</a>
+<a href="problem-15-1-two-twins.html">Back to “Two twins”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

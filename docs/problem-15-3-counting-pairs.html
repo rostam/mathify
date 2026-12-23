@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Counting pairs | Mathify</title><meta name="description" content="What the permanent is good for.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Plus is harder than minus</h2></div>
+<ol><li value="1"><a href="problem-15-1-two-twins.html" data-lesson="problem-15-1-two-twins"><span class="n">1</span><span class="t">Two twins</span></a></li><li value="2"><a href="problem-15-2-why-minus-helps.html" data-lesson="problem-15-2-why-minus-helps"><span class="n">2</span><span class="t">Why minus helps</span></a></li><li value="3"><a href="problem-15-3-counting-pairs.html" data-lesson="problem-15-3-counting-pairs" aria-current="page"><span class="n">3</span><span class="t">Counting pairs</span></a></li><li value="4"><a href="problem-15-4-long-sums-short-ways.html" data-lesson="problem-15-4-long-sums-short-ways"><span class="n">4</span><span class="t">Long sums, short ways</span></a></li><li value="5"><a href="problem-15-5-plus-is-harder.html" data-lesson="problem-15-5-plus-is-harder"><span class="n">5</span><span class="t">Plus is harder</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-15-3-counting-pairs"><p class="where"><a href="plus-and-minus.html">Plus is harder than minus</a>, lesson 3 of 5</p><h1>Counting pairs</h1>
+
+<p>Four people are to take on four jobs. Not everyone can do everything. <span class="g">In how many ways can the jobs be shared out</span>, so that each person gets a job they can do?</p>
+<p>Write a table with a row for each person and a column for each job. Put <span class="a">1</span> if they can do it and <span class="a">0</span> if not. Every way of sharing out is a choice of one cell from each row and each column. Its product is 1 if all goes well, and otherwise 0. So the sum of all products counts the ways. <strong>That is the permanent!</strong></p>
+<figure class="demo" data-demo="px-jobs"><figcaption>Tap the cells. Watch the number of ways and the determinant.</figcaption></figure>
+<p>Note the difference.</p>
+<ul><li><em>Is there a way at all?</em> That is easy. There are fast methods for it.</li><li><em>How many ways are there?</em> That is the permanent, and it is terribly hard.</li></ul>
+<section class="theorem" id="valiant-s-theorem-1979"><h2>Valiant's Theorem (1979)</h2><p>Counting <span class="g">all pairings</span> is as hard as counting the solutions of <span class="a">any puzzle</span> whose solutions are easy to check.</p></section>
+<p>Leslie Valiant thus showed that one can translate all counting puzzles into permanents, just as one can translate all puzzles <a href="problem-04-3-all-puzzles-are-one.html">into 3-SAT</a>. If you could calculate permanents quickly, then you could solve all the hard puzzles too.</p>
+<details><summary>How a mathematician would write it</summary><p>Computing the permanent of a 0-1 matrix is #P-complete, although deciding whether a perfect matching exists is in P. Toda (1991) showed that counting is at least as powerful as the whole polynomial hierarchy.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="kasteleyn-s-theorem-1961"><h3>Kasteleyn's Theorem (1961)</h3><p>On a <span class="g">network without crossings</span> all pairings can be counted <span class="a">quickly</span>, by a determinant.</p><p class="use">On flat networks the trick with signs works after all.</p></div><div class="fact" id="good-approximations-jerrum-sinclair-and-vigoda-2001"><h3>Good approximations (Jerrum, Sinclair and Vigoda, 2001)</h3><p>The <span class="g">permanent</span> of a table without minus signs can be <span class="a">approximated</span> quickly.</p><p class="use">Exactly it is hard, nearly it is easy.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Physicists count in this way how many arrangements a material has. In light computers photons do something like it by themselves, which is why one hopes to find an advantage of quantum computers there.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does the permanent of a table with zeros and ones count?</legend><button type="button" data-ok="1">The ways of sharing out all the jobs</button><button type="button" data-ok="0">The number of ones</button>
+      <p class="why" role="status" hidden>One cell from each row and column, and all of them must be 1.</p></fieldset>
+<fieldset class="q"><legend>What is easy?</legend><button type="button" data-ok="1">To decide whether there is a way</button><button type="button" data-ok="0">To count all the ways</button>
+      <p class="why" role="status" hidden>Counting can be far harder than finding.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>The permanent counts in how many ways people and jobs can be matched. This counting is as hard as any other counting puzzle.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-15-4-long-sums-short-ways.html" data-finish>Finish and go to “Long sums, short ways”</a>
+<a href="problem-15-2-why-minus-helps.html">Back to “Why minus helps”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

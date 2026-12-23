@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clubs and petals | Mathify</title><meta name="description" content="What a sunflower is.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Sunflowers in lists</h2></div>
+<ol><li value="1"><a href="problem-11-1-clubs-and-petals.html" data-lesson="problem-11-1-clubs-and-petals" aria-current="page"><span class="n">1</span><span class="t">Clubs and petals</span></a></li><li value="2"><a href="problem-11-2-a-small-town.html" data-lesson="problem-11-2-a-small-town"><span class="n">2</span><span class="t">A small town</span></a></li><li value="3"><a href="problem-11-3-how-many-are-enough.html" data-lesson="problem-11-3-how-many-are-enough"><span class="n">3</span><span class="t">How many are enough?</span></a></li><li value="4"><a href="problem-11-4-a-game-of-cards.html" data-lesson="problem-11-4-a-game-of-cards"><span class="n">4</span><span class="t">A game of cards</span></a></li><li value="5"><a href="problem-11-5-a-fixed-factor.html" data-lesson="problem-11-5-a-fixed-factor"><span class="n">5</span><span class="t">A fixed factor</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-11-1-clubs-and-petals"><p class="where"><a href="sunflowers.html">Sunflowers in lists</a>, lesson 1 of 5</p><h1>Clubs and petals</h1>
+
+<p>Imagine a town with many clubs. Pick three of them and compare the lists of members. Sometimes something neat happens: <strong>whoever is in two of the three clubs is in all three.</strong></p>
+<p>Then the clubs look like a flower. The people who are in all three form <span class="g">the core</span>. Everybody else belongs to one club only, and these groups are <span class="g">the petals</span>. The petals do not touch each other.</p>
+<figure class="demo" data-demo="px-clubs"><figcaption>Tap the table to let people join or leave. When do the three clubs form a sunflower?</figcaption></figure>
+<p>The core may also be empty. Three clubs without a single common member are a sunflower too, with three separate petals.</p>
+<section class="theorem" id="sunflower"><h2>Sunflower</h2><p>Several <span class="g">sets</span> form a <strong>sunflower</strong> if any two of them share exactly <span class="a">the same elements</span>.</p></section>
+<p>So there is an easy test. Go through the people one by one. Each of them must be in <strong>no club, in one club, or in all of them</strong>. A single person who is in exactly two of three clubs destroys the flower.</p>
+<p>In 1960 Paul Erdős and Richard Rado asked: if a town has very many clubs, must there be a sunflower somewhere among them?</p>
+<details><summary>How a mathematician would write it</summary><p>Distinct sets <span class="m"><i>A</i><sub>1</sub>, …, <i>A</i><sub><i>r</i></sub></span> form an <span class="m"><i>r</i></span>-sunflower, or Δ-system, if there is a set <span class="m"><i>C</i></span> with <span class="m"><i>A</i><sub><i>i</i></sub> ∩ <i>A</i><sub><i>j</i></sub> = <i>C</i></span> for all <span class="m"><i>i</i> ≠ <i>j</i></span>. The set <span class="m"><i>C</i></span> is the core, and the sets <span class="m"><i>A</i><sub><i>i</i></sub></span> without <span class="m"><i>C</i></span> are the petals.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="three-separate-sets"><h3>Three separate sets</h3><p><span class="g">Sets</span> that have nothing in common always form <span class="a">a sunflower</span>.</p><p class="use">So a family without sunflowers must be closely interwoven.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Sunflowers are pieces of order in a heap of lists. Lists are everywhere: shopping baskets, groups of friends, switches in a computer chip. Where there is a sunflower, many lists can be replaced by their core.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Three clubs have no common members at all. Are they a sunflower?</legend><button type="button" data-ok="1">Yes, with an empty core</button><button type="button" data-ok="0">No, the core is missing</button>
+      <p class="why" role="status" hidden>Any two of them share the same elements, namely none.</p></fieldset>
+<fieldset class="q"><legend>Anna is in exactly two of the three clubs. What does that mean?</legend><button type="button" data-ok="1">The clubs are not a sunflower</button><button type="button" data-ok="0">Anna belongs to the core</button>
+      <p class="why" role="status" hidden>The core consists of those who are in all three.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In a sunflower, everybody is in at most one of the sets or in all of them. The common part is the core, the rest are petals.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-11-2-a-small-town.html" data-finish>Finish and go to “A small town”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

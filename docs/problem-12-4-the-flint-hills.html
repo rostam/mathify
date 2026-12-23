@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Flint Hills | Mathify</title><meta name="description" content="A sum that depends on fractions.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Fractions close to π</h2></div>
+<ol><li value="1"><a href="problem-12-1-the-best-fractions.html" data-lesson="problem-12-1-the-best-fractions"><span class="n">1</span><span class="t">The best fractions</span></a></li><li value="2"><a href="problem-12-2-more-points-than-drawers.html" data-lesson="problem-12-2-more-points-than-drawers"><span class="n">2</span><span class="t">More points than drawers</span></a></li><li value="3"><a href="problem-12-3-a-number-for-closeness.html" data-lesson="problem-12-3-a-number-for-closeness"><span class="n">3</span><span class="t">A number for closeness</span></a></li><li value="4"><a href="problem-12-4-the-flint-hills.html" data-lesson="problem-12-4-the-flint-hills" aria-current="page"><span class="n">4</span><span class="t">The Flint Hills</span></a></li><li value="5"><a href="problem-12-5-down-to-two.html" data-lesson="problem-12-5-down-to-two"><span class="n">5</span><span class="t">Down to two</span></a></li></ol></section>
+
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-12-4-the-flint-hills"><p class="where"><a href="close-to-pi.html">Fractions close to π</a>, lesson 4 of 5</p><h1>The Flint Hills</h1>
+
+<p>Here is a sum with a strange name. The writer Clifford Pickover made it known, and he named it after a range of hills in Kansas.</p>
+<p>The <span class="m"><i>n</i></span>-th piece is <span class="a"><span class="m">1/(<i>n</i><sup>3</sup> × <i>s</i><i>i</i><i>n</i><sup>2</sup> <i>n</i>)</span></span>, and all the pieces for <span class="m"><i>n</i> = 1, 2, 3, …</span> are added up.</p>
+<p>The cubes at the bottom make the pieces small, so the sum should stop growing. But the sine is almost zero whenever <span class="m"><i>n</i></span> is <strong>close to a multiple of π</strong>. Then a piece explodes.</p>
+<figure class="demo" data-demo="px-hills"><figcaption>Add more pieces. Where are the sudden cliffs?</figcaption></figure>
+<p>There are <span class="g">cliffs</span> at 3, at 22 and at 355. They are old friends: 22/7 and 355/113. The cliff at 355 alone is larger than everything before it.</p>
+<p>And now you can see the problem. After 355 nothing seems to happen for a long time. But perhaps far out, at a number with a billion digits, there is another incredible fraction for π, with a cliff higher than all others. <strong>No computer can rule that out.</strong></p>
+<section class="theorem" id="fractions-and-hills-alekseyev-2011-meiburg-2022"><h2>Fractions and hills (Alekseyev 2011, Meiburg 2022)</h2><p>If the exponent of <span class="a"><span class="m">π</span></span> is smaller than 2.5, then <span class="g">the Flint Hills sum</span> has a limit. If it is larger than 2.5, it has none.</p></section>
+
+<details><summary>How a mathematician would write it</summary><p>Convergence of <span class="m">Σ 1/(<i>n</i><sup>3</sup> <i>s</i><i>i</i><i>n</i><sup>2</sup> <i>n</i>)</span> implies <span class="m">μ(π) ≤ 5/2</span> (Alekseyev), and <span class="m">μ(π) &lt; 5/2</span> implies convergence (Meiburg). The partial sum up to one million is about 30.3145.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="small-divisors-kolmogorov-arnold-and-moser-from-1954"><h3>Small divisors (Kolmogorov, Arnold and Moser, from 1954)</h3><p><span class="g">Orbits of planets</span> stay orderly if the ratios of their periods are <span class="a">badly approached by fractions</span>.</p><p class="use">Behind this is the same trouble with almost vanishing numbers at the bottom.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The example shows what the exponent is good for. A question about infinitely many additions turns into a question about one single number.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why is there a cliff at 355?</legend><button type="button" data-ok="1">355 is almost exactly 113 times π</button><button type="button" data-ok="0">355 is a large number</button>
+      <p class="why" role="status" hidden>So the sine of 355 is almost zero, and one divided by it is huge.</p></fieldset>
+<fieldset class="q"><legend>Why is a computer no help?</legend><button type="button" data-ok="1">A cliff could come arbitrarily late</button><button type="button" data-ok="0">The sine is hard to calculate</button>
+      <p class="why" role="status" hidden>However far you add, infinitely many pieces are still to come.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>The Flint Hills sum has cliffs where a fraction comes very close to π. Whether it has a limit depends on the irrationality exponent of π.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-12-5-down-to-two.html" data-finish>Finish and go to “Down to two”</a>
+<a href="problem-12-3-a-number-for-closeness.html">Back to “A number for closeness”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

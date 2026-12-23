@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long sums, short ways | Mathify</title><meta name="description" content="VP and VNP.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Plus is harder than minus</h2></div>
+<ol><li value="1"><a href="problem-15-1-two-twins.html" data-lesson="problem-15-1-two-twins"><span class="n">1</span><span class="t">Two twins</span></a></li><li value="2"><a href="problem-15-2-why-minus-helps.html" data-lesson="problem-15-2-why-minus-helps"><span class="n">2</span><span class="t">Why minus helps</span></a></li><li value="3"><a href="problem-15-3-counting-pairs.html" data-lesson="problem-15-3-counting-pairs"><span class="n">3</span><span class="t">Counting pairs</span></a></li><li value="4"><a href="problem-15-4-long-sums-short-ways.html" data-lesson="problem-15-4-long-sums-short-ways" aria-current="page"><span class="n">4</span><span class="t">Long sums, short ways</span></a></li><li value="5"><a href="problem-15-5-plus-is-harder.html" data-lesson="problem-15-5-plus-is-harder"><span class="n">5</span><span class="t">Plus is harder</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-15-4-long-sums-short-ways"><p class="where"><a href="plus-and-minus.html">Plus is harder than minus</a>, lesson 4 of 5</p><h1>Long sums, short ways</h1>
+
+<p>How hard is a formula? Do not count how long it is when written out. Count the <strong>steps</strong>: how many additions and multiplications you need if you may use every intermediate result again.</p>
+<p>Here is an example. <span class="g">Take one number from each pair</span> and multiply them. Do this for all choices and add up. For 20 pairs these are more than a million products. But there is a short way: <strong>add up each pair first, then multiply the sums.</strong></p>
+<figure class="demo" data-demo="px-short"><figcaption>Add more pairs. Compare the sum written out with the short way.</figcaption></figure>
+<p>Leslie Valiant sorted formulas into two classes.</p>
+<ul><li><strong>VP:</strong> there is <span class="a">a short way</span>. The determinant belongs here.</li><li><strong>VNP:</strong> the formula is a sum, perhaps gigantic, of products that are <span class="g">easy to name</span>. The permanent belongs here.</li></ul>
+<p>Every formula in VP is also in VNP. In 1979 Valiant asked whether the reverse is true: does <strong>every</strong> such gigantic sum have a short way, if one is only clever enough?</p>
+<section class="theorem" id="valiant-s-conjecture-1979"><h2>Valiant's conjecture (1979)</h2><p><span class="a">VP</span> and <span class="a">VNP</span> are different. In particular there is no short way for <span class="g">the permanent</span>.</p></section>
+<p>This is the little sister of the great question <a href="problem-04-3-all-puzzles-are-one.html">P or NP</a>. There one asks about puzzles, here about formulas. Whoever wants to prove that P and NP are different by the usual way must first separate VP and VNP. So this was regarded as the practice slope.</p>
+<details><summary>How a mathematician would write it</summary><p>VP: families of polynomials of polynomially bounded degree with arithmetic circuits of polynomial size. VNP: sums of such polynomials over all <span class="m">0</span>-<span class="m">1</span> values of polynomially many extra variables. The permanent is VNP-complete in characteristic other than 2.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="depth-reduction-valiant-and-others-1983"><h3>Depth reduction (Valiant and others, 1983)</h3><p>Every <span class="a">short way</span> can be reordered so that <span class="g">many steps run at the same time</span>.</p><p class="use">That is why such calculations suit computers with many processors.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Shortcuts save energy and time, millions of times every day. To know that there is no shortcut is just as valuable: then one can stop looking for it.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How do we measure how hard a formula is?</legend><button type="button" data-ok="1">By the number of steps on the best way</button><button type="button" data-ok="0">By its length when written out</button>
+      <p class="why" role="status" hidden>A sum with a million products can have a way of 39 steps.</p></fieldset>
+<fieldset class="q"><legend>What is typical of VNP?</legend><button type="button" data-ok="1">A huge sum whose single products are easy to name</button><button type="button" data-ok="0">Formulas without plus signs</button>
+      <p class="why" role="status" hidden>The question is whether the sum has a short way.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>VP contains the formulas with a short way, VNP the huge sums of simple products. Valiant guessed that the two are different.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-15-5-plus-is-harder.html" data-finish>Finish and go to “Plus is harder”</a>
+<a href="problem-15-3-counting-pairs.html">Back to “Counting pairs”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

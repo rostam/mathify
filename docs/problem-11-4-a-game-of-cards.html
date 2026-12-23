@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A game of cards | Mathify</title><meta name="description" content="Sunflowers in a famous card game.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Sunflowers in lists</h2></div>
+<ol><li value="1"><a href="problem-11-1-clubs-and-petals.html" data-lesson="problem-11-1-clubs-and-petals"><span class="n">1</span><span class="t">Clubs and petals</span></a></li><li value="2"><a href="problem-11-2-a-small-town.html" data-lesson="problem-11-2-a-small-town"><span class="n">2</span><span class="t">A small town</span></a></li><li value="3"><a href="problem-11-3-how-many-are-enough.html" data-lesson="problem-11-3-how-many-are-enough"><span class="n">3</span><span class="t">How many are enough?</span></a></li><li value="4"><a href="problem-11-4-a-game-of-cards.html" data-lesson="problem-11-4-a-game-of-cards" aria-current="page"><span class="n">4</span><span class="t">A game of cards</span></a></li><li value="5"><a href="problem-11-5-a-fixed-factor.html" data-lesson="problem-11-5-a-fixed-factor"><span class="n">5</span><span class="t">A fixed factor</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-11-4-a-game-of-cards"><p class="where"><a href="sunflowers.html">Sunflowers in lists</a>, lesson 4 of 5</p><h1>A game of cards</h1>
+
+<p>Perhaps you know the card game <strong>SET</strong>. Each card has four features: number, colour, shape and filling. For each feature there are three possibilities. Three cards form a "set" if every feature is <strong>the same on all three or different on all three</strong>.</p>
+<figure class="demo" data-demo="px-cards"><figcaption>Tap three cards. Is each feature all the same or all different?</figcaption></figure>
+<p>That is exactly the sunflower rule. Think of a card as a club whose members are "red", "two", "oval" and "striped". A feature that two cards share and the third does not is like a person who is in exactly two of three clubs.</p>
+<section class="theorem" id="cards-without-a-set-pellegrino-1971"><h2>Cards without a set (Pellegrino, 1971)</h2><p>Among the <span class="a">81 cards</span> you can lay down <span class="a">20</span> without <span class="g">a set</span>. With 21 cards there is always one.</p></section>
+<p>What if the cards had 10 features, or 1,000? The number of cards without a set grows, but only by a fixed factor that is <strong>smaller than 3</strong>. This was found in 2016 by Ernie Croot, Vsevolod Lev and Péter Pál Pach, and then by Jordan Ellenberg and Dion Gijswijt. The proof takes barely a page, and experts had not seen it coming.</p>
+<p>It also solved a sister question of the sunflower problem, in which the town is small. The question of Erdős and Rado, with towns of any size, stayed open.</p>
+<details><summary>How a mathematician would write it</summary><p>A cap set is a subset of <span class="m"><i>F</i><sub>3</sub><sup><i>n</i></sup></span> without three points on a line. Its largest size in dimension 4 is 20. Ellenberg and Gijswijt: at most <span class="m">2.756<sup><i>n</i></sup></span> up to a constant. By a result of Alon, Shpilka and Umans this implies the Erdős–Szemerédi sunflower conjecture for three petals.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-cap-set-theorem-2016"><h3>The cap set theorem (2016)</h3><p><span class="g">Card collections</span> without a set become <span class="a">a vanishing share</span> of all cards, the more features there are.</p><p class="use">In 2023 an AI system of Google DeepMind found larger collections for eight features than people had.</p></div></section><section class="matters"><h2>Why it matters</h2><p>A game for children leads straight to research. The short proof about cards showed that such questions can suddenly become easy with the right idea.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Two cards are red, the third is green. Can they form a set?</legend><button type="button" data-ok="1">No</button><button type="button" data-ok="0">Yes, if everything else fits</button>
+      <p class="why" role="status" hidden>For every feature the rule is: all the same or all different.</p></fieldset>
+<fieldset class="q"><legend>What does the card game have to do with sunflowers?</legend><button type="button" data-ok="1">It is the same rule, for sets of features</button><button type="button" data-ok="0">The cards show flowers</button>
+      <p class="why" role="status" hidden>A feature shared by exactly two cards spoils everything.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In the game SET you look for sunflowers without knowing it. There, a bound with a fixed factor has been known since 2016.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-11-5-a-fixed-factor.html" data-finish>Finish and go to “A fixed factor”</a>
+<a href="problem-11-3-how-many-are-enough.html">Back to “How many are enough?”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

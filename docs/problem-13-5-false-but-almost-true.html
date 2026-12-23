@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>False, but almost true | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Colours and hidden cliques</h2></div>
+<ol><li value="1"><a href="problem-13-1-four-colours.html" data-lesson="problem-13-1-four-colours"><span class="n">1</span><span class="t">Four colours</span></a></li><li value="2"><a href="problem-13-2-shrinking.html" data-lesson="problem-13-2-shrinking"><span class="n">2</span><span class="t">Shrinking a network</span></a></li><li value="3"><a href="problem-13-3-hadwigers-guess.html" data-lesson="problem-13-3-hadwigers-guess"><span class="n">3</span><span class="t">Hadwiger's guess</span></a></li><li value="4"><a href="problem-13-4-no-three-strangers.html" data-lesson="problem-13-4-no-three-strangers"><span class="n">4</span><span class="t">No three strangers</span></a></li><li value="5"><a href="problem-13-5-false-but-almost-true.html" data-lesson="problem-13-5-false-but-almost-true" aria-current="page"><span class="n">5</span><span class="t">False, but almost true</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-13-5-false-but-almost-true"><p class="where"><a href="hidden-cliques.html">Colours and hidden cliques</a>, lesson 5 of 5</p><h1>False, but almost true</h1>
+
+<p>On 6 October 2026 OpenAI published a long paper with a short message.</p>
+<section class="theorem" id="hadwiger-s-conjecture-is-false-announced-in-2026"><h2>Hadwiger's conjecture is false (announced in 2026)</h2><p>There are <span class="g">huge networks without three strangers</span> that need at least <span class="a">0.5 × n</span> colours but hide only a clique of about <span class="a">0.35 × n</span> dots.</p></section>
+
+<figure class="demo" data-demo="px-gap"><figcaption>Compare the two amounts. What would Hadwiger have expected?</figcaption></figure>
+<p>So there is another reason for many colours, one without a hidden clique.</p>
+<h2>How do you build something like that?</h2>
+<p>The exceptions are found with <strong>controlled chance</strong>. The authors decide by chance who is a stranger to whom, but with rules that forbid three strangers. Then they show that a large hidden clique would need so many lucky coincidences that it practically never occurs. If something almost never happens, there is at least one case in which it does not.</p>
+<p>It follows that the networks exist. But <strong>nobody has seen one</strong>. The paper does not say how large they are, only that they are large enough.</p>
+<h2>The good news</h2>
+<p>Two days earlier Sergey Norin and Raphael Steiner had announced the opposite direction: the hidden clique can only be smaller by <strong>a fixed factor</strong>. They say openly that an AI model of OpenAI developed the proof under their guidance. The mathematician Bogdan Grechuk sums it up like this: Hadwiger's conjecture is false but almost true.</p>
+<h2>Has it been checked?</h2>
+<p>The counterexample has been checked by computer in Lean, for ordinary colourings. By 23 December 2026 we found no independent check by an expert on networks.</p>
+<h2>What is still open</h2>
+<ul><li>What is the smallest exception? Can one write it down?</li><li>Is the conjecture true for <span class="m"><i>k</i> = 7</span>?</li><li>How large is the best factor? It is at least 1.44.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-linear-hadwiger-theorem-norin-and-steiner-announced-in-2026"><h3>The linear Hadwiger theorem (Norin and Steiner, announced in 2026)</h3><p>A network that needs <span class="a"><span class="m"><i>k</i></span> colours</span> hides a clique of at least <span class="g">a fixed share of <span class="m"><i>k</i></span></span>.</p><p class="use">So Hadwiger was wrong only by a factor.</p></div><div class="fact" id="the-probabilistic-method-erdo-s-1947"><h3>The probabilistic method (Erdős, 1947)</h3><p>If <span class="g">a random object</span> has a property with <span class="a">a chance above zero</span>, then such an object exists.</p><p class="use">One can prove that something exists without ever seeing it.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Failed conjectures are progress too. This one led to eighty years of good mathematics, and now one knows how much of it remains.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What do the new networks show?</legend><button type="button" data-ok="1">Many colours can be needed without a large hidden clique</button><button type="button" data-ok="0">The Four Colour Theorem is false</button>
+      <p class="why" role="status" hidden>For maps nothing changes. The Four Colour Theorem remains proved.</p></fieldset>
+<fieldset class="q"><legend>Has one of these networks been written down?</legend><button type="button" data-ok="1">No, only their existence is shown</button><button type="button" data-ok="0">Yes, it has 12 dots</button>
+      <p class="why" role="status" hidden>Chance proves that there is one, without naming it.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from 2026 Hadwiger's conjecture is false for huge networks. According to other papers it is true up to a fixed factor.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="hidden-cliques.html" data-finish>Finish the course</a>
+<a href="problem-13-4-no-three-strangers.html">Back to “No three strangers”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

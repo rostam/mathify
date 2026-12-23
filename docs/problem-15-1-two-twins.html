@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two twins | Mathify</title><meta name="description" content="One sign makes the difference.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Plus is harder than minus</h2></div>
+<ol><li value="1"><a href="problem-15-1-two-twins.html" data-lesson="problem-15-1-two-twins" aria-current="page"><span class="n">1</span><span class="t">Two twins</span></a></li><li value="2"><a href="problem-15-2-why-minus-helps.html" data-lesson="problem-15-2-why-minus-helps"><span class="n">2</span><span class="t">Why minus helps</span></a></li><li value="3"><a href="problem-15-3-counting-pairs.html" data-lesson="problem-15-3-counting-pairs"><span class="n">3</span><span class="t">Counting pairs</span></a></li><li value="4"><a href="problem-15-4-long-sums-short-ways.html" data-lesson="problem-15-4-long-sums-short-ways"><span class="n">4</span><span class="t">Long sums, short ways</span></a></li><li value="5"><a href="problem-15-5-plus-is-harder.html" data-lesson="problem-15-5-plus-is-harder"><span class="n">5</span><span class="t">Plus is harder</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-15-1-two-twins"><p class="where"><a href="plus-and-minus.html">Plus is harder than minus</a>, lesson 1 of 5</p><h1>Two twins</h1>
+
+<p>Here is a table with four numbers. Multiply <strong>crosswise</strong> and combine the two products. With a minus you get <span class="a">the determinant</span>, with a plus <span class="g">the permanent</span>.</p>
+<ul><li><span class="a">Determinant:</span> <span class="m"><i>a</i> × <i>d</i> − <i>b</i> × <i>c</i></span></li><li><span class="g">Permanent:</span> <span class="m"><i>a</i> × <i>d</i> + <i>b</i> × <i>c</i></span></li></ul>
+<p>For larger tables it works the same way. Choose <span class="g">one cell from each row</span>, so that no two lie in the same column. Multiply the chosen numbers. Do this for all possible choices and add everything up. For the determinant half of the products get a minus sign.</p>
+<figure class="demo" data-demo="px-signs"><figcaption>Go through all choices. Both twins use the same products.</figcaption></figure>
+<p>So the two are twins. They consist of the same products, and only the signs differ. One would think that they are equally hard to calculate.</p>
+<section class="theorem" id="the-number-of-choices"><h2>The number of choices</h2><p>A table with <span class="m"><i>n</i></span> rows has <span class="a"><span class="m"><i>n</i>! = 1 × 2 × … × <i>n</i></span></span> <span class="g">choices</span>. For 20 rows these are more than two million times a million times a million.</p></section>
+<p>Nobody can write down so many products. And yet your computer calculates the determinant of a table with 20 rows in an instant. For the permanent it has to toil. <strong>Why?</strong> This course is about that.</p>
+<details><summary>How a mathematician would write it</summary><p><span class="m"><i>d</i><i>e</i><i>t</i> <i>A</i> = Σ <i>s</i><i>g</i><i>n</i>(σ) ∏ <i>a</i><sub><i>i</i>,σ(<i>i</i>)</sub></span> and <span class="m"><i>p</i><i>e</i><i>r</i> <i>A</i> = Σ ∏ <i>a</i><sub><i>i</i>,σ(<i>i</i>)</sub></span>, where <span class="m">σ</span> runs through all permutations. The sign is <span class="m">+1</span> or <span class="m">−1</span>, depending on whether the permutation is made of an even or odd number of swaps.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="equal-rows"><h3>Equal rows</h3><p>If two <span class="g">rows</span> of a table are equal, its determinant is <span class="a">0</span>.</p><p class="use">Every product then appears twice, with opposite signs. The permanent has no such trick.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The determinant tells whether a system of equations has a single solution, and by what factor a machine enlarges areas. It is among the most useful numbers in mathematics.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What distinguishes the determinant from the permanent?</legend><button type="button" data-ok="1">Only the signs</button><button type="button" data-ok="0">The permanent uses other products</button>
+      <p class="why" role="status" hidden>The products are the same.</p></fieldset>
+<fieldset class="q"><legend>How many choices does a table with 4 rows have?</legend><button type="button" data-ok="1">24</button><button type="button" data-ok="0">16</button>
+      <p class="why" role="status" hidden>1 × 2 × 3 × 4 = 24.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Determinant and permanent add up the same products, one with alternating signs, the other without. The number of products explodes.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-15-2-why-minus-helps.html" data-finish>Finish and go to “Why minus helps”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,15 +1,24 @@
 ---
 title: Glossary
-blurb: The special words of all ten courses, each in a sentence or two.
+blurb: The special words of all fifteen courses, each in a sentence or two.
 ---
+3-SAT
+The puzzle with switches and wishes of three parts each (lesson 4.1).
+
 Approximation
 A result that is guaranteed to be close to the best one (lesson 5.3).
 
 Arithmetic progression
 Numbers with equal steps, such as 3, 7, 11. In this course we say evenly spaced run (lesson 2.1).
 
+Box dimension
+A number that says how quickly the number of touched boxes grows when the boxes get smaller (lesson 14.3).
+
 Chromatic number
 The smallest number of colours that is enough (lesson 1.1).
+
+Clique
+A group of dots in a network that are all linked to one another (lesson 13.2).
 
 Clock
 A world with only finitely many numbers, in which you start again at 0 after the last one. Mathematicians say modulo (lesson 6.5).
@@ -17,8 +26,14 @@ A world with only finitely many numbers, in which you start again at 0 after the
 Conjecture
 A statement that many believe and nobody has proved yet.
 
+Determinant
+A sum of products from a square table, in which half of the products get a minus sign (lesson 15.1).
+
 Diffeomorphic
 The same without any kink on the way. In this course: smoothly the same (lesson 10.2).
+
+Drawer principle
+If there are more things than drawers, two things share a drawer. It is also called the pigeonhole principle (lesson 12.2).
 
 Elliptic curve
 A curve such as $y^2 = x^3 - 2$, whose points can be added (lesson 8.2).
@@ -32,6 +47,9 @@ The number that says how the work grows with the size of the tables (lesson 3.3)
 Exponential
 Growing by the same factor again and again, such as doubling (lesson 4.2).
 
+Hadwiger number
+The size of the largest clique that you can find in a network by shrinking (lesson 13.2).
+
 Homeomorphic
 The same if everything is made of rubber (lesson 10.2).
 
@@ -40,6 +58,12 @@ A well-founded belief on which others build (lesson 4.4).
 
 Invariant
 A feature that does not change when you bend and pull (lesson 10.4).
+
+Irrationality exponent
+A number that says how closely fractions can approach a number, again and again. It is at least 2 if the number is not a fraction (lesson 12.3).
+
+Kakeya set
+A set that contains a needle of length 1 in every direction (lesson 14.2).
 
 Knot
 A closed loop of string in space (lesson 10.4).
@@ -50,6 +74,9 @@ A language in which proofs are written so that a computer can check every step. 
 Max-Cut
 Dividing a network into two teams so that as many links as possible are split (lesson 5.3).
 
+Minor
+What remains of a network when you remove dots or lines, or melt linked dots together (lesson 13.2).
+
 NP
 The puzzles whose solutions are quick to check (lesson 4.3).
 
@@ -58,6 +85,9 @@ A puzzle of this kind into which all others can be translated (lesson 4.3).
 
 P
 The puzzles that can be solved quickly (lesson 4.3).
+
+Permanent
+The twin of the determinant, with plus signs only. It counts pairings (lesson 15.3).
 
 Preprint
 A paper that has been made public but has not yet been reviewed for a journal.
@@ -74,17 +104,20 @@ The product of the different primes of a number, each taken once (lesson 7.1).
 Rank
 The number of independent starting points on an elliptic curve (lesson 8.3).
 
+Sunflower
+Several sets of which any two share exactly the same elements (lesson 11.1).
+
 Tensor
 A cube of numbers, or an even higher arrangement, just as a table is a square of numbers (lesson 3.4).
-
-3-SAT
-The puzzle with switches and wishes of three parts each (lesson 4.1).
 
 Undecidable
 A question type for which no method can always give the right answer (lesson 9.2).
 
 Unique game
 A network of rules in which each answer decides its neighbours (lesson 5.1).
+
+VP and VNP
+Two classes of formulas: those with a short way, and huge sums of products that are easy to name (lesson 15.4).
 
 Zero
 A place at which a function has the value 0 (lesson 6.3).

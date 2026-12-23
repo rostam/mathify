@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A small town | Mathify</title><meta name="description" content="Clubs with only two members.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Sunflowers in lists</h2></div>
+<ol><li value="1"><a href="problem-11-1-clubs-and-petals.html" data-lesson="problem-11-1-clubs-and-petals"><span class="n">1</span><span class="t">Clubs and petals</span></a></li><li value="2"><a href="problem-11-2-a-small-town.html" data-lesson="problem-11-2-a-small-town" aria-current="page"><span class="n">2</span><span class="t">A small town</span></a></li><li value="3"><a href="problem-11-3-how-many-are-enough.html" data-lesson="problem-11-3-how-many-are-enough"><span class="n">3</span><span class="t">How many are enough?</span></a></li><li value="4"><a href="problem-11-4-a-game-of-cards.html" data-lesson="problem-11-4-a-game-of-cards"><span class="n">4</span><span class="t">A game of cards</span></a></li><li value="5"><a href="problem-11-5-a-fixed-factor.html" data-lesson="problem-11-5-a-fixed-factor"><span class="n">5</span><span class="t">A fixed factor</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-11-2-a-small-town"><p class="where"><a href="sunflowers.html">Sunflowers in lists</a>, lesson 2 of 5</p><h1>A small town</h1>
+
+<p>Let us make the clubs as small as possible: <strong>two members each</strong>. Then you can draw them. People are dots, and a club is a <span class="g">line</span> between two dots.</p>
+<p>What does a sunflower with three petals look like now? There are just two kinds.</p>
+<ul><li><strong>A star:</strong> three lines that meet in one dot. This dot is the core.</li><li><strong>Three loose lines:</strong> no two of them touch. The core is empty.</li></ul>
+<figure class="demo" data-demo="px-pairs"><figcaption>Tap two dots to join them. How many lines can you draw without a star of three and without three loose lines?</figcaption></figure>
+<p>Try it for a while. You will get to six, and then it stops.</p>
+<section class="theorem" id="the-first-limit"><h2>The first limit</h2><p>If all clubs have <span class="a">2 members</span>, then among <span class="a">7 clubs</span> there are always three that form <span class="g">a sunflower</span>. With 6 clubs you can still avoid it.</p></section>
+<p>The best answer consists of two separate triangles. Each dot has only two lines, so there is no star. And of three lines, two always lie in the same triangle, where they touch.</p>
+<p>The surprising part is that the <strong>number of people does not matter</strong>. The town may have a million inhabitants. If the clubs are small and there are enough of them, a sunflower appears.</p>
+<details><summary>How a mathematician would write it</summary><p>Write <span class="m"><i>M</i><sub><i>r</i></sub>(<i>k</i>)</span> for the largest number of <span class="m"><i>k</i></span>-element sets without an <span class="m"><i>r</i></span>-sunflower. Then <span class="m"><i>M</i><sub>3</sub>(1) = 2</span> and <span class="m"><i>M</i><sub>3</sub>(2) = 6</span>. Both can be checked by hand or by computer.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="why-seven-are-too-many"><h3>Why seven are too many</h3><p>A <span class="g">drawing</span> in which no dot has 3 lines and no 3 lines are loose has at most <span class="a">6 lines</span>.</p><p class="use">The computer behind this page has gone through all drawings with six dots.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Trying the smallest case is the best habit in mathematics. Here you can see the whole problem in one drawing, and you already meet the main surprise: the number of people is unimportant.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What is a sunflower among clubs of two?</legend><button type="button" data-ok="1">A star of three lines, or three loose lines</button><button type="button" data-ok="0">A triangle</button>
+      <p class="why" role="status" hidden>In a triangle any two lines share a dot, but each time a different one.</p></fieldset>
+<fieldset class="q"><legend>Does a larger town help you to avoid sunflowers?</legend><button type="button" data-ok="1">No, only the size and number of the clubs count</button><button type="button" data-ok="0">Yes, there is more room</button>
+      <p class="why" role="status" hidden>More room even makes it easier to find three clubs that are separate.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>With clubs of two, six are possible without a sunflower and seven are not. The size of the town plays no role.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-11-3-how-many-are-enough.html" data-finish>Finish and go to “How many are enough?”</a>
+<a href="problem-11-1-clubs-and-petals.html">Back to “Clubs and petals”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

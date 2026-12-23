@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measuring dust | Mathify</title><meta name="description" content="Dimension for thin sets.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>The turning needle</h2></div>
+<ol><li value="1"><a href="problem-14-1-turning-a-needle.html" data-lesson="problem-14-1-turning-a-needle"><span class="n">1</span><span class="t">Turning a needle</span></a></li><li value="2"><a href="problem-14-2-almost-no-space.html" data-lesson="problem-14-2-almost-no-space"><span class="n">2</span><span class="t">Almost no space</span></a></li><li value="3"><a href="problem-14-3-measuring-dust.html" data-lesson="problem-14-3-measuring-dust" aria-current="page"><span class="n">3</span><span class="t">Measuring dust</span></a></li><li value="4"><a href="problem-14-4-needles-in-space.html" data-lesson="problem-14-4-needles-in-space"><span class="n">4</span><span class="t">Needles in space</span></a></li><li value="5"><a href="problem-14-5-needles-and-waves.html" data-lesson="problem-14-5-needles-and-waves"><span class="n">5</span><span class="t">Needles and waves</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-14-3-measuring-dust"><p class="where"><a href="turning-needles.html">The turning needle</a>, lesson 3 of 5</p><h1>Measuring dust</h1>
+
+<p>A line has area zero, and so has a cloud of dust. But they are not equally thin. To compare them, one counts <strong>boxes</strong>.</p>
+<p>Put a grid over the set and count the <span class="g">boxes it touches</span>. Then halve the width of the boxes and count again. By what factor does the number grow?</p>
+<ul><li>For a line: by <span class="a">2</span>. Dimension 1.</li><li>For a full square: by <span class="a">4</span>. Dimension 2.</li><li>For something in between: by <span class="a">3</span>, for example. Then the dimension is a <strong>number with decimals</strong>.</li></ul>
+<figure class="demo" data-demo="px-boxes"><figcaption>Choose a set and make the boxes smaller. Watch the factor.</figcaption></figure>
+<p>The dust in the figure is a surprise. It consists of nothing but separate points, and yet it has dimension 1, just like a line.</p>
+<section class="theorem" id="kakeya-in-the-plane-davies-1971"><h2>Kakeya in the plane (Davies, 1971)</h2><p>Every <span class="g">flat Kakeya set</span> has <span class="a">dimension 2</span>, even if its area is zero.</p></section>
+<p>So a flat Kakeya set is thin, but only by a hair. For counting boxes it is as thick as the whole plane.</p>
+<p>In space there are more directions, but also more room to hide. Is the dimension 3 there? And in the fourth dimension 4? That is the <strong>Kakeya conjecture</strong>.</p>
+<details><summary>How a mathematician would write it</summary><p>Box dimension: if <span class="m"><i>N</i>(δ)</span> boxes of side <span class="m">δ</span> are needed, it is the limit of <span class="m"><i>l</i><i>o</i><i>g</i> <i>N</i>(δ) / <i>l</i><i>o</i><i>g</i>(1/δ)</span>. The conjecture is stated for the Hausdorff dimension, a finer notion: every Kakeya set in <span class="m"><i>R</i><sup><i>n</i></sup></span> has Hausdorff dimension <span class="m"><i>n</i></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-sierpinski-triangle"><h3>The Sierpinski triangle</h3><p>A <span class="g">triangle with ever smaller holes</span> has <span class="a">dimension 1.585</span>.</p><p class="use">Halve the boxes, and you need three times as many.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Coastlines, clouds and lungs are not smooth. With box counting one can say how rough they are, and compare them with one number.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>When the boxes are halved, three times as many are touched. What is the dimension?</legend><button type="button" data-ok="1">Between 1 and 2</button><button type="button" data-ok="0">Exactly 3</button>
+      <p class="why" role="status" hidden>Factor 2 would be dimension 1, and factor 4 would be dimension 2.</p></fieldset>
+<fieldset class="q"><legend>What does the Kakeya conjecture say for space?</legend><button type="button" data-ok="1">Every Kakeya set there has dimension 3</button><button type="button" data-ok="0">Every Kakeya set there has a volume</button>
+      <p class="why" role="status" hidden>The volume can be zero all the same.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Dimension says how the number of touched boxes grows. Flat Kakeya sets have the full dimension 2. The conjecture says the same for every space.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-14-4-needles-in-space.html" data-finish>Finish and go to “Needles in space”</a>
+<a href="problem-14-2-almost-no-space.html">Back to “Almost no space”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

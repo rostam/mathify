@@ -206,3 +206,114 @@ Biologists use knot invariants to study how enzymes cut and join the strands of 
 Dimension four is the dimension of space and time. If even the simplest closed world has several smooth forms there, that is a deep fact about the dimension we live in.
 + Freedman's Theorem (1982) | A closed four-dimensional shape in which {g:everything can be pulled together} is, as rubber, {a:the 4-sphere}. | It provides half of the new result: that the new shapes are spheres at all.
 + Pieces that are needed | The ordinary sphere can be built from just {a:two} {g:pieces}. The new ones, according to the paper, always need further pieces of two special kinds. | So you cannot simplify them, however much you tidy up.
+
+@ 51
+Sunflowers are pieces of order in a heap of lists. Lists are everywhere: shopping baskets, groups of friends, switches in a computer chip. Where there is a sunflower, many lists can be replaced by their core.
++ Three separate sets | {g:Sets} that have nothing in common always form {a:a sunflower}. | So a family without sunflowers must be closely interwoven.
+
+@ 52
+Trying the smallest case is the best habit in mathematics. Here you can see the whole problem in one drawing, and you already meet the main surprise: the number of people is unimportant.
++ Why seven are too many | A {g:drawing} in which no dot has 3 lines and no 3 lines are loose has at most {a:6 lines}. | The computer behind this page has gone through all drawings with six dots.
+
+@ 53
+The question sounds like a detail, but it decides whether the lemma can be used. Many methods in computer science work far better with a fixed factor than with a growing one.
++ The breakthrough of 2019 | The factor for each member need only be about as large as {a:the logarithm of $k$}. | The new idea was to look at {g:random parts} of the town.
++ Random graphs (Frankston, Kahn, Narayanan and Park, 2019) | The same idea shows when {g:a random network} suddenly contains {a:a wanted pattern}. | A tool made for flowers solved an old question about chance.
+
+@ 54
+A game for children leads straight to research. The short proof about cards showed that such questions can suddenly become easy with the right idea.
++ The cap set theorem (2016) | {g:Card collections} without a set become {a:a vanishing share} of all cards, the more features there are. | In 2023 an AI system of Google DeepMind found larger collections for eight features than people had.
+
+@ 55
+Tables and flowers seem to have nothing to do with each other. Yet the papers on both appeared on the same day and use the same new idea. Such bridges are what mathematicians hope for most.
++ The weaker sister (Bucić, He and Lee, 2026) | A family of {g:subsets of $n$ people} without a sunflower has at most {a:$c^n$} members, with $c$ smaller than 2. | This was proved in October 2026 by three mathematicians, who say that a key step came from an AI model.
+
+@ 56
+Computers, gears and calendars all work with fractions in place of exact numbers. A leap year every four years is nothing but a good fraction for the length of the year.
++ Squaring the circle (Lindemann, 1882) | {a:$π$} does not solve any {g:equation} with whole numbers. | So you can never draw a square with the area of a circle using ruler and compass.
+
+@ 57
+The drawer principle needs no calculation at all, and yet it finds structure where nobody expects any. It is one of the most useful simple ideas in mathematics.
++ Continued fractions | Whoever writes {a:$π = 3 + 1/(7 + 1/(15 + …))$} finds {g:all the best fractions} one after another. | After 3, 22/7 and 333/106 comes 355/113.
+
+@ 58
+With a single number you can say how "nearly a fraction" something is. Such numbers also decide whether a swinging system gets into dangerous rhythm.
++ Liouville's Theorem (1844) | Numbers that solve {g:an equation of degree $d$} have an exponent of at most {a:$d$}. | With it Liouville found the first numbers that solve no equation at all.
++ Khinchin's Theorem (1924) | For {g:almost every number} the exponent is {a:2}. | Whoever picks a number at random gets exponent 2. But π was not picked at random.
+
+@ 59
+The example shows what the exponent is good for. A question about infinitely many additions turns into a question about one single number.
++ Small divisors (Kolmogorov, Arnold and Moser, from 1954) | {g:Orbits of planets} stay orderly if the ratios of their periods are {a:badly approached by fractions}. | Behind this is the same trouble with almost vanishing numbers at the bottom.
+
+@ 60
+For more than seventy years the bound had crept down slowly. François Charles thinks that no new theory was missing, only the belief that the old one could reach so far.
++ Catalan's constant (announced in 2026) | The sum {a:$1 − 1/9 + 1/25 − 1/49 + …$} is not {g:a fraction}. | Another paper from the same collection. It too has been checked by computer.
++ Apéry's Theorem (1978) | The sum {a:$1 + 1/8 + 1/27 + 1/64 + …$} is not {g:a fraction}. | When Roger Apéry presented the proof, hardly anybody in the room believed it.
+
+@ 61
+Whoever can colour can also plan. Examinations that share students must take place at different times, just as neighbouring countries need different colours.
++ The Five Colour Theorem (Heawood, 1890) | Every {g:map} can be coloured with {a:5 colours}. | This takes only one page. The step from five to four took 86 years more.
+
+@ 62
+Shrinking keeps what is essential and leaves out detail. With this idea computers can solve many network problems that would otherwise be hopeless.
++ The Robertson–Seymour Theorem (2004) | In every {g:infinite list of networks} there is one that can be found inside {a:a later one} by shrinking. | The proof takes more than 500 pages in 20 papers.
++ Kuratowski's Theorem (1930) | The same {g:two small networks} decide about crossings, even if you only {a:stretch lines} in place of shrinking. | It is the older brother of Wagner's Theorem.
+
+@ 63
+Good conjectures explain. This one would have given a single reason for all difficulties in colouring, and it inspired three generations of researchers.
++ Hajós's conjecture falls (Catlin, 1979) | If you may only {g:stretch lines} in place of shrinking, the claim is {a:false}. | So there was a warning. A close relative of the conjecture had already failed.
++ The random test (Bollobás, Catlin and Erdős, 1980) | For {g:almost all networks} Hadwiger's conjecture is {a:true}. | Whoever looks for an exception cannot simply throw dice.
+
+@ 64
+Those who look for an exception should not search blindly. They ask where the claim is most likely to break, and they choose cases that can be calculated easily.
++ The Duchet–Meyniel Theorem (1982) | A party of {g:$n$ guests without three strangers} hides a clique of at least {a:$n ÷ 3$}. | For four decades the factor one third could hardly be improved.
++ Ramsey's Theorem (1930) | Among {a:6 people} there are always {g:three who all know each other or three strangers}. | In a large party without three strangers there must therefore be large groups of friends.
+
+@ 65
+Failed conjectures are progress too. This one led to eighty years of good mathematics, and now one knows how much of it remains.
++ The linear Hadwiger theorem (Norin and Steiner, announced in 2026) | A network that needs {a:$k$ colours} hides a clique of at least {g:a fixed share of $k$}. | So Hadwiger was wrong only by a factor.
++ The probabilistic method (Erdős, 1947) | If {g:a random object} has a property with {a:a chance above zero}, then such an object exists. | One can prove that something exists without ever seeing it.
+
+@ 66
+A question that a child could ask led to one of the great problems of our time. Anybody who has turned a car in a narrow street knows the feeling.
++ The circle is wasteful | A needle turns in a {g:deltoid} with exactly {a:half} the area of its circle. | The clever part is that turning and sliding happen at the same time.
+
+@ 67
+Our feeling for area fails here completely. Such monsters do not only live in books. In 1971 Charles Fefferman used them to show that a natural method of rebuilding signals from waves goes wrong.
++ Turning in tiny space | For {g:every area above zero}, however small, there is a set in which a needle can be {a:turned completely}. | But in a set of area exactly zero it cannot be turned without a jump.
+
+@ 68
+Coastlines, clouds and lungs are not smooth. With box counting one can say how rough they are, and compare them with one number.
++ The Sierpinski triangle | A {g:triangle with ever smaller holes} has {a:dimension 1.585}. | Halve the boxes, and you need three times as many.
+
+@ 69
+The proof was celebrated as one of the greatest successes of the century so far. It shows how human teams work: ten years of preparation, with each step resting on others.
++ Wolff's hairbrush (1995) | {g:Tubes that all touch one tube} form a hairbrush, and it must be {a:large}. | For many years that was the best idea in space.
++ Dvir's Theorem (2008) | In {g:worlds with finitely many points} the Kakeya conjecture is {a:true}. | The proof fits on about a page and surprised the experts.
+
+@ 70
+Sound, light, earthquakes and radio all consist of waves. The limits for their peaks tell us what can happen in the worst case.
++ Fourier restriction (Stein, 1960s) | Waves whose {g:directions lie on a sphere} cannot {a:pile up too strongly}. | This stands between needles and smoothing in the tower. According to the same paper it is now proved as well.
++ Falconer's distance problem (announced in 2026) | If a {g:dust in the plane} has {a:dimension above 1}, then so many distances occur in it that they have a length. | Another result of the collection from the world of dust. Several mathematicians have since written the proof out.
+
+@ 71
+The determinant tells whether a system of equations has a single solution, and by what factor a machine enlarges areas. It is among the most useful numbers in mathematics.
++ Equal rows | If two {g:rows} of a table are equal, its determinant is {a:0}. | Every product then appears twice, with opposite signs. The permanent has no such trick.
+
+@ 72
+Cancelling is the secret of many fast methods. Whoever understands where it is missing also understands why some calculations stay slow.
++ Pólya's question (Szegő, 1913) | From {a:3 rows} on, no {g:choice of signs} turns the permanent into the determinant of the same table. | With larger tables it can be done. The question is how much larger.
+
+@ 73
+Physicists count in this way how many arrangements a material has. In light computers photons do something like it by themselves, which is why one hopes to find an advantage of quantum computers there.
++ Kasteleyn's Theorem (1961) | On a {g:network without crossings} all pairings can be counted {a:quickly}, by a determinant. | On flat networks the trick with signs works after all.
++ Good approximations (Jerrum, Sinclair and Vigoda, 2001) | The {g:permanent} of a table without minus signs can be {a:approximated} quickly. | Exactly it is hard, nearly it is easy.
+
+@ 74
+Shortcuts save energy and time, millions of times every day. To know that there is no shortcut is just as valuable: then one can stop looking for it.
++ Depth reduction (Valiant and others, 1983) | Every {a:short way} can be reordered so that {g:many steps run at the same time}. | That is why such calculations suit computers with many processors.
+
+@ 75
+It is easy to show that a clever method exists: you write it down. To show that none exists is far harder, and for natural tasks like this one such proofs are very rare.
++ The ladder of formulas (announced in 2026) | {g:Chains, trees and square nets} show that {a:four classes} of formulas are all different. | The same paper from November 2026 separates VP from two simpler classes as well.
++ An older limit (Mignon and Ressayre, 2004) | To write the permanent of {g:$n$ rows} as a determinant one needs at least {a:$n^2 ÷ 2$} rows. | For two decades that was the best known limit of this kind.

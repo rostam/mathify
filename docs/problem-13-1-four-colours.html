@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four colours | Mathify</title><meta name="description" content="Maps and networks.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Colours and hidden cliques</h2></div>
+<ol><li value="1"><a href="problem-13-1-four-colours.html" data-lesson="problem-13-1-four-colours" aria-current="page"><span class="n">1</span><span class="t">Four colours</span></a></li><li value="2"><a href="problem-13-2-shrinking.html" data-lesson="problem-13-2-shrinking"><span class="n">2</span><span class="t">Shrinking a network</span></a></li><li value="3"><a href="problem-13-3-hadwigers-guess.html" data-lesson="problem-13-3-hadwigers-guess"><span class="n">3</span><span class="t">Hadwiger's guess</span></a></li><li value="4"><a href="problem-13-4-no-three-strangers.html" data-lesson="problem-13-4-no-three-strangers"><span class="n">4</span><span class="t">No three strangers</span></a></li><li value="5"><a href="problem-13-5-false-but-almost-true.html" data-lesson="problem-13-5-false-but-almost-true"><span class="n">5</span><span class="t">False, but almost true</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-13-1-four-colours"><p class="where"><a href="hidden-cliques.html">Colours and hidden cliques</a>, lesson 1 of 5</p><h1>Four colours</h1>
+
+<p>How many colours does a map need if neighbouring countries must differ? In 1852 Francis Guthrie coloured the counties of England and noticed that <strong>four were enough</strong>.</p>
+<figure class="demo" data-demo="px-map"><figcaption>Tap the countries to colour them. Can you do it with three colours?</figcaption></figure>
+<p>This little map needs four. The country in the middle touches all others, and the ring around it has five countries, which cannot take turns with two colours.</p>
+<p>Mathematicians draw a dot for each country and a line between neighbours. Then a map becomes <span class="g">a network</span>, and lines never cross. The question is now: how many <span class="a">colours</span> do the dots need so that linked dots differ?</p>
+<section class="theorem" id="the-four-colour-theorem-appel-and-haken-1976"><h2>The Four Colour Theorem (Appel and Haken, 1976)</h2><p>Every <span class="g">network that can be drawn without crossings</span> can be coloured with <span class="a">4 colours</span>.</p></section>
+<p>It was the first famous theorem to be proved with the help of a computer, which went through nearly 2,000 cases. Many people did not like that. In 2005 Georges Gonthier checked the whole proof in a language for computer proofs.</p>
+<p>But why four? What is it in a network that <strong>forces</strong> you to use many colours? That is the subject of this course.</p>
+<details><summary>How a mathematician would write it</summary><p>The chromatic number <span class="m">χ(<i>G</i>)</span> is the smallest number of colours for which adjacent vertices can always be given different colours. For planar graphs <span class="m">χ(<i>G</i>) ≤ 4</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-five-colour-theorem-heawood-1890"><h3>The Five Colour Theorem (Heawood, 1890)</h3><p>Every <span class="g">map</span> can be coloured with <span class="a">5 colours</span>.</p><p class="use">This takes only one page. The step from five to four took 86 years more.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Whoever can colour can also plan. Examinations that share students must take place at different times, just as neighbouring countries need different colours.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What are the dots of the network?</legend><button type="button" data-ok="1">The countries</button><button type="button" data-ok="0">The borders</button>
+      <p class="why" role="status" hidden>A line says that two countries are neighbours.</p></fieldset>
+<fieldset class="q"><legend>What was unusual about the proof of 1976?</legend><button type="button" data-ok="1">A computer went through many cases</button><button type="button" data-ok="0">It fitted on one page</button>
+      <p class="why" role="status" hidden>Nobody could check all the cases by hand.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Maps are networks without crossings, and they need at most four colours. The question is what forces a network to need many colours.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-13-2-shrinking.html" data-finish>Finish and go to “Shrinking a network”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plus is harder | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Plus is harder than minus</h2></div>
+<ol><li value="1"><a href="problem-15-1-two-twins.html" data-lesson="problem-15-1-two-twins"><span class="n">1</span><span class="t">Two twins</span></a></li><li value="2"><a href="problem-15-2-why-minus-helps.html" data-lesson="problem-15-2-why-minus-helps"><span class="n">2</span><span class="t">Why minus helps</span></a></li><li value="3"><a href="problem-15-3-counting-pairs.html" data-lesson="problem-15-3-counting-pairs"><span class="n">3</span><span class="t">Counting pairs</span></a></li><li value="4"><a href="problem-15-4-long-sums-short-ways.html" data-lesson="problem-15-4-long-sums-short-ways"><span class="n">4</span><span class="t">Long sums, short ways</span></a></li><li value="5"><a href="problem-15-5-plus-is-harder.html" data-lesson="problem-15-5-plus-is-harder" aria-current="page"><span class="n">5</span><span class="t">Plus is harder</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-15-5-plus-is-harder"><p class="where"><a href="plus-and-minus.html">Plus is harder than minus</a>, lesson 5 of 5</p><h1>Plus is harder</h1>
+
+<p>On 23 November 2026 two companies published proofs of Valiant's conjecture within a few hours: first Anthropic, then OpenAI. OpenAI says its result dates from 6 November.</p>
+<section class="theorem" id="vp-and-vnp-are-different-announced-in-2026"><h2>VP and VNP are different (announced in 2026)</h2><p>There is no short way for <span class="g">the permanent</span>. The number of steps grows faster than <span class="a"><span class="m"><i>n</i><sup>2</sup></span>, <span class="m"><i>n</i><sup>3</sup></span> or any other fixed power</span>.</p></section>
+<p>So one single sign really does make the difference between easy and hard.</p>
+<h2>Cutting a net</h2>
+<p>How do you prove that <strong>no</strong> short way exists? You cannot try them all. OpenAI's later paper looks at formulas that are built like <span class="g">nets</span>. At every knot of the net sits a table, and neighbouring knots must agree.</p>
+<p>Every short way divides the net into two parts, again and again. The two parts can only agree across the <span class="a">lines that are cut</span>. If few lines are cut, little needs to be shared. If many are cut, it becomes expensive.</p>
+<figure class="demo" data-demo="px-net"><figcaption>Choose a net. How many lines must you cut to divide it into two large parts?</figcaption></figure>
+<p>A chain or a tree falls apart with one cut. <strong>A square net does not</strong>: the larger it is, the more lines you have to cut. How expensive that is, the paper measures with the same tool as for <a href="problem-03-5-nine-quarters.html">tables</a> and <a href="problem-11-5-a-fixed-factor.html">sunflowers</a>: prices as distances.</p>
+<h2>Has it been checked?</h2>
+<p>Both proofs have been checked by computer in Lean. Anthropic wrote when it published its proof that no human mathematician had checked it. OpenAI's exact numbers for the growth are not part of the check. Gil Kalai, Scott Aaronson and Lance Fortnow have commented on the result. By 23 December 2026 we found no complete review.</p>
+<h2>What is still open</h2>
+<ul><li><strong>P or NP?</strong> That is not decided by this. Puzzles allow tricks that formulas do not know.</li><li>Does the work for the permanent really double with each row? Only a much slower growth is proved.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-ladder-of-formulas-announced-in-2026"><h3>The ladder of formulas (announced in 2026)</h3><p><span class="g">Chains, trees and square nets</span> show that <span class="a">four classes</span> of formulas are all different.</p><p class="use">The same paper from November 2026 separates VP from two simpler classes as well.</p></div><div class="fact" id="an-older-limit-mignon-and-ressayre-2004"><h3>An older limit (Mignon and Ressayre, 2004)</h3><p>To write the permanent of <span class="g"><span class="m"><i>n</i></span> rows</span> as a determinant one needs at least <span class="a"><span class="m"><i>n</i><sup>2</sup> ÷ 2</span></span> rows.</p><p class="use">For two decades that was the best known limit of this kind.</p></div></section><section class="matters"><h2>Why it matters</h2><p>It is easy to show that a clever method exists: you write it down. To show that none exists is far harder, and for natural tasks like this one such proofs are very rare.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Is the question P or NP answered now?</legend><button type="button" data-ok="1">No, only its sister for formulas</button><button type="button" data-ok="0">Yes, both are the same question</button>
+      <p class="why" role="status" hidden>A separation of VP and VNP is a necessary step on the usual way, but not enough.</p></fieldset>
+<fieldset class="q"><legend>Why is the square net hard?</legend><button type="button" data-ok="1">Every division into two large parts cuts many lines</button><button type="button" data-ok="0">It has too many colours</button>
+      <p class="why" role="status" hidden>A tree falls apart with one cut.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to two proofs from 2026 there is no short way for the permanent. So the plus sign is harder than the minus sign.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="plus-and-minus.html" data-finish>Finish the course</a>
+<a href="problem-15-4-long-sums-short-ways.html">Back to “Long sums, short ways”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

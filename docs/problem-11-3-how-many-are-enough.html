@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How many are enough? | Mathify</title><meta name="description" content="The bound of Erdős and Rado.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Sunflowers in lists</h2></div>
+<ol><li value="1"><a href="problem-11-1-clubs-and-petals.html" data-lesson="problem-11-1-clubs-and-petals"><span class="n">1</span><span class="t">Clubs and petals</span></a></li><li value="2"><a href="problem-11-2-a-small-town.html" data-lesson="problem-11-2-a-small-town"><span class="n">2</span><span class="t">A small town</span></a></li><li value="3"><a href="problem-11-3-how-many-are-enough.html" data-lesson="problem-11-3-how-many-are-enough" aria-current="page"><span class="n">3</span><span class="t">How many are enough?</span></a></li><li value="4"><a href="problem-11-4-a-game-of-cards.html" data-lesson="problem-11-4-a-game-of-cards"><span class="n">4</span><span class="t">A game of cards</span></a></li><li value="5"><a href="problem-11-5-a-fixed-factor.html" data-lesson="problem-11-5-a-fixed-factor"><span class="n">5</span><span class="t">A fixed factor</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-11-3-how-many-are-enough"><p class="where"><a href="sunflowers.html">Sunflowers in lists</a>, lesson 3 of 5</p><h1>How many are enough?</h1>
+
+<p>Now let the clubs have 3, 10 or 1,000 members. Erdős and Rado showed that a sunflower must appear here too.</p>
+<p>The idea is a kind of ladder. <strong>Take clubs that do not touch at all, as many as you can.</strong> If there are three, you have a sunflower with an empty core, and you are finished. If there are only two, then <span class="g">every other club</span> must share a member with one of them. So some member is very popular. Look only at the popular member's clubs and take that member out of each. The clubs are now one smaller, and you begin again.</p>
+<section class="theorem" id="the-sunflower-lemma-erdo-s-and-rado-1960"><h2>The Sunflower Lemma (Erdős and Rado, 1960)</h2><p>If the clubs have <span class="m"><i>k</i></span> members each and there are more than <span class="a"><span class="m"><i>k</i>! × 2<sup><i>k</i></sup></span></span> of them, then three of them form <span class="g">a sunflower</span>.</p></section>
+<p>The sign <span class="m"><i>k</i>!</span> means <span class="m">1 × 2 × 3 × … × <i>k</i></span>. It grows faster than anything that doubles. Erdős and Rado felt that this was far too much, and that the truth should be of the form <span class="m"><i>C</i><sup><i>k</i></sup></span>: <strong>with each additional member the limit is multiplied by a fixed number.</strong></p>
+<figure class="demo" data-demo="px-factors"><figcaption>Make the clubs larger. By what factor does the limit grow for each member?</figcaption></figure>
+<p>For sixty years nobody could get rid of the growing factor. In 2019 Ryan Alweiss, Shachar Lovett, Kewen Wu and Jiapeng Zhang pushed it down to about the logarithm of <span class="m"><i>k</i></span>, which grows very slowly. That was a sensation. But slowly growing is not the same as fixed.</p>
+<details><summary>How a mathematician would write it</summary><p>Sunflower Lemma: <span class="m"><i>M</i><sub><i>r</i></sub>(<i>k</i>) ≤ <i>k</i>! (<i>r</i>−1)<sup><i>k</i></sup></span>. Conjecture: for each <span class="m"><i>r</i></span> there is <span class="m"><i>C</i><sub><i>r</i></sub></span> with <span class="m"><i>M</i><sub><i>r</i></sub>(<i>k</i>) ≤ <i>C</i><sub><i>r</i></sub><sup><i>k</i></sup></span>. Alweiss, Lovett, Wu and Zhang, with improvements by Rao and by Bell, Chueluecha and Warnke, reached <span class="m">(<i>C</i> <i>r</i> <i>l</i><i>o</i><i>g</i> <i>k</i>)<sup><i>k</i></sup></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-breakthrough-of-2019"><h3>The breakthrough of 2019</h3><p>The factor for each member need only be about as large as <span class="a">the logarithm of <span class="m"><i>k</i></span></span>.</p><p class="use">The new idea was to look at <span class="g">random parts</span> of the town.</p></div><div class="fact" id="random-graphs-frankston-kahn-narayanan-and-park-2019"><h3>Random graphs (Frankston, Kahn, Narayanan and Park, 2019)</h3><p>The same idea shows when <span class="g">a random network</span> suddenly contains <span class="a">a wanted pattern</span>.</p><p class="use">A tool made for flowers solved an old question about chance.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The question sounds like a detail, but it decides whether the lemma can be used. Many methods in computer science work far better with a fixed factor than with a growing one.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What do you do in the first step of the ladder?</legend><button type="button" data-ok="1">Collect clubs that do not touch each other</button><button type="button" data-ok="0">Count all people</button>
+      <p class="why" role="status" hidden>Three of them would already be a sunflower.</p></fieldset>
+<fieldset class="q"><legend>What did Erdős and Rado want instead of <span class="m"><i>k</i>!</span>?</legend><button type="button" data-ok="1">A fixed factor for each additional member</button><button type="button" data-ok="0">A limit that does not depend on the size of the clubs</button>
+      <p class="why" role="status" hidden>The limit must grow. But it should only grow by a fixed factor each time.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Enough clubs always contain a sunflower. The old limit grows with a factor that itself keeps growing. The conjecture asks for a fixed factor.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-11-4-a-game-of-cards.html" data-finish>Finish and go to “A game of cards”</a>
+<a href="problem-11-2-a-small-town.html">Back to “A small town”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

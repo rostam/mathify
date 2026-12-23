@@ -104,7 +104,7 @@ dl div{display:grid;grid-template-columns:14rem 1fr;gap:.2rem 2rem;padding:1rem 
 .gloss h2{font-size:1.8rem;margin:3rem 0 .5rem}.from{color:var(--soft);font-family:var(--head);font-size:.95rem;white-space:nowrap}
 .top nav{flex-wrap:wrap;row-gap:.2rem}
 
-/* ten short courses */
+/* short courses on great problems */
 .ten{list-style:none;counter-reset:t;margin:2.4rem 0 0;padding:0;border-top:2px solid var(--ink)}
 .ten li{counter-increment:t;display:grid;grid-template-columns:2.6rem minmax(0,19rem) minmax(0,1fr) minmax(0,17rem);gap:.3rem 1.5rem;align-items:baseline;padding:1.3rem 0;border-bottom:1px solid var(--rule)}
 .ten li::before{content:counter(t);font:600 1.2rem/1 var(--head);color:var(--alg)}

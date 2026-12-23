@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A fixed factor | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Sunflowers in lists</h2></div>
+<ol><li value="1"><a href="problem-11-1-clubs-and-petals.html" data-lesson="problem-11-1-clubs-and-petals"><span class="n">1</span><span class="t">Clubs and petals</span></a></li><li value="2"><a href="problem-11-2-a-small-town.html" data-lesson="problem-11-2-a-small-town"><span class="n">2</span><span class="t">A small town</span></a></li><li value="3"><a href="problem-11-3-how-many-are-enough.html" data-lesson="problem-11-3-how-many-are-enough"><span class="n">3</span><span class="t">How many are enough?</span></a></li><li value="4"><a href="problem-11-4-a-game-of-cards.html" data-lesson="problem-11-4-a-game-of-cards"><span class="n">4</span><span class="t">A game of cards</span></a></li><li value="5"><a href="problem-11-5-a-fixed-factor.html" data-lesson="problem-11-5-a-fixed-factor" aria-current="page"><span class="n">5</span><span class="t">A fixed factor</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-11-5-a-fixed-factor"><p class="where"><a href="sunflowers.html">Sunflowers in lists</a>, lesson 5 of 5</p><h1>A fixed factor</h1>
+
+<p>On 24 November 2026 OpenAI published a paper with only one main result, the conjecture of 1960.</p>
+<section class="theorem" id="the-sunflower-conjecture-announced-in-2026"><h2>The sunflower conjecture (announced in 2026)</h2><p>For every number of petals there is a fixed number <span class="a"><span class="m"><i>C</i></span></span>: more than <span class="a"><span class="m"><i>C</i><sup><i>k</i></sup></span></span> <span class="g">sets with <span class="m"><i>k</i></span> elements</span> always contain a sunflower with that many petals.</p></section>
+<h2>One column decides</h2>
+<p>Write each club as a row, one below the other. The proof looks at three rows, column by column. A column is <strong>good</strong> if all its entries are the same or all are different. In a family without sunflowers any three different rows have at least one <span class="g">bad column</span>, where exactly two entries agree.</p>
+<figure class="demo" data-demo="px-columns"><figcaption>Take three rows at random. Can you find three without a bad column?</figcaption></figure>
+<p>This family also shows that the limit must really grow. With two choices in each column there are <span class="m">2<sup><i>k</i></sup></span> rows, and never a sunflower.</p>
+<p>Now comes the surprise. The paper uses the same tool as the one for <a href="problem-03-5-nine-quarters.html">multiplying tables</a>: <strong>the price of information, measured as distance</strong>. Testing a column costs something. If there were too many rows without a sunflower, all the tests together would have to cost more than they really do. So there cannot be too many.</p>
+<h2>Has it been checked?</h2>
+<p>The conjecture has been checked by computer in Lean, for every number of petals. The exact size of the number <span class="m"><i>C</i></span> in the paper is not part of the check. Gil Kalai, who has worked on the problem for years, has described the result on his blog as the solution of the conjecture. A full account of the proof by an outside expert was not to be found by 23 December 2026.</p>
+<p>One mathematician has criticised that the paper does not mention related work by David Bryant and Paul Tupper. Bryant writes that the link to this kind of calculation was new, but that the two of them were close to it. Their earlier work does not give the result.</p>
+<h2>What is still open</h2>
+<ul><li>How large is the best number <span class="m"><i>C</i></span>? For three petals it is at least 3.16, the square root of 10.</li><li>Is the number <span class="m"><i>C</i></span> about as large as the number of petals? That is what Erdős and Rado first suggested.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-weaker-sister-bucic-he-and-lee-2026"><h3>The weaker sister (Bucić, He and Lee, 2026)</h3><p>A family of <span class="g">subsets of <span class="m"><i>n</i></span> people</span> without a sunflower has at most <span class="a"><span class="m"><i>c</i><sup><i>n</i></sup></span></span> members, with <span class="m"><i>c</i></span> smaller than 2.</p><p class="use">This was proved in October 2026 by three mathematicians, who say that a key step came from an AI model.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Tables and flowers seem to have nothing to do with each other. Yet the papers on both appeared on the same day and use the same new idea. Such bridges are what mathematicians hope for most.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What is new about the result?</legend><button type="button" data-ok="1">The factor for each additional member is fixed</button><button type="button" data-ok="0">There are no families without sunflowers</button>
+      <p class="why" role="status" hidden>Such families exist, but they are not larger than <span class="m"><i>C</i><sup><i>k</i></sup></span>.</p></fieldset>
+<fieldset class="q"><legend>When is a column good?</legend><button type="button" data-ok="1">If all entries agree or all are different</button><button type="button" data-ok="0">If two entries agree</button>
+      <p class="why" role="status" hidden>Exactly two equal entries spoil the flower.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from 2026, a fixed factor for each member is enough. The proof measures the price of tests as distance, just as for multiplying tables.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="sunflowers.html" data-finish>Finish the course</a>
+<a href="problem-11-4-a-game-of-cards.html">Back to “A game of cards”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,5 +1,5 @@
 ---
-title: What these ten problems are good for
+title: What these fifteen problems are good for
 blurb: Honest answers, from passwords to space and time, with the course behind each use.
 ---
 None of these proofs will change your day tomorrow. Some of the *questions*, however, are closer to everyday life than you might think. This page says plainly what is used today and what is not.
@@ -18,12 +18,16 @@ Tap the dots to change their team, or let the computer improve step by step.
 - **Primes** are the basis of other secret codes. [Fermat's clock rule](@6.5) makes them work.
 - **Colouring** keeps radio channels apart, much as [the honeycomb](@1.3) keeps colours apart.
 - **Cutting networks** helps in planning and in sorting data. [The method with arrows](@5.4) comes with a guarantee.
+- **Determinants** tell engineers whether a system of equations has a single solution. [The trick with zeros](@15.2) finds them quickly.
+- **Good fractions** stand in for exact numbers in gears, calendars and computers. [The best ones](@12.1) can be found one after another.
 
 ## Limits that are useful to know
 
 - [Hard puzzles](@4.3): if you know that a task is one of them, you look for good approximations in place of a perfect method.
 - [Unique games](@5.5): they tell you when a method cannot be improved any more.
 - [Programs that stop](@9.2): no tool can find every endless loop in every program.
+- [Counting pairings](@15.3): it is easy to find out whether a set of jobs can be shared out, and terribly hard to count in how many ways.
+- [Sunflowers](@11.3): in a large enough collection of short lists, some of them always overlap neatly. Computer scientists use this to show that certain circuits must be large.
 
 ## What it does not mean
 
@@ -35,3 +39,7 @@ Tap the dots to change their team, or let the computer improve step by step.
 - [Knot detectives](@10.4) help biologists to understand how enzymes cut and join DNA.
 - [Four-dimensional spaces](@10.2) are the language in which physics describes space and time. Whether exotic ones play a role in nature is unknown.
 - [Hidden rhythms](@2.5) in large sets are looked for with the same tools that are used to find signals in noise.
+- [Beams of waves](@14.5) decide how high waves can pile up. The question of the needle gives the limit.
+- [Box counting](@14.3) says how rough coastlines, clouds and lungs are.
+- [Small divisors](@12.4) appear when one asks whether the orbits of planets stay orderly.
+- [Shrinking networks](@13.2) keeps what is essential, and makes some hard questions about them quick to answer.

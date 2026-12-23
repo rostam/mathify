@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hadwiger's guess | Mathify</title><meta name="description" content="Colours need a hidden clique.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Colours and hidden cliques</h2></div>
+<ol><li value="1"><a href="problem-13-1-four-colours.html" data-lesson="problem-13-1-four-colours"><span class="n">1</span><span class="t">Four colours</span></a></li><li value="2"><a href="problem-13-2-shrinking.html" data-lesson="problem-13-2-shrinking"><span class="n">2</span><span class="t">Shrinking a network</span></a></li><li value="3"><a href="problem-13-3-hadwigers-guess.html" data-lesson="problem-13-3-hadwigers-guess" aria-current="page"><span class="n">3</span><span class="t">Hadwiger's guess</span></a></li><li value="4"><a href="problem-13-4-no-three-strangers.html" data-lesson="problem-13-4-no-three-strangers"><span class="n">4</span><span class="t">No three strangers</span></a></li><li value="5"><a href="problem-13-5-false-but-almost-true.html" data-lesson="problem-13-5-false-but-almost-true"><span class="n">5</span><span class="t">False, but almost true</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-13-3-hadwigers-guess"><p class="where"><a href="hidden-cliques.html">Colours and hidden cliques</a>, lesson 3 of 5</p><h1>Hadwiger's guess</h1>
+
+<p>In 1943 the Swiss mathematician Hugo Hadwiger put both ideas together. Perhaps there is only <strong>one reason</strong> why a network needs many colours: somewhere inside it hides <span class="g">a clique of that size</span>.</p>
+<figure class="demo" data-demo="px-inside"><figcaption>Choose a network. Compare the number of colours with the hidden clique.</figcaption></figure>
+<p>In each of these examples the hidden clique is at least as large as the number of colours. Groups of the same colour are melted together, and any two groups are linked.</p>
+<section class="theorem" id="hadwiger-s-conjecture-1943"><h2>Hadwiger's conjecture (1943)</h2><p>If a <span class="g">network</span> needs <span class="a"><span class="m"><i>k</i></span> colours</span>, then it can be shrunk to <span class="a"><span class="m"><i>k</i></span> dots that are all linked</span>.</p></section>
+<p>For <span class="m"><i>k</i> = 5</span> this contains the Four Colour Theorem. After all, a map never hides a clique of five, so it would not need five colours. Hadwiger's guess thus <strong>explains</strong> why there are four, and it speaks about all networks, not only about maps.</p>
+<p>In 1993 Neil Robertson, Paul Seymour and Robin Thomas proved the case <span class="m"><i>k</i> = 6</span>, again with the help of the Four Colour Theorem. For larger <span class="m"><i>k</i></span> it was open. Paul Erdős and two colleagues called it one of the deepest unsolved questions about networks.</p>
+<details><summary>How a mathematician would write it</summary><p>The conjecture says <span class="m"><i>h</i>(<i>G</i>) ≥ χ(<i>G</i>)</span> for every finite graph. It is easy for <span class="m">χ ≤ 3</span>, due to Hadwiger and Dirac for 4, equivalent to the Four Colour Theorem for 5 (Wagner 1937) and a theorem of Robertson, Seymour and Thomas for 6.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="hajo-s-s-conjecture-falls-catlin-1979"><h3>Hajós's conjecture falls (Catlin, 1979)</h3><p>If you may only <span class="g">stretch lines</span> in place of shrinking, the claim is <span class="a">false</span>.</p><p class="use">So there was a warning. A close relative of the conjecture had already failed.</p></div><div class="fact" id="the-random-test-bolloba-s-catlin-and-erdo-s-1980"><h3>The random test (Bollobás, Catlin and Erdős, 1980)</h3><p>For <span class="g">almost all networks</span> Hadwiger's conjecture is <span class="a">true</span>.</p><p class="use">Whoever looks for an exception cannot simply throw dice.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Good conjectures explain. This one would have given a single reason for all difficulties in colouring, and it inspired three generations of researchers.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does Hadwiger's conjecture say?</legend><button type="button" data-ok="1">Many colours are only needed if a large clique is hidden inside</button><button type="button" data-ok="0">Every network can be coloured with four colours</button>
+      <p class="why" role="status" hidden>Four colours are only enough for networks without crossings.</p></fieldset>
+<fieldset class="q"><legend>How does it contain the Four Colour Theorem?</legend><button type="button" data-ok="1">Maps never hide a clique of five</button><button type="button" data-ok="0">Maps have only four countries</button>
+      <p class="why" role="status" hidden>So, if the conjecture held, they would not need five colours.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Hadwiger guessed that a network needs <span class="m"><i>k</i></span> colours only if a clique of <span class="m"><i>k</i></span> dots is hidden in it. That is proved up to <span class="m"><i>k</i> = 6</span>.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-13-4-no-three-strangers.html" data-finish>Finish and go to “No three strangers”</a>
+<a href="problem-13-2-shrinking.html">Back to “Shrinking a network”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

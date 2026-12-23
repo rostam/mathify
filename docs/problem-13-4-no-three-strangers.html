@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No three strangers | Mathify</title><meta name="description" content="Where to look for an exception.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Colours and hidden cliques</h2></div>
+<ol><li value="1"><a href="problem-13-1-four-colours.html" data-lesson="problem-13-1-four-colours"><span class="n">1</span><span class="t">Four colours</span></a></li><li value="2"><a href="problem-13-2-shrinking.html" data-lesson="problem-13-2-shrinking"><span class="n">2</span><span class="t">Shrinking a network</span></a></li><li value="3"><a href="problem-13-3-hadwigers-guess.html" data-lesson="problem-13-3-hadwigers-guess"><span class="n">3</span><span class="t">Hadwiger's guess</span></a></li><li value="4"><a href="problem-13-4-no-three-strangers.html" data-lesson="problem-13-4-no-three-strangers" aria-current="page"><span class="n">4</span><span class="t">No three strangers</span></a></li><li value="5"><a href="problem-13-5-false-but-almost-true.html" data-lesson="problem-13-5-false-but-almost-true"><span class="n">5</span><span class="t">False, but almost true</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-13-4-no-three-strangers"><p class="where"><a href="hidden-cliques.html">Colours and hidden cliques</a>, lesson 4 of 5</p><h1>No three strangers</h1>
+
+<p>If you want to disprove the conjecture, you need networks that need many colours for a <strong>clear reason</strong>. Here is one.</p>
+<p>Imagine a party at which among any three guests, two know each other. So there are never <span class="g">three strangers</span>. Now the guests are to wear colours, and those who know each other must differ. Then two guests may wear the same colour only if they are strangers. And <strong>three guests can never share a colour</strong>.</p>
+<figure class="demo" data-demo="px-strangers"><figcaption>The lines join strangers. Each pair of strangers can share a colour. How many colours are needed?</figcaption></figure>
+
+<section class="theorem" id="the-half-rule"><h2>The half rule</h2><p>Among <span class="g"><span class="m"><i>n</i></span> guests without three strangers</span>, each colour is worn by at most 2. So at least <span class="a"><span class="m"><i>n</i> ÷ 2</span> colours</span> are needed.</p></section>
+<p>That is a very simple lower limit. If Hadwiger is right, then any such party must hide a clique of at least half its size. Every guest may be used once, alone or melted together with others.</p>
+<p>For more than twenty years experts had suspected that a counterexample might be found among these networks, if anywhere. In 1982 Pierre Duchet and Henri Meyniel showed that a hidden clique of <strong>one third</strong> always exists. Between a third and a half nobody knew what was true.</p>
+<details><summary>How a mathematician would write it</summary><p>If the independence number of <span class="m"><i>G</i></span> is at most 2, then <span class="m">χ(<i>G</i>) ≥ <i>n</i>/2</span>. Duchet and Meyniel: <span class="m"><i>h</i>(<i>G</i>) ≥ <i>n</i>/(2α(<i>G</i>) − 1)</span>, so <span class="m"><i>h</i>(<i>G</i>) ≥ <i>n</i>/3</span> for <span class="m">α(<i>G</i>) = 2</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-duchet-meyniel-theorem-1982"><h3>The Duchet–Meyniel Theorem (1982)</h3><p>A party of <span class="g"><span class="m"><i>n</i></span> guests without three strangers</span> hides a clique of at least <span class="a"><span class="m"><i>n</i> ÷ 3</span></span>.</p><p class="use">For four decades the factor one third could hardly be improved.</p></div><div class="fact" id="ramsey-s-theorem-1930"><h3>Ramsey's Theorem (1930)</h3><p>Among <span class="a">6 people</span> there are always <span class="g">three who all know each other or three strangers</span>.</p><p class="use">In a large party without three strangers there must therefore be large groups of friends.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Those who look for an exception should not search blindly. They ask where the claim is most likely to break, and they choose cases that can be calculated easily.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why can three guests not wear the same colour?</legend><button type="button" data-ok="1">Two of the three always know each other</button><button type="button" data-ok="0">There are too many colours</button>
+      <p class="why" role="status" hidden>And those who know each other must wear different colours.</p></fieldset>
+<fieldset class="q"><legend>How large must the hidden clique be if Hadwiger is right?</legend><button type="button" data-ok="1">At least half the number of guests</button><button type="button" data-ok="0">At least a third</button>
+      <p class="why" role="status" hidden>A third is proved. A half would be needed.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In networks without three strangers each colour can be used only twice. So they need many colours, and that makes them good candidates for an exception.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-13-5-false-but-almost-true.html" data-finish>Finish and go to “False, but almost true”</a>
+<a href="problem-13-3-hadwigers-guess.html">Back to “Hadwiger's guess”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

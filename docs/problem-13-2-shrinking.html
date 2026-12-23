@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shrinking a network | Mathify</title><meta name="description" content="What is hidden inside.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Colours and hidden cliques</h2></div>
+<ol><li value="1"><a href="problem-13-1-four-colours.html" data-lesson="problem-13-1-four-colours"><span class="n">1</span><span class="t">Four colours</span></a></li><li value="2"><a href="problem-13-2-shrinking.html" data-lesson="problem-13-2-shrinking" aria-current="page"><span class="n">2</span><span class="t">Shrinking a network</span></a></li><li value="3"><a href="problem-13-3-hadwigers-guess.html" data-lesson="problem-13-3-hadwigers-guess"><span class="n">3</span><span class="t">Hadwiger's guess</span></a></li><li value="4"><a href="problem-13-4-no-three-strangers.html" data-lesson="problem-13-4-no-three-strangers"><span class="n">4</span><span class="t">No three strangers</span></a></li><li value="5"><a href="problem-13-5-false-but-almost-true.html" data-lesson="problem-13-5-false-but-almost-true"><span class="n">5</span><span class="t">False, but almost true</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All fifteen problems</a></p></nav>
+<main id="main" data-slug="problem-13-2-shrinking"><p class="where"><a href="hidden-cliques.html">Colours and hidden cliques</a>, lesson 2 of 5</p><h1>Shrinking a network</h1>
+
+<p>If four dots are all linked to one another, you obviously need four colours. Such a group is called a <strong>clique</strong>. But a network can need many colours without containing any large clique. So one has to look more closely.</p>
+<p>The trick: <span class="g">shrink</span> the network. Take two linked dots and <strong>melt them into one</strong>. The new dot keeps all links of both. You may also throw away dots and lines.</p>
+<figure class="demo" data-demo="px-shrink"><figcaption>Pull the slider. Five lines shrink to nothing. What remains?</figcaption></figure>
+<p>The network at the start is the famous <span class="g">Petersen graph</span>. It does not even contain a triangle. But when the five spokes have shrunk, <span class="a">five dots</span> remain that are <strong>all linked to one another</strong>. The clique was hidden inside.</p>
+<section class="theorem" id="wagner-s-theorem-1937"><h2>Wagner's Theorem (1937)</h2><p>A network can be drawn <span class="g">without crossings</span> exactly if you can shrink it neither to <span class="a">five dots that are all linked</span> nor to <span class="a">three houses with three wells</span>.</p></section>
+<p>The second network is an old puzzle: join three houses to water, gas and electricity without crossing pipes. It cannot be done.</p>
+<p>So shrinking shows what a network has inside. A network without crossings never hides a clique of five.</p>
+<details><summary>How a mathematician would write it</summary><p>A minor of <span class="m"><i>G</i></span> arises by deleting vertices and edges and contracting edges. The Hadwiger number <span class="m"><i>h</i>(<i>G</i>)</span> is the largest <span class="m"><i>t</i></span> for which the complete graph <span class="m"><i>K</i><sub><i>t</i></sub></span> is a minor of <span class="m"><i>G</i></span>. Equivalently, there are <span class="m"><i>t</i></span> disjoint connected groups with an edge between any two.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-robertson-seymour-theorem-2004"><h3>The Robertson–Seymour Theorem (2004)</h3><p>In every <span class="g">infinite list of networks</span> there is one that can be found inside <span class="a">a later one</span> by shrinking.</p><p class="use">The proof takes more than 500 pages in 20 papers.</p></div><div class="fact" id="kuratowski-s-theorem-1930"><h3>Kuratowski's Theorem (1930)</h3><p>The same <span class="g">two small networks</span> decide about crossings, even if you only <span class="a">stretch lines</span> in place of shrinking.</p><p class="use">It is the older brother of Wagner's Theorem.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Shrinking keeps what is essential and leaves out detail. With this idea computers can solve many network problems that would otherwise be hopeless.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What happens when two linked dots melt together?</legend><button type="button" data-ok="1">The new dot keeps the links of both</button><button type="button" data-ok="0">All their links disappear</button>
+      <p class="why" role="status" hidden>That is how small networks can become closely linked.</p></fieldset>
+<fieldset class="q"><legend>What is hidden in the Petersen graph?</legend><button type="button" data-ok="1">Five dots that are all linked</button><button type="button" data-ok="0">A triangle that you can see at once</button>
+      <p class="why" role="status" hidden>It has no triangle. The clique only appears when you shrink.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>By melting linked dots together you find cliques that are hidden in a network. The size of the largest one is its Hadwiger number.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-13-3-hadwigers-guess.html" data-finish>Finish and go to “Hadwiger's guess”</a>
+<a href="problem-13-1-four-colours.html">Back to “Four colours”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>
