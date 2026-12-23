@@ -40,6 +40,19 @@ const COURSES = [
       ['Curvature shapes the world', 'What local bending says about the whole.', 'Gravity, the Poincaré conjecture and the notes of a drum all follow from one question: what does curvature force a world to be?'],
       ['The living frontier', 'Forces, motion, hidden dimensions and open problems.', 'Geometry and physics meet here, and each has solved problems for the other. Some questions were answered this very year.'],
     ] },
+  { id: 'graphs', prefix: 'graph-', home: 'algebraic-graph-theory.html', gloss: 'graph-glossary.html', open: 'graph-34-open-problems.html', name: 'Algebraic graph theory',
+    head: 'What a network can tell you', lead: 'Learn the great theorems of algebraic graph theory in N short lessons, from dots and lines to search engines, perfect networks and quantum walks. No background needed.',
+    pitch: 'Every network has its own notes, like a drum. Learn to read them, and you can find its weak spots, rank its members and prove that some networks cannot exist.',
+    art: 'data-net', cap: 'The dots of this network swing in two of its own patterns. [Lesson 7](graph-07-eigenvalues.html) explains what that means. Drag to turn it.',
+    key: '**{g:Pink is always a network}** or a part of it. **{a:Blue is always algebra}**: tables, eigenvalues and polynomials. This subject asks the second about the first, and the colours stay the same in every lesson.',
+    parts: [
+      ['Networks and tables', 'Dots, lines, trees and symmetry.', 'Friendships, molecules and the internet all become the same kind of thing here, and a simple table lets a computer calculate with it.'],
+      ['The notes of a network', 'Eigenvalues, and what they give away.', 'A handful of numbers can count triangles, rank web pages and prove that something is impossible. This is the heart of the course.'],
+      ['Flow', 'Heat, electricity and random walks.', 'Whatever moves through a network obeys one table. It shows how fast news spreads and where the network would break.'],
+      ['Perfect order', 'Networks with strict rules, codes and secret geometry.', 'Algebra decides which perfect networks can exist at all. The same methods repair damaged messages.'],
+      ['Strong networks and polynomials', 'The best connections, and formulas that count.', 'Cheap networks that do not break are wanted everywhere. The polynomials that helped to find them also describe knots and magnets.'],
+      ['The living frontier', 'Quantum walks, thin copies and open problems.', 'Networks are getting larger and computers stranger. Here you see what is being worked on, and what was announced this very year.'],
+    ] },
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const math = s => '<span class="m">' + esc(s)
@@ -125,18 +138,18 @@ ${main}
 const list = (c, cur, brief) => c.parts.map(([name, blurb, why], p) => `<section class="part"><div><h${brief ? 2 : 3}>${name}</h${brief ? 2 : 3}>${brief ? '' : `<p>${blurb}</p><p class="partwhy"><strong>Why it matters.</strong> ${why}</p>`}</div>
 <ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.n}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.n}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
 const js = f => `<script src="assets/${f}.js" defer></script>`;
-const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : ''); // each file builds on the one before
+const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : ''); // each file builds on the one before
 const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
 
 fs.rmSync('docs', { recursive: true, force: true });
 fs.cpSync('assets', 'docs/assets', { recursive: true });
 fs.writeFileSync('docs/.nojekyll', '');
 fs.writeFileSync('docs/index.html', page({
-  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature'),
-  desc: 'Free courses on algebraic geometry, algebraic topology and differential geometry for people who are not mathematicians.',
-  main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Three free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
+  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network'),
+  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry and algebraic graph theory for people who are not mathematicians.',
+  main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Four free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
 <div class="courses">${COURSES.map(c => `<section><div class="surface" ${c.art}></div><h2><a href="${c.home}">${c.name}</a></h2><p>${c.pitch}</p><p class="count">${c.lessons.length} lessons, each with a figure to play with</p><p>${start(c, 'Start with lesson 1')}</p></section>`).join('')}</div>
-<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with differential geometry, which stays closest to everyday things.</p></main>` }));
+<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with graph theory, which needs only dots and lines.</p></main>` }));
 for (const c of COURSES) {
   const { lessons } = c;
   fs.writeFileSync('docs/' + c.home, page({
