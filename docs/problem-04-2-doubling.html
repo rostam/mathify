@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The doubling wall | Mathify</title><meta name="description" content="Why more computers do not help.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+<section class="part"><div><h2>How hard are puzzles?</h2></div>
+<ol><li value="1"><a href="problem-04-1-five-switches.html" data-lesson="problem-04-1-five-switches"><span class="n">1</span><span class="t">A puzzle with switches</span></a></li><li value="2"><a href="problem-04-2-doubling.html" data-lesson="problem-04-2-doubling" aria-current="page"><span class="n">2</span><span class="t">The doubling wall</span></a></li><li value="3"><a href="problem-04-3-all-puzzles-are-one.html" data-lesson="problem-04-3-all-puzzles-are-one"><span class="n">3</span><span class="t">All puzzles are one puzzle</span></a></li><li value="4"><a href="problem-04-4-how-hard-exactly.html" data-lesson="problem-04-4-how-hard-exactly"><span class="n">4</span><span class="t">How hard exactly?</span></a></li><li value="5"><a href="problem-04-5-the-wall-has-a-crack.html" data-lesson="problem-04-5-the-wall-has-a-crack"><span class="n">5</span><span class="t">The wall has a crack</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-04-2-doubling"><p class="where"><a href="hard-puzzles.html">How hard are puzzles?</a>, lesson 2 of 5</p><h1>The doubling wall</h1>
+
+<p>How would you solve the puzzle by brute force? Try every position of the switches. With 1 switch there are 2 positions, with 2 there are 4, with 3 there are 8. Each new switch <strong>doubles</strong> the work.</p>
+<figure class="demo" data-demo="px-doubling"><figcaption>Add switches. How long does a fast computer need?</figcaption></figure>
+<p>With 30 switches it takes a second. With 60 it takes 36 years. With 90 it takes longer than the universe has existed. And real puzzles have thousands of switches.</p>
+<p>A computer that is twice as fast lets you solve a puzzle with <strong>one switch more</strong>. That is all. This is why nobody can simply buy a way out.</p>
+<section class="theorem" id="doubling-beats-every-power"><h2>Doubling beats every power</h2><p>If the work <span class="a">doubles</span> with each new switch, it sooner or later passes <span class="m"><i>n</i><sup>2</sup></span>, <span class="m"><i>n</i><sup>3</sup></span> and every other fixed <span class="a">power of <span class="m"><i>n</i></span></span>.</p></section>
+<p>So experts divide tasks into two kinds.</p>
+<ul><li><strong>Fast</strong>: the time grows like <span class="m"><i>n</i><sup>2</sup></span> or <span class="m"><i>n</i><sup>3</sup></span> or another fixed power. Such tasks remain possible when they grow.</li><li><strong>Exponential</strong>: the time doubles again and again. Such tasks hit a wall.</li></ul>
+<details><summary>How a mathematician would write it</summary><p>Polynomial time means <span class="m"><i>O</i>(<i>n</i><sup><i>c</i></sup>)</span> for a fixed <span class="m"><i>c</i></span>. The class of such yes or no problems is called P.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="why-passwords-work"><h3>Why passwords work</h3><p>Each extra <span class="g">letter</span> multiplies the number of <span class="a">guesses</span> by the size of the alphabet.</p><p class="use">A longer password beats a more complicated one.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Doubling is behind compound interest, epidemics and the safety of passwords. Whoever understands it is rarely surprised by large numbers.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Your new computer is 1,000 times as fast. How many more switches can you handle?</legend><button type="button" data-ok="1">About 10</button><button type="button" data-ok="0">1,000 times as many</button>
+      <p class="why" role="status" hidden>2 to the power 10 is 1,024. Ten doublings eat up everything.</p></fieldset>
+<fieldset class="q"><legend>Which time counts as fast?</legend><button type="button" data-ok="1"><span class="m"><i>n</i><sup>3</sup></span></button><button type="button" data-ok="0"><span class="m">2<sup><i>n</i></sup></span></button>
+      <p class="why" role="status" hidden>A fixed power grows, but it does not explode.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Trying everything doubles the work with each switch. Faster computers hardly help against doubling.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-04-3-all-puzzles-are-one.html" data-finish>Finish and go to “All puzzles are one puzzle”</a>
+<a href="problem-04-1-five-switches.html">Back to “A puzzle with switches”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

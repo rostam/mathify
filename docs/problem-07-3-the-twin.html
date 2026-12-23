@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The twin that is easy | Mathify</title><meta name="description" content="The same law for formulas has a short proof.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+<section class="part"><div><h2>The abc conjecture</h2></div>
+<ol><li value="1"><a href="problem-07-1-the-radical.html" data-lesson="problem-07-1-the-radical"><span class="n">1</span><span class="t">The radical</span></a></li><li value="2"><a href="problem-07-2-rare-exceptions.html" data-lesson="problem-07-2-rare-exceptions"><span class="n">2</span><span class="t">Rare exceptions</span></a></li><li value="3"><a href="problem-07-3-the-twin.html" data-lesson="problem-07-3-the-twin" aria-current="page"><span class="n">3</span><span class="t">The twin that is easy</span></a></li><li value="4"><a href="problem-07-4-one-key-for-many-locks.html" data-lesson="problem-07-4-one-key-for-many-locks"><span class="n">4</span><span class="t">One key for many locks</span></a></li><li value="5"><a href="problem-07-5-a-long-dispute.html" data-lesson="problem-07-5-a-long-dispute"><span class="n">5</span><span class="t">A long dispute and a new proof</span></a></li></ol></section>
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-07-3-the-twin"><p class="where"><a href="abc-conjecture.html">The abc conjecture</a>, lesson 3 of 5</p><h1>The twin that is easy</h1>
+
+<p>Mathematicians like to compare whole numbers with <strong>polynomials</strong>, formulas such as <span class="m"><i>x</i><sup>2</sup> − 1</span>. You can add, multiply and factorise both of them. In place of primes, polynomials have <span class="g">zeros</span>. In place of size, they have a <span class="a">degree</span>, the highest power.</p>
+<p>So what does abc mean for polynomials? <em>If <span class="m"><i>a</i> + <i>b</i> = <i>c</i></span>, there must be many different zeros.</em></p>
+<figure class="demo" data-demo="px-roots"><figcaption>Change the power. The dots are all the different zeros of the three formulas together.</figcaption></figure>
+<p>In the figure <span class="m"><i>a</i> = <i>x</i><sup><i>n</i></sup></span>, <span class="m"><i>b</i> = 1 − <i>x</i><sup><i>n</i></sup></span> and <span class="m"><i>c</i> = 1</span>. The first has a zero at 0, repeated <span class="m"><i>n</i></span> times. The second has <span class="m"><i>n</i></span> different zeros on a circle. Together that is <span class="m"><i>n</i> + 1</span>. It is always <strong>one more than the degree</strong>, and it cannot be less.</p>
+<section class="theorem" id="the-mason-stothers-theorem-1981"><h2>The Mason–Stothers Theorem (1981)</h2><p>If <span class="m"><i>a</i> + <i>b</i> = <i>c</i></span> for <span class="g">polynomials</span> without a common zero, then the number of <span class="a">different zeros</span> is larger than the <span class="a">degree</span>.</p></section>
+<p>The proof takes half a page. The key is the <strong>derivative</strong>, which measures how a formula changes. Where a formula has a repeated zero, the derivative is zero as well. That puts a tight limit on repetition.</p>
+<p>For whole numbers there is no derivative. You cannot say how 7 "changes". That is why the easy twin helps us guess what is true, but not to prove it.</p>
+<details><summary>How a mathematician would write it</summary><p>For coprime polynomials over the complex numbers, not all constant, with <span class="m"><i>a</i> + <i>b</i> = <i>c</i></span>: <span class="m">max deg ≤ <i>n</i><sub>0</sub>(<i>a</i><i>b</i><i>c</i>) − 1</span>. The proof uses the Wronskian <span class="m"><i>a</i><i>b</i>' − <i>a</i>'<i>b</i></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="fermat-for-polynomials"><h3>Fermat for polynomials</h3><p>For <span class="m"><i>n</i> ≥ 3</span> there are no <span class="g">polynomials</span> without a common zero, not all constant, with <span class="a"><span class="m"><i>f</i><sup><i>n</i></sup> + <i>g</i><sup><i>n</i></sup> = <i>h</i><sup><i>n</i></sup></span></span>.</p><p class="use">With Mason and Stothers this takes three lines. For numbers it took 358 years.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The comparison between numbers and formulas is one of the best guides in mathematics. The <a href="problem-06-5-proved-by-machines.html">Riemann hypothesis</a> too was first proved for such a twin.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What takes the place of the primes?</legend><button type="button" data-ok="1">The zeros</button><button type="button" data-ok="0">The powers</button>
+      <p class="why" role="status" hidden>Every polynomial splits into factors, one for each zero.</p></fieldset>
+<fieldset class="q"><legend>Why does the proof not work for whole numbers?</legend><button type="button" data-ok="1">Numbers have no derivative</button><button type="button" data-ok="0">There are too many numbers</button>
+      <p class="why" role="status" hidden>Nobody knows what the change of a number should be.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>For polynomials the law is an easy theorem, thanks to the derivative. For numbers this tool is missing.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-07-4-one-key-for-many-locks.html" data-finish>Finish and go to “One key for many locks”</a>
+<a href="problem-07-2-rare-exceptions.html">Back to “Rare exceptions”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

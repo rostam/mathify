@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A machine for equations | Mathify</title><meta name="description" content="Hilbert's wish from 1900.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+<section class="part"><div><h2>A machine for equations</h2></div>
+<ol><li value="1"><a href="problem-09-1-the-tenth-problem.html" data-lesson="problem-09-1-the-tenth-problem" aria-current="page"><span class="n">1</span><span class="t">A machine for equations</span></a></li><li value="2"><a href="problem-09-2-machines-that-do-not-stop.html" data-lesson="problem-09-2-machines-that-do-not-stop"><span class="n">2</span><span class="t">Machines that do not stop</span></a></li><li value="3"><a href="problem-09-3-equations-that-compute.html" data-lesson="problem-09-3-equations-that-compute"><span class="n">3</span><span class="t">Equations that compute</span></a></li><li value="4"><a href="problem-09-4-what-about-fractions.html" data-lesson="problem-09-4-what-about-fractions"><span class="n">4</span><span class="t">What about fractions?</span></a></li><li value="5"><a href="problem-09-5-no-machine-for-fractions.html" data-lesson="problem-09-5-no-machine-for-fractions"><span class="n">5</span><span class="t">No machine for fractions either</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-09-1-the-tenth-problem"><p class="where"><a href="hilberts-tenth.html">A machine for equations</a>, lesson 1 of 5</p><h1>A machine for equations</h1>
+
+<p>In 1900 David Hilbert presented a list of problems for the new century. The tenth reads, in simple words: <strong>find a method that tells, for every equation, whether it has a solution in whole numbers.</strong></p>
+<p>He did not want the solution itself. He only wanted a clear yes or no, by a recipe that always works.</p>
+<p>How hard can that be? Let us take a harmless equation: which numbers are the sum of three cubes, <span class="m"><i>x</i><sup>3</sup> + <i>y</i><sup>3</sup> + <i>z</i><sup>3</sup> = <i>k</i></span>? The cubes may also be negative.</p>
+<figure class="demo" data-demo="px-cubes"><figcaption>Choose a number. The computer searches with x, y and z up to 200.</figcaption></figure>
+<p>For <span class="m"><i>k</i> = 29</span> a solution is found at once: <span class="m">27 + 1 + 1</span>. For 30 you find nothing. Is there none? There is: it was found in 1999, and its numbers have ten digits. For 33 and 42 it took until 2019. There the numbers have 16 and 17 digits.</p>
+<p>And for 4 and 5 the search is hopeless, for a simple reason: on a clock with 9 hours, cubes only show 0, 1 and 8. With three of them you can never reach 4 or 5.</p>
+<section class="theorem" id="what-searching-can-do"><h2>What searching can do</h2><p>If a <span class="g">solution</span> exists, a patient search <span class="a">finds it</span> sooner or later. If there is none, the search <span class="a">never ends</span>.</p></section>
+<p>That is the core of the problem. When should you give up?</p>
+<details><summary>How a mathematician would write it</summary><p>Hilbert asked about Diophantine equations: polynomial equations with integer coefficients in any number of unknowns, to be solved in integers.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-clock-trick"><h3>The clock trick</h3><p>If an <span class="g">equation</span> has no solution on some <span class="a">clock</span>, it has none in whole numbers either.</p><p class="use">So one can sometimes answer no after a short calculation.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Hilbert believed that every clear question can be answered. His tenth problem became the test of that belief.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What did Hilbert ask for?</legend><button type="button" data-ok="1">A recipe that always answers yes or no</button><button type="button" data-ok="0">The solutions of all equations</button>
+      <p class="why" role="status" hidden>The answer whether there is one would be enough.</p></fieldset>
+<fieldset class="q"><legend>You have searched for a long time and found nothing. What do you know?</legend><button type="button" data-ok="1">Nothing certain</button><button type="button" data-ok="0">There is no solution</button>
+      <p class="why" role="status" hidden>The smallest solution may have 17 digits.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Hilbert wanted a method that decides for every equation whether it has a solution. Searching alone is not enough, because it does not know when to stop.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-09-2-machines-that-do-not-stop.html" data-finish>Finish and go to “Machines that do not stop”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

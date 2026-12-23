@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One step apart | Mathify</title><meta name="description" content="A question a child can ask, open since 1950.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons"><section class="part"><div><h2>Colouring the plane</h2></div>
+<ol><li value="1"><a href="problem-01-1-one-step-apart.html" data-lesson="problem-01-1-one-step-apart" aria-current="page"><span class="n">1</span><span class="t">One step apart</span></a></li><li value="2"><a href="problem-01-2-seven-points.html" data-lesson="problem-01-2-seven-points"><span class="n">2</span><span class="t">Seven points beat three colours</span></a></li><li value="3"><a href="problem-01-3-seven-are-enough.html" data-lesson="problem-01-3-seven-are-enough"><span class="n">3</span><span class="t">Seven colours are enough</span></a></li><li value="4"><a href="problem-01-4-sixty-eight-years.html" data-lesson="problem-01-4-sixty-eight-years"><span class="n">4</span><span class="t">Then came an amateur</span></a></li><li value="5"><a href="problem-01-5-five-are-not-enough.html" data-lesson="problem-01-5-five-are-not-enough"><span class="n">5</span><span class="t">Five are not enough</span></a></li></ol></section>
+
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-01-1-one-step-apart"><p class="where"><a href="colouring-the-plane.html">Colouring the plane</a>, lesson 1 of 5</p><h1>One step apart</h1>
+
+<p>Take a huge sheet of paper and some paint. Give every point of the sheet a colour. There is just one rule: <strong>two points that are exactly 1 step apart must have different colours</strong>. How many colours do you need?</p>
+<p>That is the whole problem. It is called the <strong>Hadwiger–Nelson problem</strong>, and Edward Nelson, a student at the time, asked it in 1950.</p>
+<p>Think of a stick of length 1. Wherever you lay it down, and however you turn it, its two ends must land on different colours. The points in between do not matter.</p>
+<figure class="demo" data-demo="px-stick"><figcaption>Turn the stick. Then see how often a pattern fails when the stick is thrown at random.</figcaption></figure>
+<p>Stripes fail. So does a chessboard with four colours, although it fails less often. The pattern of <span class="g">hexagons</span> with seven colours never fails, and lesson 3 shows why.</p>
+<h2>Why is this hard?</h2>
+<p>There are infinitely many points, and the colouring does not have to be a tidy pattern. It may be as wild as you like, a cloud of dust in which every point has its own idea. To show that five colours are <em>not</em> enough, you must rule out <strong>all</strong> of these clouds at once.</p>
+<section class="theorem" id="the-question"><h2>The question</h2><p>What is the smallest number of <span class="a">colours</span> for <span class="g">the plane</span> such that two points at distance 1 always differ? This number is called the <strong>chromatic number of the plane</strong>.</p></section>
+
+<details><summary>How a mathematician would write it</summary><p><span class="m">χ(ℝ<sup>2</sup>)</span> is the least <span class="m"><i>k</i></span> for which there is a map <span class="m"><i>c</i></span> from the plane to <span class="m"><i>k</i></span> colours with <span class="m"><i>c</i>(<i>x</i>) ≠ <i>c</i>(<i>y</i>)</span> whenever <span class="m">|<i>x</i> − <i>y</i>| = 1</span>. No regularity of the colour classes is assumed.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="two-colours-fail"><h3>Two colours fail</h3><p>Take a <span class="g">triangle</span> with all sides of length 1. Its three corners need <span class="a">3 colours</span>.</p><p class="use">One small shape already rules out every colouring of the whole plane with two colours.</p></div></section><section class="matters"><h2>Why it matters</h2><p>It is one of the simplest questions that nobody could answer. Colouring problems of the same kind plan timetables and radio channels: things that disturb each other must be kept apart.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Two points are half a step apart. May they have the same colour?</legend><button type="button" data-ok="1">Yes</button><button type="button" data-ok="0">No</button>
+      <p class="why" role="status" hidden>The rule only speaks about distance exactly 1.</p></fieldset>
+<fieldset class="q"><legend>What does it take to show that five colours are not enough?</legend><button type="button" data-ok="1">An argument against every possible colouring</button><button type="button" data-ok="0">One five-colouring that fails</button>
+      <p class="why" role="status" hidden>One bad pattern proves nothing. Another one might work.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Colour the plane so that points exactly 1 apart differ. The question is how few colours are enough, however wild the colouring.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-01-2-seven-points.html" data-finish>Finish and go to “Seven points beat three colours”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

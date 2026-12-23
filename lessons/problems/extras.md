@@ -1,0 +1,208 @@
+@ 1
+It is one of the simplest questions that nobody could answer. Colouring problems of the same kind plan timetables and radio channels: things that disturb each other must be kept apart.
++ Two colours fail | Take a {g:triangle} with all sides of length 1. Its three corners need {a:3 colours}. | One small shape already rules out every colouring of the whole plane with two colours.
+
+@ 2
+Finding a small bad piece inside a huge structure is one of the most useful tricks in mathematics and in computer science. It turns an endless search into a finite one.
++ The De Bruijn–Erdős Theorem (1951) | If every {g:finite drawing} can be coloured with {a:$k$ colours}, then so can the whole plane. | So if five colours fail for the plane, some finite drawing must already fail. The theorem does not tell you which one.
+
+@ 3
+A good pattern is worth as much as a proof that something is impossible. The same honeycomb is used for mobile phone networks, in which neighbouring cells need different channels.
++ Colouring space | In three-dimensional {g:space} the same question has an answer between {a:6 and 15}. | One more dimension, and we know much less.
+
+@ 4
+An amateur made the first progress in 68 years, and a crowd of volunteers improved it. Important questions are open to everybody who is patient.
++ Tidy regions need more | If the {g:colour regions} have straight borders, like countries on a map, then {a:7 colours} are needed. | So any cheaper colouring would have to be wild and could not be drawn with a pencil.
+
+@ 5
+It moves a famous question that everybody can understand one step forward. It also shows a new kind of proof here: without a giant drawing, by studying borders.
++ Taming a colouring | If {g:the plane} has any colouring with {a:$k$ colours}, it also has a measurable one, apart from exceptions of size zero. | This step, also from the 2026 paper, turns a question about dust into one about areas.
+
+@ 6
+The idea that large structures always contain order is called Ramsey theory. It is used in the study of networks and in computer science.
++ How long can you delay? | For {a:two colours} and runs of {g:4, 5 and 6} the game ends at 35, 178 and 1,132. | For runs of 7 nobody knows the exact number.
+
+@ 7
+The proof led to a tool that breaks any large network into orderly pieces. Today it is used in computer science as well. Szemerédi received the Abel Prize in 2012.
++ Roth's Theorem (1953) | Every set with a {a:fixed share} of the numbers contains {g:three evenly spaced} members. | He used waves, the way one looks for a rhythm in noise. That idea is still at the heart of the newest proofs.
++ The Regularity Lemma | Every large {g:network} can be divided into a limited number of groups between which the links look {a:random}. | Szemerédi made it as a helper for his theorem. It became as famous as the theorem.
+
+@ 8
+Not every sum with shrinking pieces has a limit. Whoever plans, saves or builds towers needs to know the difference.
++ The harmonic sum | {a:$1 + 1/2 + 1/3 + …$} grows beyond every limit, about as fast as the {g:number of digits}. | With a stack of equal bricks you can build an overhang as long as you like.
+
+@ 9
+The primes look disorderly, yet they contain perfect order of any length. The method, to find a random-looking frame, is now used throughout number theory.
++ The step of a prime run | If {g:$k$ primes} are evenly spaced and all larger than $k$, the step is a multiple of {a:every prime up to $k$}. | So for ten primes the step is at least 2 × 3 × 5 × 7 = 210.
+
+@ 10
+It was one of the best-known questions of Erdős, and it says how little is needed for order to appear. Zooming in on a rhythm is also a way to find structure in data.
++ Behrend's example (1946) | There are surprisingly {a:large sets} without {g:three evenly spaced numbers}. They come from the points on a sphere in many dimensions. | So there is a limit to how good such theorems can get.
+
+@ 11
+It is one of the most frequent large calculations in the world. Even a small saving is a saving of energy.
++ Order matters | For {g:tables}, {a:$A × B$ and $B × A$} are usually different. | First turning and then stretching a picture is not the same as first stretching and then turning.
+
+@ 12
+It was the first proof that the obvious way is not the best way. Since then people have looked for hidden savings in every calculation.
++ Karatsuba's trick (1960) | Two {g:two-digit numbers} can be multiplied with {a:3} small multiplications instead of 4. | It was the same idea for ordinary numbers, nine years earlier.
+
+@ 13
+The same exponent decides how fast you can solve systems of equations and analyse networks. One number stands behind many tasks.
++ One exponent for many tasks | Solving {g:systems of equations} and inverting {g:tables} have the {a:same exponent ω}. | A better method for one gives a better method for all.
+
+@ 14
+The race shows how research often looks: decades of patient small steps, until somebody finds another way.
++ Only 4 rows | In 1969 seven products for 2 × 2 gave 49 for {g:4 × 4}. In 2025 AlphaEvolve found a way with {a:48} for complex numbers. | It was the first improvement for this size in 56 years.
+
+@ 15
+A race of more than fifty years would be over. It would also be a rare case in which we know exactly how hard a useful calculation is.
++ Half the way round | In a {g:flat} world a bit for three places costs {a:half the way round} their triangle. | So three wires always cost exactly twice as much as one shared line.
+
+@ 16
+Chip makers and planners turn their problems into exactly this puzzle and let programs solve it. Those programs even helped with [colouring the plane](@1.4).
++ Two parts are easy | If every wish has only {g:two parts}, the puzzle can be solved {a:quickly}, however long it is. | One part more per wish makes all the difference.
+
+@ 17
+Doubling is behind compound interest, epidemics and the safety of passwords. Whoever understands it is rarely surprised by large numbers.
++ Why passwords work | Each extra {g:letter} multiplies the number of {a:guesses} by the size of the alphabet. | A longer password beats a more complicated one.
+
+@ 18
+Since then you no longer have to study every hard puzzle on its own. Whoever finds that a task is NP-complete knows that a perfect fast method is a vain hope, and looks for good approximations.
++ Karp's 21 problems (1972) | Richard Karp showed that {a:21 famous puzzles} about {g:routes, networks and packing} are all equally hard in this sense. | From then on the idea spread to all of science.
+
+@ 19
+With this one belief people could predict how fast many methods can ever be. That saved a lot of fruitless searching, as long as the belief held.
++ Schöning's walk (1999) | Start with random {g:switches}, and flip a random switch from an ungranted wish again and again. This takes about {a:$1.334^n$} steps. | A method of a few lines that beats most complicated ones.
+
+@ 20
+Something that almost everybody believed turned out to be false. That is why in mathematics a belief, however widespread, is never the same as a proof.
++ Curves from points | A {g:curve} of degree $d$ is completely fixed by {a:$d + 1$ points}. | The same fact repairs scratched discs and splits a secret among several people.
+
+@ 21
+Rules of this kind appear when many comparisons have to be brought together, for example when clocks are set or photos are joined into one picture.
++ Closing the circle | Around a {g:closed circle} the {a:shifts} of all rules must add up to a full turn. | One look at the sum tells you whether the circle can work at all.
+
+@ 22
+Real data always contains mistakes. A method that only works when everything is perfect is of little use in practice.
++ A slower way (2010) | Arora, Barak and Steurer found a method for {g:unique games} that is {a:faster than doubling}, though not fast. | So these games are a little easier than the hardest puzzles seemed to be.
+
+@ 23
+Nearly every plan in business is an approximation. It is good to know how far from perfect it can be at worst.
++ Vertex Cover | To guard every {g:link} of a network with as few guards as possible, a simple fast method needs at most {a:twice} the smallest number. | Nobody has found anything clearly better. The unique games explain why.
+
+@ 24
+The method of soft arrows is used today for planning, for learning from data and in physics. The conjecture says when you can stop looking for something better.
++ Raghavendra's Theorem (2008) | If the conjecture is true, one {a:single method} is the best possible for every {g:puzzle made of small rules}. | A whole zoo of problems gets the same answer.
+
+@ 25
+Now many limits are certain that used to begin with "if". Whoever designs methods knows where searching pays off and where it does not.
++ The PCP Theorem (1992) | Every {g:proof} can be rewritten so that a checker who reads only {a:a few random places} finds any mistake with a good chance. | It is the foundation of everything in this course.
++ Khot, Minzer and Safra (2018) | A weaker form, with {a:half} of the rules in place of 99 per cent, was already {g:proved} in 2018. | Many saw this as the first strong sign that Khot was right.
+
+@ 26
+Primes protect bank data and messages. To make good keys one must know how many primes there are of a given size.
++ Euclid's Theorem | There are {a:infinitely many} {g:primes}. | The proof is 2,300 years old and fits into three lines.
++ Bertrand's postulate | Between any number and its {a:double} there is always a {g:prime}. | So after a prime you never wait too long.
+
+@ 27
+Euler's bridge made it possible to study primes with the tools of calculus. A whole branch of mathematics has lived from it ever since.
++ Two is six over pi squared | Two {g:random numbers} have no common divisor with a chance of {a:$6/π^2$}, about 61 per cent. | It is the zeta function at 2, turned upside down.
+
+@ 28
+It was on Hilbert's list in 1900 and again on the list of million-dollar problems in 2000. No other question in mathematics was as famous.
++ Hardy's Theorem (1914) | {a:Infinitely many} zeros lie on the {g:middle line}. | That was the first big step, but it did not rule out others beside the line.
++ The mirror | If {g:$s$} is a zero in the strip, then so is its mirror image {a:$1 - s$}. | So a zero beside the line would always come with a partner on the other side.
+
+@ 29
+Hundreds of theorems about primes begin with "If the Riemann hypothesis is true". Physicists find the same zeros in the vibrations of heavy atomic nuclei.
++ Random matrices | The {g:gaps between zeros} follow the same law as the {a:energy levels} of heavy atomic nuclei. | Hugh Montgomery and Freeman Dyson discovered it in 1972 over tea.
+
+@ 30
+If it stands, hundreds of theorems lose their "if" at one stroke. And mathematics has to think about what a proof is for.
++ Fermat's little theorem (1640) | On a clock with a {g:prime number $p$} of hours, {a:$a^p$ gives back $a$}. | It is behind the coding of messages and now also behind a proof of the Riemann hypothesis.
++ Weil's Theorem (1948) | For {g:curves over finite worlds of numbers} the matching hypothesis has been {a:proved} for a long time. | It was the model on which many attempts were based, including the one from December 2026.
+
+@ 31
+Nearly every old puzzle about whole numbers mixes adding and multiplying. A rule that connects the two would answer many of them at once.
++ Unique factorisation | Every {g:whole number} is a product of {a:primes} in exactly one way. | Without this fact the radical would make no sense.
+
+@ 32
+Thousands of volunteers have let their computers search for hits. The project showed how rare extreme cases are, but it could not prove anything.
++ Infinitely many hits | For every $n$ the sum {a:$1 + (9^n - 1) = 9^n$} is a {g:hit}. | So the number 1 in the conjecture cannot be lowered, and exceptions can never be ruled out completely.
+
+@ 33
+The comparison between numbers and formulas is one of the best guides in mathematics. The [Riemann hypothesis](@6.5) too was first proved for such a twin.
++ Fermat for polynomials | For $n ≥ 3$ there are no {g:polynomials} without a common zero, not all constant, with {a:$f^n + g^n = h^n$}. | With Mason and Stothers this takes three lines. For numbers it took 358 years.
+
+@ 34
+A single statement about $a + b = c$ would explain why so many equations have few solutions. Results like this give order to a whole field.
++ Catalan's conjecture (Mihăilescu, 2002) | {a:8 and 9} are the only {g:neighbouring powers}. | It took 158 years to prove. With abc, large cases would follow in a few lines.
++ Mordell's conjecture (Faltings, 1983) | A {g:curve with at least two holes} has only {a:finitely many} points with fractions as coordinates. | Noam Elkies showed that it would also follow from abc.
+
+@ 35
+The story shows that a proof must convince other people. A computer can confirm the steps, but understanding remains a human task.
++ Beal's conjecture (announced in 2026) | If {a:$x^i + y^j = z^k$} with all powers at least 3, the three numbers have a {g:common prime}. | The banker Andrew Beal has offered a million dollars for it. OpenAI published a proof on 14 December 2026.
+
+@ 36
+Questions about whole numbers and fractions are the oldest in mathematics. The Babylonians already made lists of such triangles.
++ Euclid's formula | All {g:right-angled triangles} with whole sides without a common divisor come from {a:$m^2 - n^2$, $2mn$, $m^2 + n^2$}. | One formula produces the complete, endless list.
+
+@ 37
+This kind of adding protects your phone and your bank account today. It is easy to add a point many times, but very hard to find out how often it was done.
++ The third point | A {g:line} through two points with fractions on such a curve meets it in a third point that {a:also has fractions}. | This is the small fact on which everything rests.
+
+@ 38
+The rank decides many concrete questions, such as the old one about triangles. Until recently there was no method that always finds it.
++ Tunnell's Theorem (1983) | A simple {a:count of whole numbers} tells which areas are possible, {g:if} the conjecture of this course is true. | A question more than a thousand years old depends on the next lesson.
+
+@ 39
+Local information, clock by clock, reveals something about the whole. This idea runs through all of number theory.
++ Hasse's Theorem (1933) | On a clock with $p$ hours an {g:elliptic curve} has $p + 1$ points, with an error of at most {a:$2√p$}. | So the counts can never stray far.
++ The Modularity Theorem (2001) | Every {g:elliptic curve} over the fractions belongs to a function with an enormous number of {a:symmetries}. | Only this theorem makes sure that $L(s)$ has a value at $s = 1$ at all. Wiles proved the part that Fermat needed.
+
+@ 40
+If the proof holds, we know in principle for every such curve how many solutions it has. The old question about triangles would then have an answer as well.
++ Gross–Zagier and Kolyvagin (1986–1989) | If $L(s)$ has a zero of order {a:0 or 1} at 1, the rank of the {g:curve} is the same number. | For almost forty years this was the best result.
++ The average rank | Bhargava and Shankar showed that the {a:average rank} of all {g:elliptic curves} is below 1. | Most curves are poor in points.
+
+@ 41
+Hilbert believed that every clear question can be answered. His tenth problem became the test of that belief.
++ The clock trick | If an {g:equation} has no solution on some {a:clock}, it has none in whole numbers either. | So one can sometimes answer no after a short calculation.
+
+@ 42
+Anyone who writes software meets this limit. No tool can find every endless loop in every program.
++ Gödel's Theorem (1931) | In every sensible {g:system of rules} for numbers there are {a:true statements} that it cannot prove. | Turing's result gives a simple second proof of it.
+
+@ 43
+Two worlds turned out to be one: old number puzzles and modern computers. It is one of the most surprising theorems of the twentieth century.
++ A formula for primes | There is a {g:polynomial} whose {a:positive values} are exactly the primes, if you put in all whole numbers. | It is useless for finding primes, but it shows how much a formula can hide.
+
+@ 44
+Many questions in geometry are questions about fractions. A machine for them would have been a wonderful tool.
++ Squares are easy | For {g:equations with squares} only, there is a method that decides whether there is a solution in {a:fractions}. | Hermann Minkowski and Helmut Hasse found it. You need to check only a few clocks and the ordinary numbers.
+
+@ 45
+It closes a question that had been open since 1970, and it shows people and machines building on each other's ideas.
++ Rings of integers (2024–2025) | The answer was already no for the {g:whole numbers of every number field}. Two groups proved it, {a:Koymans and Pagano}, and Alpöge, Bhargava, Ho and Shnidman. | They too used elliptic curves as rulers.
+
+@ 46
+Space and time together have four dimensions. So this dimension is not a game, but the one we live in.
++ Gluing a sphere | Two {g:balls} of dimension $n$, joined along their edges, make a {a:sphere of dimension $n$}. | You can build a globe from two bowls, and a 3-sphere from two solid balls.
+
+@ 47
+Physics calculates with speeds and forces, and for that everything must be smooth. So it matters whether a world is smooth in one way or in several.
++ No exotic worlds below four | Up to {a:dimension 3} every shape that is the same {g:as rubber} is also {g:smoothly} the same. | We cannot see exotic things around us, because they only begin at four.
+
+@ 48
+It is the question of what a shape is, seen from inside. We are in the same position when we ask about the shape of the universe.
++ The h-cobordism theorem (Smale, 1962) | From {a:dimension 5} on, a tube between two {g:shapes} without loops can be straightened, if nothing in it is stuck. | There is enough room to untangle everything. In dimension four there is not.
+
+@ 49
+Biologists use knot invariants to study how enzymes cut and join the strands of DNA. The same detectives now search through four-dimensional worlds.
++ Khovanov homology knows the knot (2011) | If {a:Khovanov's structure} looks like that of the plain ring, the {g:knot} is the plain ring. | Kronheimer and Mrowka proved it. So this detective never misses a knot.
+
+@ 50
+Dimension four is the dimension of space and time. If even the simplest closed world has several smooth forms there, that is a deep fact about the dimension we live in.
++ Freedman's Theorem (1982) | A closed four-dimensional shape in which {g:everything can be pulled together} is, as rubber, {a:the 4-sphere}. | It provides half of the new result: that the new shapes are spheres at all.
++ Pieces that are needed | The ordinary sphere can be built from just {a:two} {g:pieces}. The new ones, according to the paper, always need further pieces of two special kinds. | So you cannot simplify them, however much you tidy up.

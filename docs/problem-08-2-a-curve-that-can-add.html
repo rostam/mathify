@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A curve that can add | Mathify</title><meta name="description" content="Two points make a third.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+<section class="part"><div><h2>Points on curves</h2></div>
+<ol><li value="1"><a href="problem-08-1-points-with-fractions.html" data-lesson="problem-08-1-points-with-fractions"><span class="n">1</span><span class="t">Points with fractions</span></a></li><li value="2"><a href="problem-08-2-a-curve-that-can-add.html" data-lesson="problem-08-2-a-curve-that-can-add" aria-current="page"><span class="n">2</span><span class="t">A curve that can add</span></a></li><li value="3"><a href="problem-08-3-the-rank.html" data-lesson="problem-08-3-the-rank"><span class="n">3</span><span class="t">The rank</span></a></li><li value="4"><a href="problem-08-4-counting-on-clocks.html" data-lesson="problem-08-4-counting-on-clocks"><span class="n">4</span><span class="t">Counting on clocks</span></a></li><li value="5"><a href="problem-08-5-the-rank-is-found.html" data-lesson="problem-08-5-the-rank-is-found"><span class="n">5</span><span class="t">The clocks tell the truth</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-08-2-a-curve-that-can-add"><p class="where"><a href="birch-swinnerton-dyer.html">Points on curves</a>, lesson 2 of 5</p><h1>A curve that can add</h1>
+
+<p>Now take an equation with a cube, for example <span class="m"><i>y</i><sup>2</sup> = <i>x</i><sup>3</sup> − 2</span>. Such curves are called <span class="g">elliptic curves</span>. The point (3, 5) lies on it, because <span class="m">25 = 27 − 2</span>. How do you find more?</p>
+<p>Draw the line that touches the curve at (3, 5). It meets the curve in one more place. Mirror that point at the axis. The result is a <strong>new point with fractions</strong>: (129/100, 383/1000), up to the sign.</p>
+<figure class="demo" data-demo="px-chord"><figcaption>Take the point again and again. Watch the fractions grow.</figcaption></figure>
+<p>In the same way two different points give a third: draw the line through both, take the third meeting point and mirror it. So points can be <strong>added</strong>. It really works like adding numbers. The order does not matter, and there is a zero.</p>
+<section class="theorem" id="the-mordell-weil-theorem-1922"><h2>The Mordell–Weil Theorem (1922)</h2><p>On an <span class="g">elliptic curve</span> all points with fractions can be made by adding from a <span class="a">finite set</span> of starting points.</p></section>
+<p>The fractions become monstrous very quickly. After a few steps they have hundreds of digits. No table could hold them. But the short list of starting points contains them all.</p>
+<details><summary>How a mathematician would write it</summary><p><span class="m"><i>E</i>(ℚ) ≅ ℤ<sup><i>r</i></sup> ⊕ <i>T</i></span> with a finite group <span class="m"><i>T</i></span>. Mazur showed in 1977 that <span class="m"><i>T</i></span> is one of 15 groups. The number <span class="m"><i>r</i></span> is called the rank.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-third-point"><h3>The third point</h3><p>A <span class="g">line</span> through two points with fractions on such a curve meets it in a third point that <span class="a">also has fractions</span>.</p><p class="use">This is the small fact on which everything rests.</p></div></section><section class="matters"><h2>Why it matters</h2><p>This kind of adding protects your phone and your bank account today. It is easy to add a point many times, but very hard to find out how often it was done.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How do you add two points?</legend><button type="button" data-ok="1">Line through both, third meeting point, mirror it</button><button type="button" data-ok="0">Add their coordinates</button>
+      <p class="why" role="status" hidden>The sum of the coordinates would not lie on the curve.</p></fieldset>
+<fieldset class="q"><legend>What does Mordell's theorem say?</legend><button type="button" data-ok="1">A finite number of starting points is enough</button><button type="button" data-ok="0">There are only finitely many points</button>
+      <p class="why" role="status" hidden>There may be infinitely many, but they come from a finite set.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>On an elliptic curve points can be added with a ruler. All points with fractions come from a finite number of starting points.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-08-3-the-rank.html" data-finish>Finish and go to “The rank”</a>
+<a href="problem-08-1-points-with-fractions.html">Back to “Points with fractions”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

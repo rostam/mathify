@@ -1,0 +1,37 @@
+---
+title: What these ten problems are good for
+blurb: Honest answers, from passwords to space and time, with the course behind each use.
+---
+None of these proofs will change your day tomorrow. Some of the *questions*, however, are closer to everyday life than you might think. This page says plainly what is used today and what is not.
+
+## Try one: cut a network in two
+
+::: demo px-cut
+Tap the dots to change their team, or let the computer improve step by step.
+:::
+
+## Used every day
+
+- **Multiplying tables** is at work in games, weather forecasts and AI models. In practice computers use the school method or [Strassen's idea](@3.2). The new method with exponent 9/4 only pays off for absurdly large tables.
+- **Solving puzzles with switches** helps to test computer chips and to plan timetables. [Lesson 1 of the course on puzzles](@4.1) shows the principle.
+- **Points on curves** protect messages and payments. [Adding points](@8.2) is easy, and undoing it is hard.
+- **Primes** are the basis of other secret codes. [Fermat's clock rule](@6.5) makes them work.
+- **Colouring** keeps radio channels apart, much as [the honeycomb](@1.3) keeps colours apart.
+- **Cutting networks** helps in planning and in sorting data. [The method with arrows](@5.4) comes with a guarantee.
+
+## Limits that are useful to know
+
+- [Hard puzzles](@4.3): if you know that a task is one of them, you look for good approximations in place of a perfect method.
+- [Unique games](@5.5): they tell you when a method cannot be improved any more.
+- [Programs that stop](@9.2): no tool can find every endless loop in every program.
+
+## What it does not mean
+
+**Are passwords or bank data in danger?** Not from these results. The [crack in the wall](@4.5) only shows for unimaginably large puzzles. The proofs about primes and curves tell us *that* something is true. They do not break a code.
+
+## Used inside science
+
+- The [zeros of the zeta function](@6.4) follow the same laws as the energy levels of heavy atomic nuclei.
+- [Knot detectives](@10.4) help biologists to understand how enzymes cut and join DNA.
+- [Four-dimensional spaces](@10.2) are the language in which physics describes space and time. Whether exotic ones play a role in nature is unknown.
+- [Hidden rhythms](@2.5) in large sets are looked for with the same tools that are used to find signals in noise.

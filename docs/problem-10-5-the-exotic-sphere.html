@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>An exotic four-sphere | Mathify</title><meta name="description" content="What was announced in December 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Spheres in four dimensions</h2></div>
+<ol><li value="1"><a href="problem-10-1-spheres-in-every-dimension.html" data-lesson="problem-10-1-spheres-in-every-dimension"><span class="n">1</span><span class="t">Spheres in every dimension</span></a></li><li value="2"><a href="problem-10-2-bent-or-smooth.html" data-lesson="problem-10-2-bent-or-smooth"><span class="n">2</span><span class="t">Bent or smooth</span></a></li><li value="3"><a href="problem-10-3-poincares-question.html" data-lesson="problem-10-3-poincares-question"><span class="n">3</span><span class="t">Poincaré's question</span></a></li><li value="4"><a href="problem-10-4-knots-and-detectives.html" data-lesson="problem-10-4-knots-and-detectives"><span class="n">4</span><span class="t">Knots and detectives</span></a></li><li value="5"><a href="problem-10-5-the-exotic-sphere.html" data-lesson="problem-10-5-the-exotic-sphere" aria-current="page"><span class="n">5</span><span class="t">An exotic four-sphere</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-10-5-the-exotic-sphere"><p class="where"><a href="four-dimensions.html">Spheres in four dimensions</a>, lesson 5 of 5</p><h1>An exotic four-sphere</h1>
+
+<p>On 4 December 2026 OpenAI published six papers. The claim: there <strong>are</strong> exotic spheres in dimension four, and even infinitely many. Levent Alpöge of Anthropic has announced a counterexample too. The last open case of Poincaré's question would then be decided, and the answer is no.</p>
+<section class="theorem" id="exotic-four-spheres-announced-in-2026"><h2>Exotic four-spheres (announced in 2026)</h2><p>There is a smooth shape of dimension 4 that is the <span class="g">same as the 4-sphere</span> as rubber, but <span class="a">not smoothly the same</span>.</p></section>
+<h2>The construction</h2>
+<p>Take two knots. From each make a four-dimensional building block: the space around the knot, drawn out along a circle. Glue the two blocks together in a suitable way. All loops can be pulled together, so by Freedman's theorem it is a sphere for rubber.</p>
+<h2>The detective</h2>
+<p>How do you see that it is not the ordinary one? Put <strong>surfaces</strong> into it, for example rings, and count how many of them are truly different for a detective made from Khovanov's idea.</p>
+<p>In the ordinary 4-sphere there is always room. Every surface can be moved into a small ball, where it becomes just a number. So nothing is truly new. In the new shape there is a ring that cannot be tucked away. Two copies, four copies, six copies: every time the detective reports something new.</p>
+<figure class="demo" data-demo="px-room"><figcaption>Put in more pairs of rings, in the ordinary and in the new shape.</figcaption></figure>
+<h2>Has it been checked?</h2>
+<p>There is a computer proof in Lean of the main statement. It takes a <strong>different route</strong> from the papers, using ideas from physics. At least one topologist outside OpenAI has run it again, and it passed. Whether the route with the knots holds as well is still being examined. By 23 December 2026 the papers had not been reviewed.</p>
+<h2>What is still open</h2>
+<ul><li>Can every smooth 3-sphere inside the 4-sphere be filled by an <strong>ordinary</strong> ball? This is called the Schoenflies problem.</li><li>Is there an exotic four-sphere simple enough to draw on one page?</li><li>What does it mean for physics that a four-dimensional world can be smooth in several ways?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="freedman-s-theorem-1982"><h3>Freedman's Theorem (1982)</h3><p>A closed four-dimensional shape in which <span class="g">everything can be pulled together</span> is, as rubber, <span class="a">the 4-sphere</span>.</p><p class="use">It provides half of the new result: that the new shapes are spheres at all.</p></div><div class="fact" id="pieces-that-are-needed"><h3>Pieces that are needed</h3><p>The ordinary sphere can be built from just <span class="a">two</span> <span class="g">pieces</span>. The new ones, according to the paper, always need further pieces of two special kinds.</p><p class="use">So you cannot simplify them, however much you tidy up.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Dimension four is the dimension of space and time. If even the simplest closed world has several smooth forms there, that is a deep fact about the dimension we live in.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How does the detective recognise the ordinary 4-sphere?</legend><button type="button" data-ok="1">Every surface can be moved into a small ball there</button><button type="button" data-ok="0">It is rounder</button>
+      <p class="why" role="status" hidden>Then every surface is only a number for the detective.</p></fieldset>
+<fieldset class="q"><legend>What has been checked by computer?</legend><button type="button" data-ok="1">The main statement, by a different route from the papers</button><button type="button" data-ok="0">Every claim in all six papers</button>
+      <p class="why" role="status" hidden>The route with the knots is still being examined by people.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to papers from December 2026 there are exotic spheres in dimension four. Rings that cannot be tucked away give them away.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="four-dimensions.html" data-finish>Finish the course</a>
+<a href="problem-10-4-knots-and-detectives.html">Back to “Knots and detectives”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

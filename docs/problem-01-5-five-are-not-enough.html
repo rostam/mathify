@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five are not enough | Mathify</title><meta name="description" content="What was announced in 2026, and how the proof goes.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons"><section class="part"><div><h2>Colouring the plane</h2></div>
+<ol><li value="1"><a href="problem-01-1-one-step-apart.html" data-lesson="problem-01-1-one-step-apart"><span class="n">1</span><span class="t">One step apart</span></a></li><li value="2"><a href="problem-01-2-seven-points.html" data-lesson="problem-01-2-seven-points"><span class="n">2</span><span class="t">Seven points beat three colours</span></a></li><li value="3"><a href="problem-01-3-seven-are-enough.html" data-lesson="problem-01-3-seven-are-enough"><span class="n">3</span><span class="t">Seven colours are enough</span></a></li><li value="4"><a href="problem-01-4-sixty-eight-years.html" data-lesson="problem-01-4-sixty-eight-years"><span class="n">4</span><span class="t">Then came an amateur</span></a></li><li value="5"><a href="problem-01-5-five-are-not-enough.html" data-lesson="problem-01-5-five-are-not-enough" aria-current="page"><span class="n">5</span><span class="t">Five are not enough</span></a></li></ol></section>
+
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-01-5-five-are-not-enough"><p class="where"><a href="colouring-the-plane.html">Colouring the plane</a>, lesson 5 of 5</p><h1>Five are not enough</h1>
+
+<p>In the autumn of 2026 OpenAI published a proof that five colours are not enough either. It was found by one of its AI models.</p>
+<section class="theorem" id="five-colours-fail-announced-in-2026"><h2>Five colours fail (announced in 2026)</h2><p>Every colouring of <span class="g">the plane</span> with <span class="a">five colours</span> has two points of the same colour at distance 1. So the answer is <strong>6 or 7</strong>.</p></section>
+<p>You might expect a gigantic drawing. There is none. The proof takes a different path in three steps.</p>
+<ol><li><strong>Tame the dust.</strong> If there is any five-colouring, however wild, then averaging over many shifts and turns gives a new one that can be <em>measured</em>: you can say how much of each region has which colour.</li><li><strong>Look at the borders.</strong> Where two colours meet, there is a border. Take a connected piece of it. Some points around it are less than 1 away from one end and more than 1 from the other. They cannot have either of the two colours.</li><li><strong>Go round a meeting point.</strong> Around some point the colours must follow each other in a ring of 3, 4 or 5. Rings of five and four contradict themselves. With a ring of three, a whole region is left with only three colours, and the seven points of Moser's drawing fit into it.</li></ol>
+<figure class="demo" data-demo="px-border"><figcaption>Make the border longer. In the pink region both colours of the border are forbidden.</figcaption></figure>
+<p>So the little drawing from 1961 deals the last blow.</p>
+<h2>Has it been checked?</h2>
+<p>The statement and its proof have been written in <strong>Lean</strong>, a language in which a computer checks every step. The paper itself had not been published in a journal by 23 December 2026, and we found no public report by an expert who had checked it all.</p>
+<h2>What is still open</h2>
+<ul><li>Is the answer <strong>6 or 7</strong>? Nobody knows.</li><li>Which finite drawing needs six colours? The theorem of De Bruijn and Erdős says that one must exist. None has been written down.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="taming-a-colouring"><h3>Taming a colouring</h3><p>If <span class="g">the plane</span> has any colouring with <span class="a"><span class="m"><i>k</i></span> colours</span>, it also has a measurable one, apart from exceptions of size zero.</p><p class="use">This step, also from the 2026 paper, turns a question about dust into one about areas.</p></div></section><section class="matters"><h2>Why it matters</h2><p>It moves a famous question that everybody can understand one step forward. It also shows a new kind of proof here: without a giant drawing, by studying borders.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What is the new state of knowledge, if the proof holds?</legend><button type="button" data-ok="1">6 or 7</button><button type="button" data-ok="0">Exactly 6</button>
+      <p class="why" role="status" hidden>Five are ruled out. The honeycomb works with seven. Six is open.</p></fieldset>
+<fieldset class="q"><legend>Which old friend finishes the proof?</legend><button type="button" data-ok="1">The seven points of the Moser spindle</button><button type="button" data-ok="0">The honeycomb</button>
+      <p class="why" role="status" hidden>A region with only three colours cannot hold the spindle.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Five colours are not enough, according to a proof from 2026 that a computer has checked. The answer is 6 or 7, and nobody knows which.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="colouring-the-plane.html" data-finish>Finish the course</a>
+<a href="problem-01-4-sixty-eight-years.html">Back to “Then came an amateur”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

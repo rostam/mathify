@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seven colours are enough | Mathify</title><meta name="description" content="A honeycomb solves the other half.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons"><section class="part"><div><h2>Colouring the plane</h2></div>
+<ol><li value="1"><a href="problem-01-1-one-step-apart.html" data-lesson="problem-01-1-one-step-apart"><span class="n">1</span><span class="t">One step apart</span></a></li><li value="2"><a href="problem-01-2-seven-points.html" data-lesson="problem-01-2-seven-points"><span class="n">2</span><span class="t">Seven points beat three colours</span></a></li><li value="3"><a href="problem-01-3-seven-are-enough.html" data-lesson="problem-01-3-seven-are-enough" aria-current="page"><span class="n">3</span><span class="t">Seven colours are enough</span></a></li><li value="4"><a href="problem-01-4-sixty-eight-years.html" data-lesson="problem-01-4-sixty-eight-years"><span class="n">4</span><span class="t">Then came an amateur</span></a></li><li value="5"><a href="problem-01-5-five-are-not-enough.html" data-lesson="problem-01-5-five-are-not-enough"><span class="n">5</span><span class="t">Five are not enough</span></a></li></ol></section>
+
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-01-3-seven-are-enough"><p class="where"><a href="colouring-the-plane.html">Colouring the plane</a>, lesson 3 of 5</p><h1>Seven colours are enough</h1>
+
+<p>So far we have shown that few colours fail. Now the other direction: a colouring that really works.</p>
+<p>Cover the plane with a <span class="g">honeycomb</span>. Give each cell one of seven colours, so that each cell and its six neighbours are all different. This pattern repeats without end.</p>
+<figure class="demo" data-demo="px-hexes"><figcaption>Change the size of the cells. When are both conditions true?</figcaption></figure>
+<p>Two things must hold.</p>
+<ul><li><strong>Inside a cell</strong>, no two points may be 1 apart. So a cell must be less than 1 across.</li><li><strong>Between two cells of the same colour</strong>, no two points may be 1 apart. So the gap between them must be more than 1.</li></ul>
+<p>If the cells are too large, the first condition fails. If they are too small, the second fails. In between there is a window in which both are true.</p>
+<section class="theorem" id="seven-colours-suffice-isbell-1950"><h2>Seven colours suffice (Isbell, 1950)</h2><p>There is a colouring of <span class="g">the plane</span> with <span class="a">7 colours</span> in which two points at distance 1 always differ.</p></section>
+<p>Together with the spindle, this said in 1950: the answer is <strong>4, 5, 6 or 7</strong>. It then stayed that way for 68 years.</p>
+<details><summary>How a mathematician would write it</summary><p>For a regular hexagon with side <span class="m"><i>s</i></span> the diameter is <span class="m">2<i>s</i></span>, and cells of the same colour are <span class="m">√7 <i>s</i></span> apart. So every <span class="m"><i>s</i></span> with <span class="m">1/√7 &lt; <i>s</i> &lt; 1/2</span> works.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="colouring-space"><h3>Colouring space</h3><p>In three-dimensional <span class="g">space</span> the same question has an answer between <span class="a">6 and 15</span>.</p><p class="use">One more dimension, and we know much less.</p></div></section><section class="matters"><h2>Why it matters</h2><p>A good pattern is worth as much as a proof that something is impossible. The same honeycomb is used for mobile phone networks, in which neighbouring cells need different channels.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What goes wrong if the cells are too large?</legend><button type="button" data-ok="1">Two points of the same cell can be 1 apart</button><button type="button" data-ok="0">There are not enough colours</button>
+      <p class="why" role="status" hidden>Then one cell has two points of the same colour at distance 1.</p></fieldset>
+<fieldset class="q"><legend>What did people know after 1950?</legend><button type="button" data-ok="1">The answer lies between 4 and 7</button><button type="button" data-ok="0">The answer is 7</button>
+      <p class="why" role="status" hidden>A pattern with seven works. Nobody could say whether fewer would do.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>A honeycomb with seven colours works, if the cells have the right size. So the answer is at most seven.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-01-4-sixty-eight-years.html" data-finish>Finish and go to “Then came an amateur”</a>
+<a href="problem-01-2-seven-points.html">Back to “Seven points beat three colours”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

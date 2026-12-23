@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patterns in the primes | Mathify</title><meta name="description" content="The special case that made history.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+<section class="part"><div><h2>Patterns in numbers</h2></div>
+<ol><li value="1"><a href="problem-02-1-evenly-spaced.html" data-lesson="problem-02-1-evenly-spaced"><span class="n">1</span><span class="t">Evenly spaced numbers</span></a></li><li value="2"><a href="problem-02-2-how-many-can-you-keep.html" data-lesson="problem-02-2-how-many-can-you-keep"><span class="n">2</span><span class="t">How many can you keep?</span></a></li><li value="3"><a href="problem-02-3-sums-without-end.html" data-lesson="problem-02-3-sums-without-end"><span class="n">3</span><span class="t">Sums without end</span></a></li><li value="4"><a href="problem-02-4-patterns-in-primes.html" data-lesson="problem-02-4-patterns-in-primes" aria-current="page"><span class="n">4</span><span class="t">Patterns in the primes</span></a></li><li value="5"><a href="problem-02-5-thick-sets.html" data-lesson="problem-02-5-thick-sets"><span class="n">5</span><span class="t">Thick sets always have patterns</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-02-4-patterns-in-primes"><p class="where"><a href="patterns-in-numbers.html">Patterns in numbers</a>, lesson 4 of 5</p><h1>Patterns in the primes</h1>
+
+<p>The primes are a thick set. If Erdős was right, they must contain evenly spaced runs of every length. Can you find some?</p>
+<figure class="demo" data-demo="px-primeruns"><figcaption>Choose a length. The figure shows an evenly spaced run of primes.</figcaption></figure>
+<p>It gets hard quickly. For ten primes the steps are already 210. In 2019 a run of 27 primes was found with a lot of computing time.</p>
+<p>In 2004 <strong>Ben Green and Terence Tao</strong> proved that there is no end to it.</p>
+<section class="theorem" id="the-green-tao-theorem-2004"><h2>The Green–Tao Theorem (2004)</h2><p>The <span class="a">primes</span> contain <span class="g">evenly spaced runs</span> of every length.</p></section>
+<p>How did they do it, if Szemerédi's Theorem does not apply? They found a set around the primes that is a little larger and <em>looks random</em>. The primes have a fixed share <strong>of that set</strong>. Then they showed that Szemerédi's Theorem still works inside such a random-looking world.</p>
+<p>So the primes were settled. But the proof used a lot of special knowledge about primes. The question of Erdős asks for more: is being <em>thick</em> enough, with no other information? He offered 3,000 dollars for the answer.</p>
+<p>In 2020 Thomas Bloom and Olof Sisask settled the case of <strong>three</strong> in a row. In 2023 Zander Kelley and Raghu Meka gave a strikingly better result for it. For four and more, the question stayed open.</p>
+<details><summary>How a mathematician would write it</summary><p>Green and Tao use a relative Szemerédi theorem: progressions exist in every set with positive relative density in a pseudorandom measure.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-step-of-a-prime-run"><h3>The step of a prime run</h3><p>If <span class="g"><span class="m"><i>k</i></span> primes</span> are evenly spaced and all larger than <span class="m"><i>k</i></span>, the step is a multiple of <span class="a">every prime up to <span class="m"><i>k</i></span></span>.</p><p class="use">So for ten primes the step is at least 2 × 3 × 5 × 7 = 210.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The primes look disorderly, yet they contain perfect order of any length. The method, to find a random-looking frame, is now used throughout number theory.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why can the step in a long run of primes not be small?</legend><button type="button" data-ok="1">Otherwise some member would be divisible by a small number</button><button type="button" data-ok="0">Because primes are far apart</button>
+      <p class="why" role="status" hidden>In a run of ten, a step that is not a multiple of 2, 3, 5 and 7 soon hits a multiple of one of them.</p></fieldset>
+<fieldset class="q"><legend>What did Green and Tao use?</legend><button type="button" data-ok="1">A random-looking set in which the primes have a fixed share</button><button type="button" data-ok="0">A computer search</button>
+      <p class="why" role="status" hidden>A search can only ever find finitely many runs.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>The primes contain evenly spaced runs of every length. The proof needs special knowledge about primes.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-02-5-thick-sets.html" data-finish>Finish and go to “Thick sets always have patterns”</a>
+<a href="problem-02-3-sums-without-end.html">Back to “Sums without end”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

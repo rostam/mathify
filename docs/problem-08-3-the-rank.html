@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The rank | Mathify</title><meta name="description" content="One number says how rich a curve is.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+<section class="part"><div><h2>Points on curves</h2></div>
+<ol><li value="1"><a href="problem-08-1-points-with-fractions.html" data-lesson="problem-08-1-points-with-fractions"><span class="n">1</span><span class="t">Points with fractions</span></a></li><li value="2"><a href="problem-08-2-a-curve-that-can-add.html" data-lesson="problem-08-2-a-curve-that-can-add"><span class="n">2</span><span class="t">A curve that can add</span></a></li><li value="3"><a href="problem-08-3-the-rank.html" data-lesson="problem-08-3-the-rank" aria-current="page"><span class="n">3</span><span class="t">The rank</span></a></li><li value="4"><a href="problem-08-4-counting-on-clocks.html" data-lesson="problem-08-4-counting-on-clocks"><span class="n">4</span><span class="t">Counting on clocks</span></a></li><li value="5"><a href="problem-08-5-the-rank-is-found.html" data-lesson="problem-08-5-the-rank-is-found"><span class="n">5</span><span class="t">The clocks tell the truth</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-08-3-the-rank"><p class="where"><a href="birch-swinnerton-dyer.html">Points on curves</a>, lesson 3 of 5</p><h1>The rank</h1>
+
+<p>How many <strong>independent</strong> starting points does a curve need? This number is called the <span class="a">rank</span>.</p>
+<ul><li><strong>Rank 0</strong>: only finitely many points with fractions.</li><li><strong>Rank 1</strong>: one starting point gives infinitely many.</li><li><strong>Rank 2 or more</strong>: several independent directions, many more points.</li></ul>
+<p>It helps with a question that is over a thousand years old. <strong>Which whole numbers are the area of a right-angled triangle whose sides are all fractions?</strong> The number 6 is one: the triangle 3, 4, 5 has the area 6. What about 5? Or 7? Or 1?</p>
+<figure class="demo" data-demo="px-triangles"><figcaption>Choose an area. Is there a triangle with fractions as sides?</figcaption></figure>
+<p>For each number <span class="m"><i>n</i></span> there is an elliptic curve, <span class="m"><i>y</i><sup>2</sup> = <i>x</i><sup>3</sup> − <i>n</i><sup>2</sup> <i>x</i></span>. The triangle exists exactly when this curve has a rank <strong>larger than 0</strong>. For 1, 2 and 3 the rank is 0. Fermat himself proved the case of 1.</p>
+<section class="theorem" id="triangles-and-curves"><h2>Triangles and curves</h2><p>A right-angled <span class="g">triangle</span> with fractions as sides and area <span class="m"><i>n</i></span> exists exactly when the curve <span class="g"><span class="m"><i>y</i><sup>2</sup> = <i>x</i><sup>3</sup> − <i>n</i><sup>2</sup> <i>x</i></span></span> has <span class="a">rank at least 1</span>.</p></section>
+<p>But how do you find the rank? You can search for points. If you find some, good. If you find none, you never know whether you simply have not searched long enough. For <span class="m"><i>n</i> = 157</span> the simplest triangle has sides with more than twenty digits.</p>
+<details><summary>How a mathematician would write it</summary><p>Numbers <span class="m"><i>n</i></span> of this kind are called congruent numbers. The curve with the highest known rank was found by Noam Elkies and Zev Klagsbrun in 2024. Its rank is at least 29.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="tunnell-s-theorem-1983"><h3>Tunnell's Theorem (1983)</h3><p>A simple <span class="a">count of whole numbers</span> tells which areas are possible, <span class="g">if</span> the conjecture of this course is true.</p><p class="use">A question more than a thousand years old depends on the next lesson.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The rank decides many concrete questions, such as the old one about triangles. Until recently there was no method that always finds it.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does rank 0 mean?</legend><button type="button" data-ok="1">The curve has only finitely many points with fractions</button><button type="button" data-ok="0">The curve has no points</button>
+      <p class="why" role="status" hidden>A few may be there, but adding does not lead to new ones.</p></fieldset>
+<fieldset class="q"><legend>Why is it hard to determine the rank by searching?</legend><button type="button" data-ok="1">If you find nothing, that proves nothing</button><button type="button" data-ok="0">Curves are hard to draw</button>
+      <p class="why" role="status" hidden>The first point may have fractions with many digits.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>The rank counts the independent starting points. It decides whether there are finitely or infinitely many solutions.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-08-4-counting-on-clocks.html" data-finish>Finish and go to “Counting on clocks”</a>
+<a href="problem-08-2-a-curve-that-can-add.html">Back to “A curve that can add”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

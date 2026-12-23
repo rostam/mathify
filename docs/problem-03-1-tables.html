@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multiplying tables | Mathify</title><meta name="description" content="The calculation that computers do all day.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+<section class="part"><div><h2>Multiplying tables fast</h2></div>
+<ol><li value="1"><a href="problem-03-1-tables.html" data-lesson="problem-03-1-tables" aria-current="page"><span class="n">1</span><span class="t">Multiplying tables</span></a></li><li value="2"><a href="problem-03-2-seven-instead-of-eight.html" data-lesson="problem-03-2-seven-instead-of-eight"><span class="n">2</span><span class="t">Seven instead of eight</span></a></li><li value="3"><a href="problem-03-3-the-exponent.html" data-lesson="problem-03-3-the-exponent"><span class="n">3</span><span class="t">One number to rule them all</span></a></li><li value="4"><a href="problem-03-4-the-race.html" data-lesson="problem-03-4-the-race"><span class="n">4</span><span class="t">Fifty years of small steps</span></a></li><li value="5"><a href="problem-03-5-nine-quarters.html" data-lesson="problem-03-5-nine-quarters"><span class="n">5</span><span class="t">Nine quarters</span></a></li></ol></section>
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-03-1-tables"><p class="where"><a href="fast-multiplication.html">Multiplying tables fast</a>, lesson 1 of 5</p><h1>Multiplying tables</h1>
+
+<p>A café sells coffee and cake. Two branches write down how much they sold. The prices are in a second table, one column for summer and one for winter. How much did each branch take in each season?</p>
+<p>You take a <strong>row</strong> of the first table and a <strong>column</strong> of the second, multiply the matching numbers and add. That is all there is to <strong>matrix multiplication</strong>.</p>
+<figure class="demo" data-demo="px-entry"><figcaption>Choose an entry of the answer. See which numbers it needs.</figcaption></figure>
+<p>For tables with 2 rows and 2 columns there are 4 entries in the answer. Each needs 2 multiplications. That makes <span class="a">8</span>. For 100 rows and columns there are 10,000 entries with 100 multiplications each, which makes a million.</p>
+<section class="theorem" id="the-school-method"><h2>The school method</h2><p>To multiply two <span class="g">tables</span> with <span class="m"><i>n</i></span> rows and <span class="m"><i>n</i></span> columns row by column takes <span class="a"><span class="m"><i>n</i><sup>3</sup></span></span> multiplications.</p></section>
+<p>Why does it matter? Because computers do this all the time. Turning a picture in a game is a matrix multiplication. So is a weather forecast, the search for web pages, and nearly all the work of an AI model. If it could be done with fewer steps, everything would benefit.</p>
+<p>For a long time everybody thought that <span class="m"><i>n</i><sup>3</sup></span> was simply the price. Could it be done with less?</p>
+<details><summary>How a mathematician would write it</summary><p>For <span class="m"><i>n</i> × <i>n</i></span> matrices <span class="m"><i>A</i></span> and <span class="m"><i>B</i></span> the product has entries <span class="m"><i>c</i><sub><i>i</i><i>k</i></sub> = <i>a</i><sub><i>i</i>1</sub><i>b</i><sub>1<i>k</i></sub> + … + <i>a</i><sub><i>i</i><i>n</i></sub><i>b</i><sub><i>n</i><i>k</i></sub></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="order-matters"><h3>Order matters</h3><p>For <span class="g">tables</span>, <span class="a"><span class="m"><i>A</i> × <i>B</i></span> and <span class="m"><i>B</i> × <i>A</i></span></span> are usually different.</p><p class="use">First turning and then stretching a picture is not the same as first stretching and then turning.</p></div></section><section class="matters"><h2>Why it matters</h2><p>It is one of the most frequent large calculations in the world. Even a small saving is a saving of energy.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many multiplications does the school method need for tables of size 10?</legend><button type="button" data-ok="1">1,000</button><button type="button" data-ok="0">100</button>
+      <p class="why" role="status" hidden>There are 100 entries, and each needs 10 multiplications.</p></fieldset>
+<fieldset class="q"><legend>You double the size of the tables. How much more work is it?</legend><button type="button" data-ok="1">8 times</button><button type="button" data-ok="0">Twice</button>
+      <p class="why" role="status" hidden>2 × 2 × 2 = 8.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Row times column, multiply and add. The school method takes <span class="m"><i>n</i><sup>3</sup></span> multiplications.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-03-2-seven-instead-of-eight.html" data-finish>Finish and go to “Seven instead of eight”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

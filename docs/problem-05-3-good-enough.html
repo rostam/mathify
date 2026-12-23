@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Good enough | Mathify</title><meta name="description" content="How close to perfect can a fast method get?">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+<section class="part"><div><h2>Almost perfect answers</h2></div>
+<ol><li value="1"><a href="problem-05-1-one-decides-the-other.html" data-lesson="problem-05-1-one-decides-the-other"><span class="n">1</span><span class="t">When one answer decides the next</span></a></li><li value="2"><a href="problem-05-2-almost-perfect.html" data-lesson="problem-05-2-almost-perfect"><span class="n">2</span><span class="t">The trouble with almost</span></a></li><li value="3"><a href="problem-05-3-good-enough.html" data-lesson="problem-05-3-good-enough" aria-current="page"><span class="n">3</span><span class="t">Good enough</span></a></li><li value="4"><a href="problem-05-4-the-magic-number.html" data-lesson="problem-05-4-the-magic-number"><span class="n">4</span><span class="t">The magic number 0.878</span></a></li><li value="5"><a href="problem-05-5-the-conjecture-is-proved.html" data-lesson="problem-05-5-the-conjecture-is-proved"><span class="n">5</span><span class="t">The conjecture is proved</span></a></li></ol></section>
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-05-3-good-enough"><p class="where"><a href="unique-games.html">Almost perfect answers</a>, lesson 3 of 5</p><h1>Good enough</h1>
+
+<p>If a task is too hard to solve perfectly, perhaps an <em>almost</em> perfect solution will do. Computer scientists ask: <strong>how close can a fast method get, guaranteed?</strong></p>
+<p>Here is the classic example. Divide a group of people into two teams, so that as many friends as possible are in <em>different</em> teams. This is called <strong>Max-Cut</strong>.</p>
+<figure class="demo" data-demo="px-cut"><figcaption>Tap the dots to change their team, or let the computer improve step by step.</figcaption></figure>
+<p>A very simple method: toss a coin for each person. Then each friendship is split with a chance of one half. So on average you split half of all of them, without thinking at all.</p>
+<section class="theorem" id="the-coin-guarantee"><h2>The coin guarantee</h2><p>Random teams split, on average, <span class="a">half</span> of all links of a <span class="g">network</span>. So a fast method can always reach at least 50 per cent of the best.</p></section>
+<p>Can a fast method guarantee more? For almost twenty years nobody could do better than about a half. Then, in 1994, came a beautiful idea from geometry. You will meet it in the next lesson.</p>
+<p>And here the unique games enter. It turned out that the conjecture decides, for a great many tasks, <strong>exactly where the limit lies</strong>. That is why it is so important.</p>
+<details><summary>How a mathematician would write it</summary><p>A <span class="m"><i>c</i></span>-approximation algorithm for Max-Cut returns, in polynomial time, a cut with at least <span class="m"><i>c</i></span> times the maximal number of edges.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="vertex-cover"><h3>Vertex Cover</h3><p>To guard every <span class="g">link</span> of a network with as few guards as possible, a simple fast method needs at most <span class="a">twice</span> the smallest number.</p><p class="use">Nobody has found anything clearly better. The unique games explain why.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Nearly every plan in business is an approximation. It is good to know how far from perfect it can be at worst.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does a coin toss achieve on average?</legend><button type="button" data-ok="1">Half of the links are split</button><button type="button" data-ok="0">All links are split</button>
+      <p class="why" role="status" hidden>Two people land in different teams with a chance of one half.</p></fieldset>
+<fieldset class="q"><legend>What does an approximation guarantee?</legend><button type="button" data-ok="1">A certain share of the best result, every time</button><button type="button" data-ok="0">The best result</button>
+      <p class="why" role="status" hidden>It gives up perfection and gets speed and safety in return.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>For hard tasks one looks for fast methods with a guarantee. For dividing a network, a coin toss already reaches half.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-05-4-the-magic-number.html" data-finish>Finish and go to “The magic number 0.878”</a>
+<a href="problem-05-2-almost-perfect.html">Back to “The trouble with almost”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

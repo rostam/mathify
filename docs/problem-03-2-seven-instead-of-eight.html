@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seven instead of eight | Mathify</title><meta name="description" content="Volker Strassen's surprise from 1969.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+<section class="part"><div><h2>Multiplying tables fast</h2></div>
+<ol><li value="1"><a href="problem-03-1-tables.html" data-lesson="problem-03-1-tables"><span class="n">1</span><span class="t">Multiplying tables</span></a></li><li value="2"><a href="problem-03-2-seven-instead-of-eight.html" data-lesson="problem-03-2-seven-instead-of-eight" aria-current="page"><span class="n">2</span><span class="t">Seven instead of eight</span></a></li><li value="3"><a href="problem-03-3-the-exponent.html" data-lesson="problem-03-3-the-exponent"><span class="n">3</span><span class="t">One number to rule them all</span></a></li><li value="4"><a href="problem-03-4-the-race.html" data-lesson="problem-03-4-the-race"><span class="n">4</span><span class="t">Fifty years of small steps</span></a></li><li value="5"><a href="problem-03-5-nine-quarters.html" data-lesson="problem-03-5-nine-quarters"><span class="n">5</span><span class="t">Nine quarters</span></a></li></ol></section>
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-03-2-seven-instead-of-eight"><p class="where"><a href="fast-multiplication.html">Multiplying tables fast</a>, lesson 2 of 5</p><h1>Seven instead of eight</h1>
+
+<p>In 1969 Volker Strassen wanted to prove that 8 multiplications are necessary for small tables. He failed, for a good reason. <strong>Seven are enough.</strong></p>
+<p>The trick: do not multiply the numbers one by one. First add some of them up, multiply the sums, and then combine the seven results by adding and subtracting. It works out as if by magic.</p>
+<figure class="demo" data-demo="px-seven"><figcaption>Go through the seven products. At the end the answer is the same.</figcaption></figure>
+<p>You do have to add more often: 18 times instead of 4. So why is it a gain?</p>
+<p>Because it works for <strong>tables of tables</strong>. Cut a large table into four quarters and treat each quarter like one number. Then 7 large multiplications are enough instead of 8. Each of them is again done with 7 instead of 8, and so on. The saving repeats itself on every level.</p>
+<section class="theorem" id="strassen-s-theorem-1969"><h2>Strassen's Theorem (1969)</h2><p>Two <span class="g">2 × 2 tables</span> can be multiplied with <span class="a">7</span> multiplications. So tables of size <span class="m"><i>n</i></span> take only about <span class="a"><span class="m"><i>n</i><sup>2.81</sup></span></span> steps.</p></section>
+<p>For a table with 1,024 rows there are ten levels of quarters. Instead of <span class="m">8<sup>10</sup></span>, about a billion, you need <span class="m">7<sup>10</sup></span>, about 282 million multiplications.</p>
+<details><summary>How a mathematician would write it</summary><p>The exponent is <span class="m"><i>l</i><i>o</i><i>g</i><sub>2</sub> 7 ≈ 2.807</span>. Shmuel Winograd showed in 1971 that 6 multiplications are not enough for <span class="m">2 × 2</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="karatsuba-s-trick-1960"><h3>Karatsuba's trick (1960)</h3><p>Two <span class="g">two-digit numbers</span> can be multiplied with <span class="a">3</span> small multiplications instead of 4.</p><p class="use">It was the same idea for ordinary numbers, nine years earlier.</p></div></section><section class="matters"><h2>Why it matters</h2><p>It was the first proof that the obvious way is not the best way. Since then people have looked for hidden savings in every calculation.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why does one saved multiplication matter so much?</legend><button type="button" data-ok="1">The saving repeats at every level of a large table</button><button type="button" data-ok="0">Additions are free</button>
+      <p class="why" role="status" hidden>7 instead of 8, ten times in a row, is already almost four times less.</p></fieldset>
+<fieldset class="q"><legend>Could it be done with six?</legend><button type="button" data-ok="1">No, that has been proved</button><button type="button" data-ok="0">Nobody knows</button>
+      <p class="why" role="status" hidden>For 2 × 2 tables, seven is the best possible.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Two small tables need 7 multiplications, not 8. Repeated on every level, this beats the school method.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-03-3-the-exponent.html" data-finish>Finish and go to “One number to rule them all”</a>
+<a href="problem-03-1-tables.html">Back to “Multiplying tables”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

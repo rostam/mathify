@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The magic number 0.878 | Mathify</title><meta name="description" content="A random cut through a ball.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+<section class="part"><div><h2>Almost perfect answers</h2></div>
+<ol><li value="1"><a href="problem-05-1-one-decides-the-other.html" data-lesson="problem-05-1-one-decides-the-other"><span class="n">1</span><span class="t">When one answer decides the next</span></a></li><li value="2"><a href="problem-05-2-almost-perfect.html" data-lesson="problem-05-2-almost-perfect"><span class="n">2</span><span class="t">The trouble with almost</span></a></li><li value="3"><a href="problem-05-3-good-enough.html" data-lesson="problem-05-3-good-enough"><span class="n">3</span><span class="t">Good enough</span></a></li><li value="4"><a href="problem-05-4-the-magic-number.html" data-lesson="problem-05-4-the-magic-number" aria-current="page"><span class="n">4</span><span class="t">The magic number 0.878</span></a></li><li value="5"><a href="problem-05-5-the-conjecture-is-proved.html" data-lesson="problem-05-5-the-conjecture-is-proved"><span class="n">5</span><span class="t">The conjecture is proved</span></a></li></ol></section>
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-05-4-the-magic-number"><p class="where"><a href="unique-games.html">Almost perfect answers</a>, lesson 4 of 5</p><h1>The magic number 0.878</h1>
+
+<p>In 1994 Michel Goemans and David Williamson had an idea. Do not divide the people into two teams at once. First give everybody a <strong>direction</strong>, an arrow on a <span class="g">ball</span>. Friends should point in directions as opposite as possible. This softer task can be solved fast.</p>
+<p>Then cut the ball in half with a random cut. Whoever is on one side joins team A, whoever is on the other joins team B.</p>
+<figure class="demo" data-demo="px-halves"><figcaption>Change the angle between two friends. How good is the random cut?</figcaption></figure>
+<p>The larger the angle between two friends, the more likely the cut separates them. Now compare this chance with what the arrows promised. The ratio is worst at an angle of about 134 degrees. There it is <strong>0.878</strong>.</p>
+<section class="theorem" id="the-goemans-williamson-theorem-1994"><h2>The Goemans–Williamson Theorem (1994)</h2><p>There is a fast method for <span class="g">Max-Cut</span> that always reaches at least <span class="a">87.8 per cent</span> of the best result.</p></section>
+<p>Such an odd number! Surely one could do better with more effort? In 2004 Khot, Kindler, Mossel and O'Donnell found the shocking answer. <strong>If the Unique Games Conjecture is true, 0.878 is the limit.</strong> No fast method can guarantee more. The strange number is a law of nature.</p>
+<p>In 2008 Prasad Raghavendra showed the same for a huge family of tasks: the simple idea with arrows is always the best possible, if the conjecture is true.</p>
+<details><summary>How a mathematician would write it</summary><p>The constant is the minimum of <span class="m">(θ/π) / ((1 − <i>c</i><i>o</i><i>s</i> θ)/2)</span> for <span class="m">0 &lt; θ ≤ π</span>, which is about 0.87856. The optimality uses the Majority is Stablest theorem of Mossel, O'Donnell and Oleszkiewicz.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="raghavendra-s-theorem-2008"><h3>Raghavendra's Theorem (2008)</h3><p>If the conjecture is true, one <span class="a">single method</span> is the best possible for every <span class="g">puzzle made of small rules</span>.</p><p class="use">A whole zoo of problems gets the same answer.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The method of soft arrows is used today for planning, for learning from data and in physics. The conjecture says when you can stop looking for something better.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What do the arrows do?</legend><button type="button" data-ok="1">They turn a hard yes or no choice into a soft geometric one</button><button type="button" data-ok="0">They point to the best solution</button>
+      <p class="why" role="status" hidden>The soft task is easy. The random cut turns it back into teams.</p></fieldset>
+<fieldset class="q"><legend>What does the conjecture say about 0.878?</legend><button type="button" data-ok="1">No fast method can guarantee more</button><button type="button" data-ok="0">It can be improved with patience</button>
+      <p class="why" role="status" hidden>The limit is built into the problem.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Arrows on a ball and a random cut guarantee 87.8 per cent. If the conjecture is true, this is the best possible.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-05-5-the-conjecture-is-proved.html" data-finish>Finish and go to “The conjecture is proved”</a>
+<a href="problem-05-3-good-enough.html">Back to “Good enough”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

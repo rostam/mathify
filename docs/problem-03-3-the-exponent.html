@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One number to rule them all | Mathify</title><meta name="description" content="What the exponent tells you.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+<section class="part"><div><h2>Multiplying tables fast</h2></div>
+<ol><li value="1"><a href="problem-03-1-tables.html" data-lesson="problem-03-1-tables"><span class="n">1</span><span class="t">Multiplying tables</span></a></li><li value="2"><a href="problem-03-2-seven-instead-of-eight.html" data-lesson="problem-03-2-seven-instead-of-eight"><span class="n">2</span><span class="t">Seven instead of eight</span></a></li><li value="3"><a href="problem-03-3-the-exponent.html" data-lesson="problem-03-3-the-exponent" aria-current="page"><span class="n">3</span><span class="t">One number to rule them all</span></a></li><li value="4"><a href="problem-03-4-the-race.html" data-lesson="problem-03-4-the-race"><span class="n">4</span><span class="t">Fifty years of small steps</span></a></li><li value="5"><a href="problem-03-5-nine-quarters.html" data-lesson="problem-03-5-nine-quarters"><span class="n">5</span><span class="t">Nine quarters</span></a></li></ol></section>
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-03-3-the-exponent"><p class="where"><a href="fast-multiplication.html">Multiplying tables fast</a>, lesson 3 of 5</p><h1>One number to rule them all</h1>
+
+<p>Strassen's method takes about <span class="m"><i>n</i><sup>2.81</sup></span> steps. The number at the top, the <strong>exponent</strong>, says how the work grows when the tables grow. Everything else becomes unimportant in the long run.</p>
+<figure class="demo" data-demo="px-exponent"><figcaption>Make the tables larger and compare the amount of work.</figcaption></figure>
+<p>The best possible exponent has a name: <span class="a">ω</span>, the Greek letter omega. It is the number that everybody in this field wants to know.</p>
+<p>What can we say about it at once?</p>
+<ul><li><strong>It is at most 3</strong>, because the school method works.</li><li><strong>It is at least 2</strong>, because the answer has <span class="m"><i>n</i><sup>2</sup></span> entries, and you must at least write them down.</li></ul>
+<section class="theorem" id="the-limits-for-omega"><h2>The limits for omega</h2><p>The <span class="a">exponent ω</span> of matrix multiplication lies between <span class="a">2 and 3</span>. With Strassen, it is below 2.81.</p></section>
+<p>Many experts believed that ω is exactly <strong>2</strong>. That would mean: multiplying two tables is hardly more work than writing down the answer. It would be a perfect ending, and nature often likes those.</p>
+<p>One warning. The exponent is about <em>gigantic</em> tables. A method with a better exponent can still be useless for tables of normal size, because its first steps are so costly.</p>
+<details><summary>How a mathematician would write it</summary><p><span class="m">ω</span> is the infimum of all <span class="m"><i>s</i></span> such that two <span class="m"><i>n</i> × <i>n</i></span> matrices can be multiplied with <span class="m"><i>O</i>(<i>n</i><sup><i>s</i></sup>)</span> arithmetic operations. It also governs determinants, inverses and systems of linear equations.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="one-exponent-for-many-tasks"><h3>One exponent for many tasks</h3><p>Solving <span class="g">systems of equations</span> and inverting <span class="g">tables</span> have the <span class="a">same exponent ω</span>.</p><p class="use">A better method for one gives a better method for all.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The same exponent decides how fast you can solve systems of equations and analyse networks. One number stands behind many tasks.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why can the exponent not be below 2?</legend><button type="button" data-ok="1">The answer already has <span class="m"><i>n</i><sup>2</sup></span> entries</button><button type="button" data-ok="0">Because computers are too slow</button>
+      <p class="why" role="status" hidden>You have to write each of them down.</p></fieldset>
+<fieldset class="q"><legend>A method has a better exponent. Is it faster on your computer?</legend><button type="button" data-ok="1">Perhaps not, since it may only win for gigantic tables</button><button type="button" data-ok="0">Yes, always</button>
+      <p class="why" role="status" hidden>Such methods are jokingly called galactic.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>The exponent says how work grows with size. For matrix multiplication it lies between 2 and 3, and many believed it to be 2.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-03-4-the-race.html" data-finish>Finish and go to “Fifty years of small steps”</a>
+<a href="problem-03-2-seven-instead-of-eight.html">Back to “Seven instead of eight”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

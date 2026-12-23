@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When one answer decides the next | Mathify</title><meta name="description" content="The gentlest puzzle there is.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+<section class="part"><div><h2>Almost perfect answers</h2></div>
+<ol><li value="1"><a href="problem-05-1-one-decides-the-other.html" data-lesson="problem-05-1-one-decides-the-other" aria-current="page"><span class="n">1</span><span class="t">When one answer decides the next</span></a></li><li value="2"><a href="problem-05-2-almost-perfect.html" data-lesson="problem-05-2-almost-perfect"><span class="n">2</span><span class="t">The trouble with almost</span></a></li><li value="3"><a href="problem-05-3-good-enough.html" data-lesson="problem-05-3-good-enough"><span class="n">3</span><span class="t">Good enough</span></a></li><li value="4"><a href="problem-05-4-the-magic-number.html" data-lesson="problem-05-4-the-magic-number"><span class="n">4</span><span class="t">The magic number 0.878</span></a></li><li value="5"><a href="problem-05-5-the-conjecture-is-proved.html" data-lesson="problem-05-5-the-conjecture-is-proved"><span class="n">5</span><span class="t">The conjecture is proved</span></a></li></ol></section>
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-05-1-one-decides-the-other"><p class="where"><a href="unique-games.html">Almost perfect answers</a>, lesson 1 of 5</p><h1>When one answer decides the next</h1>
+
+<p>Imagine friends sitting around a table. Each picks one of five colours. Between neighbours there is a rule, for example: "your colour is two further along the colour wheel than mine".</p>
+<p>These rules are special. <strong>If you know one side, you know the other.</strong> Nothing is left to choose. Such puzzles are called <strong>unique games</strong>.</p>
+<figure class="demo" data-demo="px-chain"><figcaption>Choose the first colour. The rules decide the rest. Does the circle close?</figcaption></figure>
+<p>If the rules fit together, every start works. If they do not, no start works, and at least one rule must be broken.</p>
+<p>Compare this with the wishes from <a href="problem-04-1-five-switches.html">the course on puzzles</a>. There, one switch leaves many ways open. Here everything follows. So a unique game looks harmless.</p>
+<section class="theorem" id="perfect-games-are-easy"><h2>Perfect games are easy</h2><p>If all rules of a <span class="g">unique game</span> can be kept at once, a solution can be found <span class="a">quickly</span>.</p></section>
+<p>Why? Try each colour for the first person. The rules then decide everybody else. With five colours there are five attempts, and that is all.</p>
+<p>So where is the problem? It starts as soon as things are only <em>almost</em> perfect.</p>
+<details><summary>How a mathematician would write it</summary><p>A unique game is a graph with an alphabet of <span class="m"><i>k</i></span> labels and a permutation of the labels on every edge. Its value is the largest fraction of edges that a labelling can satisfy.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="closing-the-circle"><h3>Closing the circle</h3><p>Around a <span class="g">closed circle</span> the <span class="a">shifts</span> of all rules must add up to a full turn.</p><p class="use">One look at the sum tells you whether the circle can work at all.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Rules of this kind appear when many comparisons have to be brought together, for example when clocks are set or photos are joined into one picture.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What makes a rule unique?</legend><button type="button" data-ok="1">One side decides the other</button><button type="button" data-ok="0">There is only one rule</button>
+      <p class="why" role="status" hidden>For each colour on the left there is exactly one that fits on the right.</p></fieldset>
+<fieldset class="q"><legend>How many starts must you try with five colours?</legend><button type="button" data-ok="1">At most five</button><button type="button" data-ok="0">Very many</button>
+      <p class="why" role="status" hidden>The first choice decides everything else.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In a unique game each answer decides its neighbours. If everything fits, a solution is quickly found.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-05-2-almost-perfect.html" data-finish>Finish and go to “The trouble with almost”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

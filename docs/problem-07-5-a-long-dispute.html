@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A long dispute and a new proof | Mathify</title><meta name="description" content="From 2012 to 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+<section class="part"><div><h2>The abc conjecture</h2></div>
+<ol><li value="1"><a href="problem-07-1-the-radical.html" data-lesson="problem-07-1-the-radical"><span class="n">1</span><span class="t">The radical</span></a></li><li value="2"><a href="problem-07-2-rare-exceptions.html" data-lesson="problem-07-2-rare-exceptions"><span class="n">2</span><span class="t">Rare exceptions</span></a></li><li value="3"><a href="problem-07-3-the-twin.html" data-lesson="problem-07-3-the-twin"><span class="n">3</span><span class="t">The twin that is easy</span></a></li><li value="4"><a href="problem-07-4-one-key-for-many-locks.html" data-lesson="problem-07-4-one-key-for-many-locks"><span class="n">4</span><span class="t">One key for many locks</span></a></li><li value="5"><a href="problem-07-5-a-long-dispute.html" data-lesson="problem-07-5-a-long-dispute" aria-current="page"><span class="n">5</span><span class="t">A long dispute and a new proof</span></a></li></ol></section>
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-07-5-a-long-dispute"><p class="where"><a href="abc-conjecture.html">The abc conjecture</a>, lesson 5 of 5</p><h1>A long dispute and a new proof</h1>
+
+<p>In 2012 Shinichi Mochizuki published a proof of abc on his website, more than 500 pages long, in a language that he had invented himself. Hardly anyone understood it. In 2018 Peter Scholze and Jakob Stix visited him and then explained that one step has a gap that cannot be closed. Mochizuki disagrees. A journal published the work in 2021, but most experts do not accept it.</p>
+<p>Then came December 2026. On the 7th Levent Alpöge of Anthropic announced a proof made with Claude. On the 12th OpenAI published its own.</p>
+<section class="theorem" id="the-abc-conjecture-proofs-announced-in-2026"><h2>The abc conjecture (proofs announced in 2026)</h2><p>For every limit above 1 only <span class="g">finitely many</span> hits have a higher <span class="a">quality</span>. There is even an explicit bound for how large they can be.</p></section>
+<h2>Finite, but how large?</h2>
+<p>The new paper gives a number beyond which no extreme hit exists. But what a number! It is a <strong>tower of twos</strong>: 2 to the power of 2 to the power of 2, and so on, six storeys high, with an enormous number on top.</p>
+<figure class="demo" data-demo="px-tower"><figcaption>Add storeys to the tower. Watch how fast the number of digits grows.</figcaption></figure>
+<p>So you cannot simply check the rest by computer. All the same, "finite with a known limit" is much more than "finite".</p>
+<h2>The idea</h2>
+<p>Suppose there were an extreme hit. From its many repeated primes the proof builds two large tables of whole numbers. In one of them everything is divisible by a very large number. The other has small entries. A comparison of the two shows that they cannot fit together. Repeated primes are thus made to pay a price, much as the derivative does for polynomials.</p>
+<h2>Has it been checked?</h2>
+<p>The Lean proofs of both groups have been checked by Andrew Sutherland at MIT, and they passed. He stresses that somebody still has to confirm that the statements in Lean say exactly what the papers claim. By 23 December 2026 no expert review had been published. Alpöge's Lean code was first released in a scrambled form that people could not read, which was heavily criticised.</p>
+<h2>What is still open</h2>
+<ul><li>Is <span class="m"><i>c</i> &lt; <i>r</i><i>a</i><i>d</i>(<i>a</i><i>b</i><i>c</i>)<sup>2</sup></span> always true? No exception is known.</li><li>Is Reyssat's hit from lesson 2 the most extreme of all?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="beal-s-conjecture-announced-in-2026"><h3>Beal's conjecture (announced in 2026)</h3><p>If <span class="a"><span class="m"><i>x</i><sup><i>i</i></sup> + <i>y</i><sup><i>j</i></sup> = <i>z</i><sup><i>k</i></sup></span></span> with all powers at least 3, the three numbers have a <span class="g">common prime</span>.</p><p class="use">The banker Andrew Beal has offered a million dollars for it. OpenAI published a proof on 14 December 2026.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The story shows that a proof must convince other people. A computer can confirm the steps, but understanding remains a human task.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What was the problem with the proof from 2012?</legend><button type="button" data-ok="1">Experts found a step that they could not accept</button><button type="button" data-ok="0">It was too short</button>
+      <p class="why" role="status" hidden>The dispute has never been settled.</p></fieldset>
+<fieldset class="q"><legend>What does the new bound look like?</legend><button type="button" data-ok="1">A tower of powers, far beyond any computer</button><button type="button" data-ok="0">A number with a hundred digits</button>
+      <p class="why" role="status" hidden>Finite does not mean small.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>After a long dispute about an earlier proof, two new proofs were announced in December 2026. Computers have checked them, and expert review is still to come.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="abc-conjecture.html" data-finish>Finish the course</a>
+<a href="problem-07-4-one-key-for-many-locks.html">Back to “One key for many locks”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Counting on clocks | Mathify</title><meta name="description" content="A discovery with one of the first computers.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+<section class="part"><div><h2>Points on curves</h2></div>
+<ol><li value="1"><a href="problem-08-1-points-with-fractions.html" data-lesson="problem-08-1-points-with-fractions"><span class="n">1</span><span class="t">Points with fractions</span></a></li><li value="2"><a href="problem-08-2-a-curve-that-can-add.html" data-lesson="problem-08-2-a-curve-that-can-add"><span class="n">2</span><span class="t">A curve that can add</span></a></li><li value="3"><a href="problem-08-3-the-rank.html" data-lesson="problem-08-3-the-rank"><span class="n">3</span><span class="t">The rank</span></a></li><li value="4"><a href="problem-08-4-counting-on-clocks.html" data-lesson="problem-08-4-counting-on-clocks" aria-current="page"><span class="n">4</span><span class="t">Counting on clocks</span></a></li><li value="5"><a href="problem-08-5-the-rank-is-found.html" data-lesson="problem-08-5-the-rank-is-found"><span class="n">5</span><span class="t">The clocks tell the truth</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-08-4-counting-on-clocks"><p class="where"><a href="birch-swinnerton-dyer.html">Points on curves</a>, lesson 4 of 5</p><h1>Counting on clocks</h1>
+
+<p>In the early 1960s Bryan Birch and Peter Swinnerton-Dyer had an idea in Cambridge. If a curve has <em>many</em> points with fractions, then it should also have <em>many</em> points on <strong>clocks</strong>.</p>
+<p>On a clock with <span class="m"><i>p</i></span> hours there are only finitely many numbers. So you can simply count how many pairs <span class="m">(<i>x</i>, <i>y</i>)</span> fulfil the equation there. One expects about <span class="m"><i>p</i></span>. If there are more again and again, that is a hint.</p>
+<p>So they multiplied, for prime after prime, the number of points divided by <span class="m"><i>p</i></span>, on one of the first computers.</p>
+<figure class="demo" data-demo="px-counts"><figcaption>Take more and more primes. How fast does the product grow for each curve?</figcaption></figure>
+<p>What they saw was amazing. For curves of rank 0 the product stays more or less level. For rank 1 it grows, for rank 2 it grows faster, and so on. <strong>The clocks know the rank.</strong></p>
+<section class="theorem" id="the-birch-and-swinnerton-dyer-conjecture-1965"><h2>The Birch and Swinnerton-Dyer conjecture (1965)</h2><p>The <span class="a">rank</span> of an <span class="g">elliptic curve</span> can be read off from the counts on all clocks: it is the <span class="a">order of the zero</span> of a function that is built from them.</p></section>
+<p>This function is called <span class="m"><i>L</i>(<i>s</i>)</span> and is a relative of the zeta function from <a href="problem-06-2-a-sum-that-knows-the-primes.html">the Riemann course</a>. Its value at <span class="m"><i>s</i> = 1</span> corresponds to the product of the clocks, turned upside down. If the product grows, the function is zero there. The faster it grows, the "flatter" the function lies at zero.</p>
+<details><summary>How a mathematician would write it</summary><p><span class="m"><i>o</i><i>r</i><i>d</i><sub><i>s</i>=1</sub> <i>L</i>(<i>E</i>, <i>s</i>) = <i>r</i><i>a</i><i>n</i><i>k</i> <i>E</i>(ℚ)</span>. Heuristically the product of <span class="m"><i>N</i><sub><i>p</i></sub>/<i>p</i></span> over <span class="m"><i>p</i> ≤ <i>x</i></span> grows like <span class="m"><i>C</i> (<i>l</i><i>o</i><i>g</i> <i>x</i>)<sup><i>r</i></sup></span>. The refined form also predicts the first nonzero coefficient.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="hasse-s-theorem-1933"><h3>Hasse's Theorem (1933)</h3><p>On a clock with <span class="m"><i>p</i></span> hours an <span class="g">elliptic curve</span> has <span class="m"><i>p</i> + 1</span> points, with an error of at most <span class="a"><span class="m">2√<i>p</i></span></span>.</p><p class="use">So the counts can never stray far.</p></div><div class="fact" id="the-modularity-theorem-2001"><h3>The Modularity Theorem (2001)</h3><p>Every <span class="g">elliptic curve</span> over the fractions belongs to a function with an enormous number of <span class="a">symmetries</span>.</p><p class="use">Only this theorem makes sure that <span class="m"><i>L</i>(<i>s</i>)</span> has a value at <span class="m"><i>s</i> = 1</span> at all. Wiles proved the part that Fermat needed.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Local information, clock by clock, reveals something about the whole. This idea runs through all of number theory.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What did Birch and Swinnerton-Dyer count?</legend><button type="button" data-ok="1">Points on clocks with a prime number of hours</button><button type="button" data-ok="0">Points on the drawn curve</button>
+      <p class="why" role="status" hidden>On a clock there are only finitely many, so you can count them all.</p></fieldset>
+<fieldset class="q"><legend>What happens for a high rank?</legend><button type="button" data-ok="1">The product of the counts grows quickly</button><button type="button" data-ok="0">The product goes to zero</button>
+      <p class="why" role="status" hidden>Many real points leave traces on every clock.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Count the solutions on every clock. According to the conjecture, the growth of these counts gives away the rank.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-08-5-the-rank-is-found.html" data-finish>Finish and go to “The clocks tell the truth”</a>
+<a href="problem-08-3-the-rank.html">Back to “The rank”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

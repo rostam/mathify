@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How many can you keep? | Mathify</title><meta name="description" content="From colours to crowds.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+<section class="part"><div><h2>Patterns in numbers</h2></div>
+<ol><li value="1"><a href="problem-02-1-evenly-spaced.html" data-lesson="problem-02-1-evenly-spaced"><span class="n">1</span><span class="t">Evenly spaced numbers</span></a></li><li value="2"><a href="problem-02-2-how-many-can-you-keep.html" data-lesson="problem-02-2-how-many-can-you-keep" aria-current="page"><span class="n">2</span><span class="t">How many can you keep?</span></a></li><li value="3"><a href="problem-02-3-sums-without-end.html" data-lesson="problem-02-3-sums-without-end"><span class="n">3</span><span class="t">Sums without end</span></a></li><li value="4"><a href="problem-02-4-patterns-in-primes.html" data-lesson="problem-02-4-patterns-in-primes"><span class="n">4</span><span class="t">Patterns in the primes</span></a></li><li value="5"><a href="problem-02-5-thick-sets.html" data-lesson="problem-02-5-thick-sets"><span class="n">5</span><span class="t">Thick sets always have patterns</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-02-2-how-many-can-you-keep"><p class="where"><a href="patterns-in-numbers.html">Patterns in numbers</a>, lesson 2 of 5</p><h1>How many can you keep?</h1>
+
+<p>Now a harder question. Forget the colours and just <em>choose</em> some numbers. You want as many as possible, but no three of them may be evenly spaced.</p>
+<figure class="demo" data-demo="px-keep"><figcaption>Raise the limit. The figure shows a largest choice without three evenly spaced numbers.</figcaption></figure>
+<p>Up to 30 you can keep only 12. The higher you go, the smaller your share becomes. Is that always so?</p>
+<p>Klaus Roth proved it in 1953 for runs of three. <strong>Endre Szemerédi</strong> proved it in 1975 for runs of any length. His proof is one of the great works of the last century.</p>
+<section class="theorem" id="szemere-di-s-theorem-1975"><h2>Szemerédi's Theorem (1975)</h2><p>If a set contains a <span class="a">fixed share</span> of all whole numbers, even if it is only one in a million, then it contains <span class="g">evenly spaced runs</span> of every length.</p></section>
+<p>This is stronger than the colour theorem. If you paint with ten colours, one of them must cover at least a tenth of the numbers. The theorem then finds runs in that colour.</p>
+<p>But many interesting sets have <em>no</em> fixed share. The primes, for example, get rarer and rarer, and their share goes to zero. For them Szemerédi's Theorem says nothing. That gap is what this course is about.</p>
+<details><summary>How a mathematician would write it</summary><p>Let <span class="m"><i>r</i><sub><i>k</i></sub>(<i>N</i>)</span> be the largest size of a subset of <span class="m">1, …, <i>N</i></span> without a progression of length <span class="m"><i>k</i></span>. The theorem says that <span class="m"><i>r</i><sub><i>k</i></sub>(<i>N</i>)/<i>N</i> → 0</span> for every <span class="m"><i>k</i></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="roth-s-theorem-1953"><h3>Roth's Theorem (1953)</h3><p>Every set with a <span class="a">fixed share</span> of the numbers contains <span class="g">three evenly spaced</span> members.</p><p class="use">He used waves, the way one looks for a rhythm in noise. That idea is still at the heart of the newest proofs.</p></div><div class="fact" id="the-regularity-lemma"><h3>The Regularity Lemma</h3><p>Every large <span class="g">network</span> can be divided into a limited number of groups between which the links look <span class="a">random</span>.</p><p class="use">Szemerédi made it as a helper for his theorem. It became as famous as the theorem.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The proof led to a tool that breaks any large network into orderly pieces. Today it is used in computer science as well. Szemerédi received the Abel Prize in 2012.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Every hundredth number is in a set. What follows?</legend><button type="button" data-ok="1">It contains evenly spaced runs of every length</button><button type="button" data-ok="0">Nothing, one per cent is too little</button>
+      <p class="why" role="status" hidden>Any fixed share is enough.</p></fieldset>
+<fieldset class="q"><legend>Why does the theorem say nothing about primes?</legend><button type="button" data-ok="1">Their share of all numbers goes to zero</button><button type="button" data-ok="0">Primes are odd</button>
+      <p class="why" role="status" hidden>Among large numbers primes are as rare as you like.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>A set with a fixed share of all numbers contains runs of every length. Sets that thin out are not covered.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-02-3-sums-without-end.html" data-finish>Finish and go to “Sums without end”</a>
+<a href="problem-02-1-evenly-spaced.html">Back to “Evenly spaced numbers”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

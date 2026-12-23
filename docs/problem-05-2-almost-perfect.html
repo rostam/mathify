@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The trouble with almost | Mathify</title><meta name="description" content="One wrong rule in a hundred changes everything.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+<section class="part"><div><h2>Almost perfect answers</h2></div>
+<ol><li value="1"><a href="problem-05-1-one-decides-the-other.html" data-lesson="problem-05-1-one-decides-the-other"><span class="n">1</span><span class="t">When one answer decides the next</span></a></li><li value="2"><a href="problem-05-2-almost-perfect.html" data-lesson="problem-05-2-almost-perfect" aria-current="page"><span class="n">2</span><span class="t">The trouble with almost</span></a></li><li value="3"><a href="problem-05-3-good-enough.html" data-lesson="problem-05-3-good-enough"><span class="n">3</span><span class="t">Good enough</span></a></li><li value="4"><a href="problem-05-4-the-magic-number.html" data-lesson="problem-05-4-the-magic-number"><span class="n">4</span><span class="t">The magic number 0.878</span></a></li><li value="5"><a href="problem-05-5-the-conjecture-is-proved.html" data-lesson="problem-05-5-the-conjecture-is-proved"><span class="n">5</span><span class="t">The conjecture is proved</span></a></li></ol></section>
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-05-2-almost-perfect"><p class="where"><a href="unique-games.html">Almost perfect answers</a>, lesson 2 of 5</p><h1>The trouble with almost</h1>
+
+<p>Suppose that somebody has made mistakes. In a large network 99 of 100 rules fit together, and one in a hundred is wrong. You do not know which. Can you find colours that keep <em>most</em> rules?</p>
+<p>The simple method now breaks down. You start somewhere and follow the rules. Sooner or later you pass over a wrong one, and from then on everything is off.</p>
+<figure class="demo" data-demo="px-almost"><figcaption>Follow the rules from a starting point. Then add wrong rules and try again.</figcaption></figure>
+<p>In a small picture you can still repair the damage. In a large network nobody knew how. In 2002 <strong>Subhash Khot</strong> dared to say: perhaps it really cannot be done.</p>
+<section class="theorem" id="the-unique-games-conjecture-khot-2002"><h2>The Unique Games Conjecture (Khot, 2002)</h2><p>With enough colours it is <span class="a">as hard as the hardest puzzles</span> to tell apart two kinds of <span class="g">unique games</span>: those in which 99 per cent of the rules can be kept, and those in which not even 1 per cent can.</p></section>
+<p>Read that once more. We are not even asking for the best solution. We only want to tell the <em>almost perfect</em> from the <em>nearly hopeless</em>. And even that, Khot said, is too hard for every fast method.</p>
+<p>Experts were divided. In a talk in 2012 it was said that about half believed it and half did not.</p>
+<details><summary>How a mathematician would write it</summary><p>For all <span class="m">ε, δ &gt; 0</span> there is a <span class="m"><i>k</i></span> such that it is NP-hard to decide whether a unique game with <span class="m"><i>k</i></span> labels has value at least <span class="m">1 − ε</span> or at most <span class="m">δ</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="a-slower-way-2010"><h3>A slower way (2010)</h3><p>Arora, Barak and Steurer found a method for <span class="g">unique games</span> that is <span class="a">faster than doubling</span>, though not fast.</p><p class="use">So these games are a little easier than the hardest puzzles seemed to be.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Real data always contains mistakes. A method that only works when everything is perfect is of little use in practice.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why does the simple method fail?</legend><button type="button" data-ok="1">One wrong rule spoils everything after it</button><button type="button" data-ok="0">There are too many colours</button>
+      <p class="why" role="status" hidden>And you cannot see which rule is wrong.</p></fieldset>
+<fieldset class="q"><legend>What does the conjecture say is hard?</legend><button type="button" data-ok="1">Telling almost perfect games from nearly hopeless ones</button><button type="button" data-ok="0">Solving perfect games</button>
+      <p class="why" role="status" hidden>Perfect games are easy. That is what makes it so surprising.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>If a few rules are wrong, following them fails. The conjecture says that even telling very good from very bad games is hard.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-05-3-good-enough.html" data-finish>Finish and go to “Good enough”</a>
+<a href="problem-05-1-one-decides-the-other.html">Back to “When one answer decides the next”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

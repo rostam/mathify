@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evenly spaced numbers | Mathify</title><meta name="description" content="A game you must lose at nine.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+<section class="part"><div><h2>Patterns in numbers</h2></div>
+<ol><li value="1"><a href="problem-02-1-evenly-spaced.html" data-lesson="problem-02-1-evenly-spaced" aria-current="page"><span class="n">1</span><span class="t">Evenly spaced numbers</span></a></li><li value="2"><a href="problem-02-2-how-many-can-you-keep.html" data-lesson="problem-02-2-how-many-can-you-keep"><span class="n">2</span><span class="t">How many can you keep?</span></a></li><li value="3"><a href="problem-02-3-sums-without-end.html" data-lesson="problem-02-3-sums-without-end"><span class="n">3</span><span class="t">Sums without end</span></a></li><li value="4"><a href="problem-02-4-patterns-in-primes.html" data-lesson="problem-02-4-patterns-in-primes"><span class="n">4</span><span class="t">Patterns in the primes</span></a></li><li value="5"><a href="problem-02-5-thick-sets.html" data-lesson="problem-02-5-thick-sets"><span class="n">5</span><span class="t">Thick sets always have patterns</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-02-1-evenly-spaced"><p class="where"><a href="patterns-in-numbers.html">Patterns in numbers</a>, lesson 1 of 5</p><h1>Evenly spaced numbers</h1>
+
+<p>Look at the numbers 3, 7, 11. Each is 4 more than the one before. Numbers with equal steps are called an <strong>arithmetic progression</strong>, or simply an <span class="g">evenly spaced run</span>.</p>
+<p>Here is a game. Paint the numbers 1, 2, 3 and so on with two colours. You lose as soon as three evenly spaced numbers have the same colour. How far can you get?</p>
+<figure class="demo" data-demo="px-game"><figcaption>Tap the numbers to repaint them. The computer counts all colourings that survive.</figcaption></figure>
+<p>You can get to 8. At 9 everybody loses, whatever they do. There are 512 ways to paint nine numbers, and not one survives.</p>
+<p>This is no accident of small numbers. Bartel van der Waerden proved in 1927 that the same thing happens for runs of any length and any number of colours.</p>
+<section class="theorem" id="van-der-waerden-s-theorem-1927"><h2>Van der Waerden's Theorem (1927)</h2><p>Paint the whole numbers with finitely many <span class="a">colours</span>. Then there are <span class="g">evenly spaced runs</span> of one colour, as long as you like.</p></section>
+<p>The message is surprising. <strong>Complete disorder is impossible.</strong> However you mix the colours, order appears somewhere.</p>
+<details><summary>How a mathematician would write it</summary><p>For all <span class="m"><i>r</i></span> and <span class="m"><i>k</i></span> there is a number <span class="m"><i>W</i>(<i>r</i>, <i>k</i>)</span> such that every colouring of <span class="m">1, …, <i>W</i>(<i>r</i>, <i>k</i>)</span> with <span class="m"><i>r</i></span> colours has a progression of length <span class="m"><i>k</i></span> in one colour. <span class="m"><i>W</i>(2, 3) = 9</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="how-long-can-you-delay"><h3>How long can you delay?</h3><p>For <span class="a">two colours</span> and runs of <span class="g">4, 5 and 6</span> the game ends at 35, 178 and 1,132.</p><p class="use">For runs of 7 nobody knows the exact number.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The idea that large structures always contain order is called Ramsey theory. It is used in the study of networks and in computer science.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Which of these is an evenly spaced run?</legend><button type="button" data-ok="1">5, 11, 17</button><button type="button" data-ok="0">1, 2, 4</button>
+      <p class="why" role="status" hidden>The steps are 6 and 6. In the other one they are 1 and 2.</p></fieldset>
+<fieldset class="q"><legend>What does the theorem say?</legend><button type="button" data-ok="1">Every colouring contains long runs of one colour</button><button type="button" data-ok="0">Some clever colouring avoids them</button>
+      <p class="why" role="status" hidden>You can only delay it.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Evenly spaced runs cannot be avoided. With two colours, three in a row appear by the number 9.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-02-2-how-many-can-you-keep.html" data-finish>Finish and go to “How many can you keep?”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

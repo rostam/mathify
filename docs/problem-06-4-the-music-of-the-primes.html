@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The music of the primes | Mathify</title><meta name="description" content="Every zero is a tone.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+<section class="part"><div><h2>The Riemann hypothesis</h2></div>
+<ol><li value="1"><a href="problem-06-1-counting-primes.html" data-lesson="problem-06-1-counting-primes"><span class="n">1</span><span class="t">Counting primes</span></a></li><li value="2"><a href="problem-06-2-a-sum-that-knows-the-primes.html" data-lesson="problem-06-2-a-sum-that-knows-the-primes"><span class="n">2</span><span class="t">A sum that knows the primes</span></a></li><li value="3"><a href="problem-06-3-the-critical-line.html" data-lesson="problem-06-3-the-critical-line"><span class="n">3</span><span class="t">The critical line</span></a></li><li value="4"><a href="problem-06-4-the-music-of-the-primes.html" data-lesson="problem-06-4-the-music-of-the-primes" aria-current="page"><span class="n">4</span><span class="t">The music of the primes</span></a></li><li value="5"><a href="problem-06-5-proved-by-machines.html" data-lesson="problem-06-5-proved-by-machines"><span class="n">5</span><span class="t">Proved, and not yet understood</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-06-4-the-music-of-the-primes"><p class="where"><a href="riemann-hypothesis.html">The Riemann hypothesis</a>, lesson 4 of 5</p><h1>The music of the primes</h1>
+
+<p>What do zeros have to do with primes? Riemann's answer is one of the most beautiful in mathematics. <strong>Every zero is a wave. Add all the waves, and you get the staircase of the primes.</strong></p>
+<figure class="demo" data-demo="px-waves"><figcaption>Add zeros. The smooth curve learns to climb the steps.</figcaption></figure>
+<p>It is like music. A sound is made of many tones. The height of a zero tells you the <em>pitch</em> of its tone. Its distance from the edge tells you the <em>loudness</em>.</p>
+<p>If all zeros lie on the middle line, all tones are equally and moderately loud. No tone drowns out the others. Then the primes stray from the smooth curve as little as possible. A zero beside the line would be a tone that roars.</p>
+<section class="theorem" id="what-the-hypothesis-gives-von-koch-1901"><h2>What the hypothesis gives (von Koch, 1901)</h2><p>If all <span class="g">zeros</span> lie on the line, the error in counting <span class="g">primes</span> up to <span class="m"><i>x</i></span> is only about <span class="a"><span class="m">√<i>x</i></span></span>, times a small factor. And the other way round.</p></section>
+<p>A count up to a trillion would then be wrong by little more than a million at most. This is the same size as the error you get when tossing coins. In this sense the primes behave as if they were <strong>as random as possible</strong>.</p>
+<details><summary>How a mathematician would write it</summary><p><span class="m">ψ(<i>x</i>) = <i>x</i> − Σ <i>x</i><sup>ρ</sup>/ρ − <i>l</i><i>o</i><i>g</i> 2π − ½ <i>l</i><i>o</i><i>g</i>(1 − <i>x</i><sup>−2</sup>)</span>, summed over the nontrivial zeros <span class="m">ρ</span>. Under the hypothesis, <span class="m">|π(<i>x</i>) − <i>L</i><i>i</i>(<i>x</i>)| &lt; √<i>x</i> <i>l</i><i>o</i><i>g</i> <i>x</i> / 8π</span> for <span class="m"><i>x</i> ≥ 2657</span> (Schoenfeld, 1976).</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="random-matrices"><h3>Random matrices</h3><p>The <span class="g">gaps between zeros</span> follow the same law as the <span class="a">energy levels</span> of heavy atomic nuclei.</p><p class="use">Hugh Montgomery and Freeman Dyson discovered it in 1972 over tea.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Hundreds of theorems about primes begin with "If the Riemann hypothesis is true". Physicists find the same zeros in the vibrations of heavy atomic nuclei.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does each zero contribute?</legend><button type="button" data-ok="1">A wave</button><button type="button" data-ok="0">A prime</button>
+      <p class="why" role="status" hidden>Only all the waves together form the steps at the primes.</p></fieldset>
+<fieldset class="q"><legend>What would a zero beside the line do?</legend><button type="button" data-ok="1">It would make a tone louder than all others</button><button type="button" data-ok="0">Nothing</button>
+      <p class="why" role="status" hidden>Then the primes would stray much further from the smooth curve.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Each zero is a wave, and all the waves together form the staircase of the primes. Zeros on the line mean the smallest possible error.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-06-5-proved-by-machines.html" data-finish>Finish and go to “Proved, and not yet understood”</a>
+<a href="problem-06-3-the-critical-line.html">Back to “The critical line”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

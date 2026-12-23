@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The conjecture is proved | Mathify</title><meta name="description" content="What was announced in 2026, and how the proof goes.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+<section class="part"><div><h2>Almost perfect answers</h2></div>
+<ol><li value="1"><a href="problem-05-1-one-decides-the-other.html" data-lesson="problem-05-1-one-decides-the-other"><span class="n">1</span><span class="t">When one answer decides the next</span></a></li><li value="2"><a href="problem-05-2-almost-perfect.html" data-lesson="problem-05-2-almost-perfect"><span class="n">2</span><span class="t">The trouble with almost</span></a></li><li value="3"><a href="problem-05-3-good-enough.html" data-lesson="problem-05-3-good-enough"><span class="n">3</span><span class="t">Good enough</span></a></li><li value="4"><a href="problem-05-4-the-magic-number.html" data-lesson="problem-05-4-the-magic-number"><span class="n">4</span><span class="t">The magic number 0.878</span></a></li><li value="5"><a href="problem-05-5-the-conjecture-is-proved.html" data-lesson="problem-05-5-the-conjecture-is-proved" aria-current="page"><span class="n">5</span><span class="t">The conjecture is proved</span></a></li></ol></section>
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-05-5-the-conjecture-is-proved"><p class="where"><a href="unique-games.html">Almost perfect answers</a>, lesson 5 of 5</p><h1>The conjecture is proved</h1>
+
+<p>In the autumn of 2026 OpenAI published a proof of the Unique Games Conjecture, found by one of its AI models.</p>
+<section class="theorem" id="the-unique-games-theorem-announced-in-2026"><h2>The Unique Games Theorem (announced in 2026)</h2><p>Khot's conjecture is true: telling <span class="g">almost perfect</span> unique games from <span class="g">nearly hopeless</span> ones is <span class="a">as hard as the hardest puzzles</span>.</p></section>
+<h2>The idea: messages that survive damage</h2>
+<p>To show that a task is hard, you translate a hard puzzle into it. The translation has to do two things at once. A solvable puzzle should become an <em>almost perfect</em> game. An unsolvable one should become a <em>hopeless</em> game, however cleverly somebody cheats.</p>
+<p>For this the answers are written in a <strong>code</strong>, with a lot of repetition, as on a scratched disc. Tests look at only two places of the code. The problem was that earlier codes were too sensitive: even honest answers failed the test about half of the time. The new proof uses a <strong>code that stays almost unchanged</strong> under the small disturbances of the test, and that still gives away a cheat.</p>
+<figure class="demo" data-demo="px-repair"><figcaption>Damage the message and see whether it can still be read.</figcaption></figure>
+<h2>Has it been checked?</h2>
+<p>The theorem has been checked by computer in Lean. <strong>Dana Moshkovitz</strong>, an expert on this question, has written an account of the proof for other researchers and says that the conjecture has been proved. She also said that the original paper is very hard to read.</p>
+<h2>What about the crack in the wall?</h2>
+<p>In <a href="problem-04-5-the-wall-has-a-crack.html">the previous course</a> you saw that the hardest puzzles can be solved a little faster than expected. The two results do not contradict each other. "As hard as the hardest puzzles" stays true, even if those are a little less hard than people thought.</p>
+<h2>What is still open</h2>
+<ul><li>Is there a shorter proof that shows <em>why</em> it is true?</li><li>For some tasks, the exact limit of fast methods is still unknown.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-pcp-theorem-1992"><h3>The PCP Theorem (1992)</h3><p>Every <span class="g">proof</span> can be rewritten so that a checker who reads only <span class="a">a few random places</span> finds any mistake with a good chance.</p><p class="use">It is the foundation of everything in this course.</p></div><div class="fact" id="khot-minzer-and-safra-2018"><h3>Khot, Minzer and Safra (2018)</h3><p>A weaker form, with <span class="a">half</span> of the rules in place of 99 per cent, was already <span class="g">proved</span> in 2018.</p><p class="use">Many saw this as the first strong sign that Khot was right.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Now many limits are certain that used to begin with "if". Whoever designs methods knows where searching pays off and where it does not.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What was wrong with the earlier codes?</legend><button type="button" data-ok="1">Honest answers failed the test too often</button><button type="button" data-ok="0">They were too short</button>
+      <p class="why" role="status" hidden>The game must be almost perfect for honest answers.</p></fieldset>
+<fieldset class="q"><legend>What follows for Max-Cut?</legend><button type="button" data-ok="1">0.878 is the best guarantee, unless P equals NP</button><button type="button" data-ok="0">A better method will come soon</button>
+      <p class="why" role="status" hidden>The odd number is the true limit.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>The conjecture has been proved, with a code that hardly changes under small disturbances. Many simple methods are therefore the best possible.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="unique-games.html" data-finish>Finish the course</a>
+<a href="problem-05-4-the-magic-number.html">Back to “The magic number 0.878”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

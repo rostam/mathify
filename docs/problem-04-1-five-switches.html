@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A puzzle with switches | Mathify</title><meta name="description" content="The puzzle behind all puzzles.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+<section class="part"><div><h2>How hard are puzzles?</h2></div>
+<ol><li value="1"><a href="problem-04-1-five-switches.html" data-lesson="problem-04-1-five-switches" aria-current="page"><span class="n">1</span><span class="t">A puzzle with switches</span></a></li><li value="2"><a href="problem-04-2-doubling.html" data-lesson="problem-04-2-doubling"><span class="n">2</span><span class="t">The doubling wall</span></a></li><li value="3"><a href="problem-04-3-all-puzzles-are-one.html" data-lesson="problem-04-3-all-puzzles-are-one"><span class="n">3</span><span class="t">All puzzles are one puzzle</span></a></li><li value="4"><a href="problem-04-4-how-hard-exactly.html" data-lesson="problem-04-4-how-hard-exactly"><span class="n">4</span><span class="t">How hard exactly?</span></a></li><li value="5"><a href="problem-04-5-the-wall-has-a-crack.html" data-lesson="problem-04-5-the-wall-has-a-crack"><span class="n">5</span><span class="t">The wall has a crack</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-04-1-five-switches"><p class="where"><a href="hard-puzzles.html">How hard are puzzles?</a>, lesson 1 of 5</p><h1>A puzzle with switches</h1>
+
+<p>Here is a row of switches. Each can be <span class="a">on or off</span>. Then there is a list of wishes, for example: "switch 1 on, <strong>or</strong> switch 3 off, <strong>or</strong> switch 4 on". A wish is granted if at least one of its three parts is true. Can you grant all wishes at once?</p>
+<figure class="demo" data-demo="px-switches"><figcaption>Flip the switches until every wish is granted.</figcaption></figure>
+<p>This puzzle is called <strong>3-SAT</strong>. The 3 stands for the three parts of a wish, and SAT is short for <em>satisfy</em>.</p>
+<p>Notice two things that feel quite different.</p>
+<ul><li><strong>Checking is easy.</strong> If somebody shows you a solution, you go through the list, and in a moment you know whether it is right.</li><li><strong>Finding is hard.</strong> Each flip repairs one wish and may ruin another.</li></ul>
+<section class="theorem" id="the-two-sides-of-a-puzzle"><h2>The two sides of a puzzle</h2><p>For 3-SAT a proposed <span class="a">solution</span> can be <span class="g">checked</span> in a time that grows only with the length of the list. To <span class="g">find</span> one, no such fast way is known.</p></section>
+<p>This difference between checking and finding is the subject of the course. It appears everywhere: in timetables, delivery routes and computer chips. A finished timetable is easy to check. Making one is a nightmare.</p>
+<details><summary>How a mathematician would write it</summary><p>A 3-CNF formula is a conjunction of clauses, each a disjunction of at most three literals. 3-SAT asks whether some assignment makes it true.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="two-parts-are-easy"><h3>Two parts are easy</h3><p>If every wish has only <span class="g">two parts</span>, the puzzle can be solved <span class="a">quickly</span>, however long it is.</p><p class="use">One part more per wish makes all the difference.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Chip makers and planners turn their problems into exactly this puzzle and let programs solve it. Those programs even helped with <a href="problem-01-4-sixty-eight-years.html">colouring the plane</a>.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>When is a wish granted?</legend><button type="button" data-ok="1">When at least one of its three parts is true</button><button type="button" data-ok="0">When all three parts are true</button>
+      <p class="why" role="status" hidden>The parts are joined by "or".</p></fieldset>
+<fieldset class="q"><legend>What is easy about this puzzle?</legend><button type="button" data-ok="1">Checking a solution</button><button type="button" data-ok="0">Finding a solution</button>
+      <p class="why" role="status" hidden>You only need to read the list once.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In 3-SAT, switches must grant a list of wishes. Checking a solution is easy, finding one seems hard.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-04-2-doubling.html" data-finish>Finish and go to “The doubling wall”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How hard exactly? | Mathify</title><meta name="description" content="A belief on which hundreds of theorems were built.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+<section class="part"><div><h2>How hard are puzzles?</h2></div>
+<ol><li value="1"><a href="problem-04-1-five-switches.html" data-lesson="problem-04-1-five-switches"><span class="n">1</span><span class="t">A puzzle with switches</span></a></li><li value="2"><a href="problem-04-2-doubling.html" data-lesson="problem-04-2-doubling"><span class="n">2</span><span class="t">The doubling wall</span></a></li><li value="3"><a href="problem-04-3-all-puzzles-are-one.html" data-lesson="problem-04-3-all-puzzles-are-one"><span class="n">3</span><span class="t">All puzzles are one puzzle</span></a></li><li value="4"><a href="problem-04-4-how-hard-exactly.html" data-lesson="problem-04-4-how-hard-exactly" aria-current="page"><span class="n">4</span><span class="t">How hard exactly?</span></a></li><li value="5"><a href="problem-04-5-the-wall-has-a-crack.html" data-lesson="problem-04-5-the-wall-has-a-crack"><span class="n">5</span><span class="t">The wall has a crack</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-04-4-how-hard-exactly"><p class="where"><a href="hard-puzzles.html">How hard are puzzles?</a>, lesson 4 of 5</p><h1>How hard exactly?</h1>
+
+<p>Perhaps there is no <em>fast</em> way. But is there at least something better than trying everything?</p>
+<p>Yes. Suppose you set one switch. Then some wishes are granted at once, and others force further switches. Whole branches of the search disappear.</p>
+<figure class="demo" data-demo="px-branch"><figcaption>Compare: all positions against the branches that a clever search really visits.</figcaption></figure>
+<p>By such tricks the base of the doubling can be pushed down. Instead of <span class="m">2<sup><i>n</i></sup></span> the best known methods need about <span class="m">1.31<sup><i>n</i></sup></span>. That is a big gain, but it is still a wall: every new switch makes the work 31 per cent larger.</p>
+<p>In 2001 Russell Impagliazzo, Ramamohan Paturi and Francis Zane wrote down what most people suspected: <strong>the wall cannot be removed.</strong> You can lower the base, but it will always stay above 1.</p>
+<section class="theorem" id="the-exponential-time-hypothesis-2001"><h2>The Exponential Time Hypothesis (2001)</h2><p>Every method for <span class="g">3-SAT</span> needs, in the worst case, at least <span class="a"><span class="m"><i>b</i><sup><i>n</i></sup></span></span> steps for some fixed <span class="m"><i>b</i></span> larger than 1.</p></section>
+<p>This is a <em>hypothesis</em>, a well-founded belief. It is stronger than "there is no fast way". Hundreds of theorems start with the words "If the hypothesis is true, then this task cannot be done any faster."</p>
+<details><summary>How a mathematician would write it</summary><p>ETH: there is a <span class="m">δ &gt; 0</span> such that 3-SAT with <span class="m"><i>n</i></span> variables has no algorithm with running time <span class="m"><i>O</i>(2<sup>δ<i>n</i></sup>)</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="scho-ning-s-walk-1999"><h3>Schöning's walk (1999)</h3><p>Start with random <span class="g">switches</span>, and flip a random switch from an ungranted wish again and again. This takes about <span class="a"><span class="m">1.334<sup><i>n</i></sup></span></span> steps.</p><p class="use">A method of a few lines that beats most complicated ones.</p></div></section><section class="matters"><h2>Why it matters</h2><p>With this one belief people could predict how fast many methods can ever be. That saved a lot of fruitless searching, as long as the belief held.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does a clever search do better?</legend><button type="button" data-ok="1">It skips whole branches that cannot work</button><button type="button" data-ok="0">It uses more computers</button>
+      <p class="why" role="status" hidden>One impossible wish rules out all positions below it.</p></fieldset>
+<fieldset class="q"><legend>What does the hypothesis say?</legend><button type="button" data-ok="1">The work grows by at least a fixed factor for each switch</button><button type="button" data-ok="0">3-SAT cannot be solved</button>
+      <p class="why" role="status" hidden>It can always be solved. The question is how long that takes.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Clever search lowers the base of the doubling. The hypothesis from 2001 says that it always stays above 1.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-04-5-the-wall-has-a-crack.html" data-finish>Finish and go to “The wall has a crack”</a>
+<a href="problem-04-3-all-puzzles-are-one.html">Back to “All puzzles are one puzzle”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

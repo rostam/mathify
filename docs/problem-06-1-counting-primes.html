@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Counting primes | Mathify</title><meta name="description" content="Disorder up close, order from afar.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+<section class="part"><div><h2>The Riemann hypothesis</h2></div>
+<ol><li value="1"><a href="problem-06-1-counting-primes.html" data-lesson="problem-06-1-counting-primes" aria-current="page"><span class="n">1</span><span class="t">Counting primes</span></a></li><li value="2"><a href="problem-06-2-a-sum-that-knows-the-primes.html" data-lesson="problem-06-2-a-sum-that-knows-the-primes"><span class="n">2</span><span class="t">A sum that knows the primes</span></a></li><li value="3"><a href="problem-06-3-the-critical-line.html" data-lesson="problem-06-3-the-critical-line"><span class="n">3</span><span class="t">The critical line</span></a></li><li value="4"><a href="problem-06-4-the-music-of-the-primes.html" data-lesson="problem-06-4-the-music-of-the-primes"><span class="n">4</span><span class="t">The music of the primes</span></a></li><li value="5"><a href="problem-06-5-proved-by-machines.html" data-lesson="problem-06-5-proved-by-machines"><span class="n">5</span><span class="t">Proved, and not yet understood</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-06-1-counting-primes"><p class="where"><a href="riemann-hypothesis.html">The Riemann hypothesis</a>, lesson 1 of 5</p><h1>Counting primes</h1>
+
+<p>Some numbers cannot be divided: 2, 3, 5, 7, 11, 13. They are the <strong>primes</strong>, the building blocks of all numbers. Where do they lie? Up close they seem to come at random. Sometimes two are close together, sometimes there is a long gap.</p>
+<p>But let us just <strong>count</strong> them. Climb one step at every prime.</p>
+<figure class="demo" data-demo="px-stairs"><figcaption>Zoom out. What happens to the staircase?</figcaption></figure>
+<p>From afar the staircase is almost a smooth curve. At the age of about fifteen, Carl Friedrich Gauss noticed the rule: near a number <span class="m"><i>x</i></span>, about one number in <span class="a">log x</span> is prime. Near a thousand it is every seventh, near a million every fourteenth.</p>
+<section class="theorem" id="the-prime-number-theorem-1896"><h2>The Prime Number Theorem (1896)</h2><p>The number of <span class="g">primes</span> up to <span class="m"><i>x</i></span> is about <span class="a"><span class="m"><i>x</i> / <i>l</i><i>o</i><i>g</i> <i>x</i></span></span>, and the relative error goes to zero.</p></section>
+<p>Jacques Hadamard and Charles-Jean de la Vallée Poussin proved it, a hundred years after Gauss.</p>
+<p>But "about" is not enough. <strong>How large is the error?</strong> Up to a million there are 78,498 primes. Gauss's better formula says 78,628. It misses by 130. Will the error always be so small? That is the question behind the Riemann hypothesis.</p>
+<details><summary>How a mathematician would write it</summary><p><span class="m">π(<i>x</i>) ∼ <i>L</i><i>i</i>(<i>x</i>)</span>, where <span class="m"><i>L</i><i>i</i>(<i>x</i>)</span> is the integral of <span class="m">1/<i>l</i><i>o</i><i>g</i> <i>t</i></span> from 2 to <span class="m"><i>x</i></span>. Here log is the natural logarithm.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="euclid-s-theorem"><h3>Euclid's Theorem</h3><p>There are <span class="a">infinitely many</span> <span class="g">primes</span>.</p><p class="use">The proof is 2,300 years old and fits into three lines.</p></div><div class="fact" id="bertrand-s-postulate"><h3>Bertrand's postulate</h3><p>Between any number and its <span class="a">double</span> there is always a <span class="g">prime</span>.</p><p class="use">So after a prime you never wait too long.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Primes protect bank data and messages. To make good keys one must know how many primes there are of a given size.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What did Gauss notice?</legend><button type="button" data-ok="1">The share of primes shrinks in a regular way</button><button type="button" data-ok="0">Primes follow a simple pattern one by one</button>
+      <p class="why" role="status" hidden>Single primes look random. Their number does not.</p></fieldset>
+<fieldset class="q"><legend>What does the Riemann hypothesis tell us about?</legend><button type="button" data-ok="1">How large the error of the count is</button><button type="button" data-ok="0">Which number is the next prime</button>
+      <p class="why" role="status" hidden>It is about the crowd and not about single primes.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Primes look random, but their number follows a smooth curve. The big question is how far they stray from it.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-06-2-a-sum-that-knows-the-primes.html" data-finish>Finish and go to “A sum that knows the primes”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

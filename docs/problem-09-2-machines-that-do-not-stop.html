@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machines that do not stop | Mathify</title><meta name="description" content="What no computer can ever do.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+<section class="part"><div><h2>A machine for equations</h2></div>
+<ol><li value="1"><a href="problem-09-1-the-tenth-problem.html" data-lesson="problem-09-1-the-tenth-problem"><span class="n">1</span><span class="t">A machine for equations</span></a></li><li value="2"><a href="problem-09-2-machines-that-do-not-stop.html" data-lesson="problem-09-2-machines-that-do-not-stop" aria-current="page"><span class="n">2</span><span class="t">Machines that do not stop</span></a></li><li value="3"><a href="problem-09-3-equations-that-compute.html" data-lesson="problem-09-3-equations-that-compute"><span class="n">3</span><span class="t">Equations that compute</span></a></li><li value="4"><a href="problem-09-4-what-about-fractions.html" data-lesson="problem-09-4-what-about-fractions"><span class="n">4</span><span class="t">What about fractions?</span></a></li><li value="5"><a href="problem-09-5-no-machine-for-fractions.html" data-lesson="problem-09-5-no-machine-for-fractions"><span class="n">5</span><span class="t">No machine for fractions either</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-09-2-machines-that-do-not-stop"><p class="where"><a href="hilberts-tenth.html">A machine for equations</a>, lesson 2 of 5</p><h1>Machines that do not stop</h1>
+
+<p>To show that there is a recipe, you write it down. But how do you show that there is <strong>none</strong>? For that you must first say what a recipe is. Alan Turing did so in 1936. A recipe is what a computer can carry out.</p>
+<p>And straight away he found a task that no computer can solve: <strong>will a given program ever stop?</strong></p>
+<figure class="demo" data-demo="px-stop"><figcaption>Choose a start. If the number is even, halve it. If it is odd, take three times the number plus 1. Does it stop at 1?</figcaption></figure>
+<p>This little program has stopped for every number tried so far. Whether it always stops, nobody knows. So even tiny programs can be mysterious.</p>
+<section class="theorem" id="turing-s-theorem-1936"><h2>Turing's Theorem (1936)</h2><p>There is no <span class="a">program</span> that can tell for every <span class="g">program</span> whether it will ever stop.</p></section>
+<p>The proof is a trick. Suppose there were such a fortune teller. Then build a program that asks the fortune teller about <em>itself</em> and does the opposite. If the answer is "it stops", it runs for ever. If the answer is "it runs for ever", it stops. Either way the fortune teller is wrong. So there is none.</p>
+<p>This does not depend on the speed of computers. It is a limit of thinking in recipes.</p>
+<details><summary>How a mathematician would write it</summary><p>The halting problem is undecidable. It is recursively enumerable: one can list all programs that halt, but not all those that do not.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="go-del-s-theorem-1931"><h3>Gödel's Theorem (1931)</h3><p>In every sensible <span class="g">system of rules</span> for numbers there are <span class="a">true statements</span> that it cannot prove.</p><p class="use">Turing's result gives a simple second proof of it.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Anyone who writes software meets this limit. No tool can find every endless loop in every program.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does the trick program do?</legend><button type="button" data-ok="1">The opposite of what was predicted for it</button><button type="button" data-ok="0">It counts to infinity</button>
+      <p class="why" role="status" hidden>So every prediction about it is wrong.</p></fieldset>
+<fieldset class="q"><legend>Would a faster computer help?</legend><button type="button" data-ok="1">No, the limit holds for all computers</button><button type="button" data-ok="0">Yes, much faster</button>
+      <p class="why" role="status" hidden>The proof does not mention speed at all.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>No program can tell for every program whether it will stop. There are clear questions without any recipe.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-09-3-equations-that-compute.html" data-finish>Finish and go to “Equations that compute”</a>
+<a href="problem-09-1-the-tenth-problem.html">Back to “A machine for equations”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

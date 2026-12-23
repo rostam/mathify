@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All puzzles are one puzzle | Mathify</title><meta name="description" content="The most famous question about computers.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+<section class="part"><div><h2>How hard are puzzles?</h2></div>
+<ol><li value="1"><a href="problem-04-1-five-switches.html" data-lesson="problem-04-1-five-switches"><span class="n">1</span><span class="t">A puzzle with switches</span></a></li><li value="2"><a href="problem-04-2-doubling.html" data-lesson="problem-04-2-doubling"><span class="n">2</span><span class="t">The doubling wall</span></a></li><li value="3"><a href="problem-04-3-all-puzzles-are-one.html" data-lesson="problem-04-3-all-puzzles-are-one" aria-current="page"><span class="n">3</span><span class="t">All puzzles are one puzzle</span></a></li><li value="4"><a href="problem-04-4-how-hard-exactly.html" data-lesson="problem-04-4-how-hard-exactly"><span class="n">4</span><span class="t">How hard exactly?</span></a></li><li value="5"><a href="problem-04-5-the-wall-has-a-crack.html" data-lesson="problem-04-5-the-wall-has-a-crack"><span class="n">5</span><span class="t">The wall has a crack</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-04-3-all-puzzles-are-one"><p class="where"><a href="hard-puzzles.html">How hard are puzzles?</a>, lesson 3 of 5</p><h1>All puzzles are one puzzle</h1>
+
+<p>Sudoku, timetables, routes, packing suitcases: do they have anything in common? In 1971 Stephen Cook, and independently Leonid Levin, found something astonishing. <strong>Every puzzle whose solutions are easy to check can be rewritten as a puzzle with switches.</strong></p>
+<figure class="demo" data-demo="px-translate"><figcaption>Choose a network to colour with three colours. See how it turns into switches and wishes.</figcaption></figure>
+<p>To colour a network, use three switches for each dot: "is it red", "is it blue", "is it yellow". The wishes say that every dot has a colour and that linked dots differ. Whoever solves the switches has coloured the network.</p>
+<section class="theorem" id="the-cook-levin-theorem-1971"><h2>The Cook–Levin Theorem (1971)</h2><p>Every puzzle with <span class="a">quickly checkable</span> solutions can be quickly translated into <span class="g">3-SAT</span>.</p></section>
+<p>So 3-SAT is a champion. If you could solve it fast, you could solve <em>all</em> these puzzles fast. Such champions are called <strong>NP-complete</strong>, and thousands of them are known. They all stand or fall together.</p>
+<p>Is there a fast way? That is the question <strong>P or NP</strong>. A million dollars has been offered for the answer. Nearly all experts believe that there is no fast way, and nobody can prove it.</p>
+<details><summary>How a mathematician would write it</summary><p>NP is the class of problems with certificates that can be verified in polynomial time. 3-SAT is NP-complete under polynomial-time reductions.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="karp-s-21-problems-1972"><h3>Karp's 21 problems (1972)</h3><p>Richard Karp showed that <span class="a">21 famous puzzles</span> about <span class="g">routes, networks and packing</span> are all equally hard in this sense.</p><p class="use">From then on the idea spread to all of science.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Since then you no longer have to study every hard puzzle on its own. Whoever finds that a task is NP-complete knows that a perfect fast method is a vain hope, and looks for good approximations.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What would a fast method for 3-SAT give us?</legend><button type="button" data-ok="1">A fast method for every puzzle with easily checked solutions</button><button type="button" data-ok="0">Only a fast method for switches</button>
+      <p class="why" role="status" hidden>Every other such puzzle can be translated into it.</p></fieldset>
+<fieldset class="q"><legend>Is the question P or NP decided?</legend><button type="button" data-ok="1">No</button><button type="button" data-ok="0">Yes, since 1971</button>
+      <p class="why" role="status" hidden>The new results in this course do not decide it either.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Every puzzle that is easy to check can be turned into 3-SAT. So one fast method would solve them all.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-04-4-how-hard-exactly.html" data-finish>Finish and go to “How hard exactly?”</a>
+<a href="problem-04-2-doubling.html">Back to “The doubling wall”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

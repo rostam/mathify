@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No machine for fractions either | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+<section class="part"><div><h2>A machine for equations</h2></div>
+<ol><li value="1"><a href="problem-09-1-the-tenth-problem.html" data-lesson="problem-09-1-the-tenth-problem"><span class="n">1</span><span class="t">A machine for equations</span></a></li><li value="2"><a href="problem-09-2-machines-that-do-not-stop.html" data-lesson="problem-09-2-machines-that-do-not-stop"><span class="n">2</span><span class="t">Machines that do not stop</span></a></li><li value="3"><a href="problem-09-3-equations-that-compute.html" data-lesson="problem-09-3-equations-that-compute"><span class="n">3</span><span class="t">Equations that compute</span></a></li><li value="4"><a href="problem-09-4-what-about-fractions.html" data-lesson="problem-09-4-what-about-fractions"><span class="n">4</span><span class="t">What about fractions?</span></a></li><li value="5"><a href="problem-09-5-no-machine-for-fractions.html" data-lesson="problem-09-5-no-machine-for-fractions" aria-current="page"><span class="n">5</span><span class="t">No machine for fractions either</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-09-5-no-machine-for-fractions"><p class="where"><a href="hilberts-tenth.html">A machine for equations</a>, lesson 5 of 5</p><h1>No machine for fractions either</h1>
+
+<p>In the autumn of 2026 OpenAI published a proof that there is no method for fractions either. This was one of the few famous claims in the collection <strong>without</strong> a computer check. So it was good news when in November Manjul Bhargava and Ashay Burungale, two leading number theorists, gave a proof of their own. It is inspired by the first, but goes another way and proves even more.</p>
+<section class="theorem" id="hilbert-s-tenth-problem-for-fractions-2026"><h2>Hilbert's tenth problem for fractions (2026)</h2><p>There is no <span class="a">method</span> that decides for every <span class="g">equation</span> whether it has a solution in fractions.</p></section>
+
+<section class="theorem" id="bhargava-and-burungale-2026"><h2>Bhargava and Burungale (2026)</h2><p>There is an <span class="g">equation</span> that singles out the <span class="a">whole numbers</span> among the fractions, using only "there is".</p></section>
+<p>That is the missing step from the last lesson.</p>
+<h2>The idea: a curve as a ruler</h2>
+<p>How do you build whole numbers out of fractions? With an elliptic curve, as in <a href="problem-08-2-a-curve-that-can-add.html">the course on Birch and Swinnerton-Dyer</a>. Take one with rank 1. Its points are <span class="m"><i>P</i>, 2<i>P</i>, 3<i>P</i>, 4<i>P</i></span> and so on. They have fractions as coordinates, but they are <strong>numbered with whole numbers</strong>. And adding points means adding their numbers.</p>
+<figure class="demo" data-demo="px-ruler"><figcaption>Choose two numbers. The line through their points finds the sum.</figcaption></figure>
+<p>So adding is easy to describe by equations. <em>Multiplying</em> is the hard part. For that the proof uses deep results on elliptic curves and also the <a href="problem-02-4-patterns-in-primes.html">Green–Tao Theorem</a> about patterns in the primes.</p>
+<h2>Has it been checked?</h2>
+<p>The first proof has no Lean version. The second was written by people for people and posted as a preprint in November 2026. It has not yet appeared in a journal.</p>
+<h2>What is still open</h2>
+<ul><li>For which <strong>other</strong> worlds of numbers, between whole numbers and fractions, is there a method?</li><li>How many unknowns does an equation need before no method exists? A single unknown is easy.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="rings-of-integers-2024-2025"><h3>Rings of integers (2024–2025)</h3><p>The answer was already no for the <span class="g">whole numbers of every number field</span>. Two groups proved it, <span class="a">Koymans and Pagano</span>, and Alpöge, Bhargava, Ho and Shnidman.</p><p class="use">They too used elliptic curves as rulers.</p></div></section><section class="matters"><h2>Why it matters</h2><p>It closes a question that had been open since 1970, and it shows people and machines building on each other's ideas.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What do the points P, 2P, 3P replace?</legend><button type="button" data-ok="1">The whole numbers</button><button type="button" data-ok="0">The primes</button>
+      <p class="why" role="status" hidden>They have fractions as coordinates but whole numbers as names.</p></fieldset>
+<fieldset class="q"><legend>What is special about the second proof?</legend><button type="button" data-ok="1">It shows that an equation can recognise whole numbers</button><button type="button" data-ok="0">It was checked in Lean</button>
+      <p class="why" role="status" hidden>That is more than was needed for Hilbert's question.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>There is no method for equations in fractions either. A curve serves as a ruler on which whole numbers can be marked.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="hilberts-tenth.html" data-finish>Finish the course</a>
+<a href="problem-09-4-what-about-fractions.html">Back to “What about fractions?”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

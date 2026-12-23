@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Points with fractions | Mathify</title><meta name="description" content="An old game with circles.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+<section class="part"><div><h2>Points on curves</h2></div>
+<ol><li value="1"><a href="problem-08-1-points-with-fractions.html" data-lesson="problem-08-1-points-with-fractions" aria-current="page"><span class="n">1</span><span class="t">Points with fractions</span></a></li><li value="2"><a href="problem-08-2-a-curve-that-can-add.html" data-lesson="problem-08-2-a-curve-that-can-add"><span class="n">2</span><span class="t">A curve that can add</span></a></li><li value="3"><a href="problem-08-3-the-rank.html" data-lesson="problem-08-3-the-rank"><span class="n">3</span><span class="t">The rank</span></a></li><li value="4"><a href="problem-08-4-counting-on-clocks.html" data-lesson="problem-08-4-counting-on-clocks"><span class="n">4</span><span class="t">Counting on clocks</span></a></li><li value="5"><a href="problem-08-5-the-rank-is-found.html" data-lesson="problem-08-5-the-rank-is-found"><span class="n">5</span><span class="t">The clocks tell the truth</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-08-1-points-with-fractions"><p class="where"><a href="birch-swinnerton-dyer.html">Points on curves</a>, lesson 1 of 5</p><h1>Points with fractions</h1>
+
+<p>Draw a circle with radius 1. The point (3/5, 4/5) lies exactly on it, and both its coordinates are fractions. Are there more such points? How do you find them?</p>
+<p>A trick more than two thousand years old: start at the leftmost point <span class="m">(−1, 0)</span> and draw a line whose slope is a fraction. It meets the circle in one more point. <strong>That point always has fractions as coordinates.</strong></p>
+<figure class="demo" data-demo="px-slope"><figcaption>Choose a slope. The second point gives you a right-angled triangle with whole sides.</figcaption></figure>
+<p>So you get <em>all</em> points with fractions, one for each slope. There are infinitely many, and we have a complete list. From (3/5, 4/5) you get the triangle with the sides 3, 4 and 5.</p>
+<section class="theorem" id="all-points-on-the-circle"><h2>All points on the circle</h2><p>The <span class="g">points with fractions</span> on the unit circle are exactly <span class="a"><span class="m">((1 − <i>t</i><sup>2</sup>)/(1 + <i>t</i><sup>2</sup>), 2<i>t</i>/(1 + <i>t</i><sup>2</sup>))</span></span> for fractions <span class="m"><i>t</i></span>, together with <span class="m">(−1, 0)</span>.</p></section>
+<p>For equations with squares the matter is therefore settled: either there are no such points at all, or one gives you all the others. But what happens with <strong>cubes</strong>, one step further? There the trick breaks down. And there begins one of the deepest questions in mathematics.</p>
+<details><summary>How a mathematician would write it</summary><p>A smooth conic with one rational point is isomorphic to the projective line over the rationals. By the Hasse–Minkowski theorem one can decide whether it has a rational point.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="euclid-s-formula"><h3>Euclid's formula</h3><p>All <span class="g">right-angled triangles</span> with whole sides without a common divisor come from <span class="a"><span class="m"><i>m</i><sup>2</sup> − <i>n</i><sup>2</sup></span>, <span class="m">2<i>m</i><i>n</i></span>, <span class="m"><i>m</i><sup>2</sup> + <i>n</i><sup>2</sup></span></span>.</p><p class="use">One formula produces the complete, endless list.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Questions about whole numbers and fractions are the oldest in mathematics. The Babylonians already made lists of such triangles.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What do you need to find all points on the circle?</legend><button type="button" data-ok="1">One point and all slopes that are fractions</button><button type="button" data-ok="0">A computer</button>
+      <p class="why" role="status" hidden>Each slope gives exactly one more point.</p></fieldset>
+<fieldset class="q"><legend>What does (5/13, 12/13) give you?</legend><button type="button" data-ok="1">A right-angled triangle with sides 5, 12 and 13</button><button type="button" data-ok="0">A square</button>
+      <p class="why" role="status" hidden>25 + 144 = 169.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>On a circle, one point with fractions leads to all others, by lines with fractional slope. For cubes this is no longer so easy.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-08-2-a-curve-that-can-add.html" data-finish>Finish and go to “A curve that can add”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

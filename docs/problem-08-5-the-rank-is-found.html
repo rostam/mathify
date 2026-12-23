@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The clocks tell the truth | Mathify</title><meta name="description" content="What was announced four days before this course was written.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+<section class="part"><div><h2>Points on curves</h2></div>
+<ol><li value="1"><a href="problem-08-1-points-with-fractions.html" data-lesson="problem-08-1-points-with-fractions"><span class="n">1</span><span class="t">Points with fractions</span></a></li><li value="2"><a href="problem-08-2-a-curve-that-can-add.html" data-lesson="problem-08-2-a-curve-that-can-add"><span class="n">2</span><span class="t">A curve that can add</span></a></li><li value="3"><a href="problem-08-3-the-rank.html" data-lesson="problem-08-3-the-rank"><span class="n">3</span><span class="t">The rank</span></a></li><li value="4"><a href="problem-08-4-counting-on-clocks.html" data-lesson="problem-08-4-counting-on-clocks"><span class="n">4</span><span class="t">Counting on clocks</span></a></li><li value="5"><a href="problem-08-5-the-rank-is-found.html" data-lesson="problem-08-5-the-rank-is-found" aria-current="page"><span class="n">5</span><span class="t">The clocks tell the truth</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-08-5-the-rank-is-found"><p class="where"><a href="birch-swinnerton-dyer.html">Points on curves</a>, lesson 5 of 5</p><h1>The clocks tell the truth</h1>
+
+<p>Until 2026 the conjecture was only known for rank 0 and 1, thanks to Gross, Zagier, Kolyvagin and others. On 19 December 2026 OpenAI published a proof for <strong>all</strong> elliptic curves over the fractions. It is 896 pages long.</p>
+<section class="theorem" id="the-rank-conjecture-proof-announced-in-2026"><h2>The rank conjecture (proof announced in 2026)</h2><p>For every <span class="g">elliptic curve</span> over the fractions, the <span class="a">rank</span> equals the order of the <span class="a">zero</span> of <span class="m"><i>L</i>(<i>s</i>)</span> at 1.</p></section>
+<p>This is the form for which a million dollars has been offered. A finer version predicts more than the rank. It remains open in general.</p>
+<h2>The idea: directions in a grid</h2>
+<p>The points with fractions form a kind of <span class="g">grid</span>, if you measure their size by the number of digits. The rank is the <strong>number of independent directions</strong> in this grid. With rank 1 it is a row, with rank 2 a surface.</p>
+<figure class="demo" data-demo="px-lattice"><figcaption>Choose the rank and enlarge the circle. How fast does the number of points grow?</figcaption></figure>
+<p>The proof has two halves.</p>
+<ul><li><strong>From points to zeros.</strong> If there are <span class="m"><i>m</i></span> independent points, you can shift things along the curve in <span class="m"><i>m</i></span> directions. This leaves traces on every clock and forces the function to be zero to the order <span class="m"><i>m</i></span>.</li><li><strong>From zeros to points.</strong> This is the hard half. From the counts one works out that there must be <span class="m"><i>r</i></span> independent <em>directions</em>, even before knowing a single point. Then a point is made from each direction.</li></ul>
+<h2>Has it been checked?</h2>
+<p>Andrew Sutherland at MIT reported on 20 December that the Lean proof had passed all his checks. No experts had yet reviewed the 896 pages by 23 December 2026. A theorem this fresh deserves patience.</p>
+<h2>What is still open</h2>
+<ul><li>The finer formula: which number exactly comes first after the zero?</li><li>Are there curves with <strong>arbitrarily high rank</strong>? Nobody knows. The record is at least 29.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="gross-zagier-and-kolyvagin-1986-1989"><h3>Gross–Zagier and Kolyvagin (1986–1989)</h3><p>If <span class="m"><i>L</i>(<i>s</i>)</span> has a zero of order <span class="a">0 or 1</span> at 1, the rank of the <span class="g">curve</span> is the same number.</p><p class="use">For almost forty years this was the best result.</p></div><div class="fact" id="the-average-rank"><h3>The average rank</h3><p>Bhargava and Shankar showed that the <span class="a">average rank</span> of all <span class="g">elliptic curves</span> is below 1.</p><p class="use">Most curves are poor in points.</p></div></section><section class="matters"><h2>Why it matters</h2><p>If the proof holds, we know in principle for every such curve how many solutions it has. The old question about triangles would then have an answer as well.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What was known before December 2026?</legend><button type="button" data-ok="1">The cases of rank 0 and 1</button><button type="button" data-ok="0">Nothing at all</button>
+      <p class="why" role="status" hidden>For rank 2 and higher there was hardly any approach.</p></fieldset>
+<fieldset class="q"><legend>What is the rank in the picture of the grid?</legend><button type="button" data-ok="1">The number of independent directions</button><button type="button" data-ok="0">The number of points</button>
+      <p class="why" role="status" hidden>In a row there is one direction, on a surface there are two.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a proof from December 2026 the clocks always give the right rank. The proof finds directions in the grid of points.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="birch-swinnerton-dyer.html" data-finish>Finish the course</a>
+<a href="problem-08-4-counting-on-clocks.html">Back to “Counting on clocks”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

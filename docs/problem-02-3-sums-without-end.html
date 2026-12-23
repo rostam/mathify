@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sums without end | Mathify</title><meta name="description" content="How to tell a thick set from a thin one.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+<section class="part"><div><h2>Patterns in numbers</h2></div>
+<ol><li value="1"><a href="problem-02-1-evenly-spaced.html" data-lesson="problem-02-1-evenly-spaced"><span class="n">1</span><span class="t">Evenly spaced numbers</span></a></li><li value="2"><a href="problem-02-2-how-many-can-you-keep.html" data-lesson="problem-02-2-how-many-can-you-keep"><span class="n">2</span><span class="t">How many can you keep?</span></a></li><li value="3"><a href="problem-02-3-sums-without-end.html" data-lesson="problem-02-3-sums-without-end" aria-current="page"><span class="n">3</span><span class="t">Sums without end</span></a></li><li value="4"><a href="problem-02-4-patterns-in-primes.html" data-lesson="problem-02-4-patterns-in-primes"><span class="n">4</span><span class="t">Patterns in the primes</span></a></li><li value="5"><a href="problem-02-5-thick-sets.html" data-lesson="problem-02-5-thick-sets"><span class="n">5</span><span class="t">Thick sets always have patterns</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-02-3-sums-without-end"><p class="where"><a href="patterns-in-numbers.html">Patterns in numbers</a>, lesson 3 of 5</p><h1>Sums without end</h1>
+
+<p>How do you measure a set that gets thinner and thinner? Paul Erdős suggested a beautiful test: <strong>turn every number upside down and add.</strong></p>
+<p>Take all the numbers: <span class="m">1 + 1/2 + 1/3 + 1/4 + …</span> The pieces get tiny. Even so, the sum grows beyond every limit, though very slowly.</p>
+<p>Now take only the squares: <span class="m">1 + 1/4 + 1/9 + 1/16 + …</span> This sum stops growing. It never passes 1.645.</p>
+<figure class="demo" data-demo="px-endless"><figcaption>Go further out. Which sums keep growing?</figcaption></figure>
+<p>So there are two kinds of sets.</p>
+<ul><li><strong>Thick sets</strong>: the sum of the upside-down numbers grows without end.</li><li><strong>Thin sets</strong>: the sum stays below some limit.</li></ul>
+<p>And the primes? Leonhard Euler showed in 1737 that their sum has no limit. It grows incredibly slowly. When you have added all primes up to a million, it is still below 3. But it never stops.</p>
+<section class="theorem" id="euler-s-theorem-on-primes-1737"><h2>Euler's Theorem on primes (1737)</h2><p>The sum <span class="a"><span class="m">1/2 + 1/3 + 1/5 + 1/7 + 1/11 + …</span></span> over all primes grows beyond every limit. So the primes are a <span class="g">thick set</span>.</p></section>
+<p>Now you can state the question of Erdős in one line.</p>
+<p><strong>Does every thick set contain evenly spaced runs of every length?</strong></p>
+<details><summary>How a mathematician would write it</summary><p>A set <span class="m"><i>A</i></span> is called large if the sum of <span class="m">1/<i>a</i></span> over all <span class="m"><i>a</i></span> in <span class="m"><i>A</i></span> diverges. For the primes up to <span class="m"><i>x</i></span> the sum is about <span class="m"><i>l</i><i>o</i><i>g</i> <i>l</i><i>o</i><i>g</i> <i>x</i> + 0.2615</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-harmonic-sum"><h3>The harmonic sum</h3><p><span class="a"><span class="m">1 + 1/2 + 1/3 + …</span></span> grows beyond every limit, about as fast as the <span class="g">number of digits</span>.</p><p class="use">With a stack of equal bricks you can build an overhang as long as you like.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Not every sum with shrinking pieces has a limit. Whoever plans, saves or builds towers needs to know the difference.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Is the set of square numbers thick or thin?</legend><button type="button" data-ok="1">Thin</button><button type="button" data-ok="0">Thick</button>
+      <p class="why" role="status" hidden>The sum of the upside-down squares stays below 1.645.</p></fieldset>
+<fieldset class="q"><legend>What is special about the primes?</legend><button type="button" data-ok="1">Their share goes to zero, and still they are a thick set</button><button type="button" data-ok="0">They have a fixed share</button>
+      <p class="why" role="status" hidden>That is why the question of Erdős is about them too.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Turn the numbers upside down and add. If the sum has no limit, the set is thick. The primes are thick, the squares are thin.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-02-4-patterns-in-primes.html" data-finish>Finish and go to “Patterns in the primes”</a>
+<a href="problem-02-2-how-many-can-you-keep.html">Back to “How many can you keep?”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

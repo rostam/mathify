@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The wall has a crack | Mathify</title><meta name="description" content="What was announced in October 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+<section class="part"><div><h2>How hard are puzzles?</h2></div>
+<ol><li value="1"><a href="problem-04-1-five-switches.html" data-lesson="problem-04-1-five-switches"><span class="n">1</span><span class="t">A puzzle with switches</span></a></li><li value="2"><a href="problem-04-2-doubling.html" data-lesson="problem-04-2-doubling"><span class="n">2</span><span class="t">The doubling wall</span></a></li><li value="3"><a href="problem-04-3-all-puzzles-are-one.html" data-lesson="problem-04-3-all-puzzles-are-one"><span class="n">3</span><span class="t">All puzzles are one puzzle</span></a></li><li value="4"><a href="problem-04-4-how-hard-exactly.html" data-lesson="problem-04-4-how-hard-exactly"><span class="n">4</span><span class="t">How hard exactly?</span></a></li><li value="5"><a href="problem-04-5-the-wall-has-a-crack.html" data-lesson="problem-04-5-the-wall-has-a-crack" aria-current="page"><span class="n">5</span><span class="t">The wall has a crack</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-04-5-the-wall-has-a-crack"><p class="where"><a href="hard-puzzles.html">How hard are puzzles?</a>, lesson 5 of 5</p><h1>The wall has a crack</h1>
+
+<p>On 26 October 2026 OpenAI published a method that is faster than the hypothesis allows. On the same day Anthropic announced that its AI model had found one as well. Experts had not expected it.</p>
+<section class="theorem" id="the-hypothesis-is-false-announced-in-2026"><h2>The hypothesis is false (announced in 2026)</h2><p>There is a method for <span class="g">3-SAT</span> whose time grows more slowly than <span class="a"><span class="m"><i>b</i><sup><i>n</i></sup></span></span> for every <span class="m"><i>b</i></span> larger than 1.</p></section>
+<p>How is that possible? The method does not search. It <strong>counts</strong> all solutions, and it does so with a detour.</p>
+<ol><li>Turn the wishes into a formula. It gives 1 for a solution and 0 otherwise. Adding up all positions gives the number of solutions.</li><li>Blur the formula with a dial <span class="m"><i>T</i></span>. At <span class="m"><i>T</i> = 0</span> it is the original. At other values the switches fall into small groups that can be added up <strong>separately</strong>, so that you no longer have to go through all positions together.</li><li>The result is a curve in <span class="m"><i>T</i></span>. If you know enough of its points, the whole curve is fixed. Then you can read off its value at <span class="m"><i>T</i> = 0</span>, although you never calculated there.</li></ol>
+<figure class="demo" data-demo="px-recover"><figcaption>You know the curve only at the marked places. How many do you need to find its height at 0?</figcaption></figure>
+<h2>What it does not mean</h2>
+<p><strong>It is not a fast method.</strong> The wall has a crack, but it is still a wall. Time grows a little more slowly than by doubling, and the gain only shows for unimaginably large puzzles. No password is in danger. And the question P or NP remains open.</p>
+<h2>Has it been checked?</h2>
+<p>The method has been checked by computer in Lean, with a slightly weaker time limit. Noam Mazor and Rafael Pass have written a separate and simpler proof. A group led by the authors of the hypothesis is examining the work.</p>
+<h2>What is still open</h2>
+<ul><li>Is there a truly fast method? That is P or NP.</li><li>Which of the hundreds of theorems built on the hypothesis can be saved?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="curves-from-points"><h3>Curves from points</h3><p>A <span class="g">curve</span> of degree <span class="m"><i>d</i></span> is completely fixed by <span class="a"><span class="m"><i>d</i> + 1</span> points</span>.</p><p class="use">The same fact repairs scratched discs and splits a secret among several people.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Something that almost everybody believed turned out to be false. That is why in mathematics a belief, however widespread, is never the same as a proof.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How does the new method get its answer at 0?</legend><button type="button" data-ok="1">It calculates elsewhere and follows the curve back</button><button type="button" data-ok="0">It tries all positions</button>
+      <p class="why" role="status" hidden>A curve of known degree is fixed by enough of its points.</p></fieldset>
+<fieldset class="q"><legend>Is P equal to NP now?</legend><button type="button" data-ok="1">That is still open</button><button type="button" data-ok="0">Yes</button>
+      <p class="why" role="status" hidden>The new method is far from fast.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>3-SAT can be solved a little faster than the hypothesis allowed, by counting along a detour. The method is not practical, and P or NP stays open.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="hard-puzzles.html" data-finish>Finish the course</a>
+<a href="problem-04-4-how-hard-exactly.html">Back to “How hard exactly?”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

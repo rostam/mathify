@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proved, and not yet understood | Mathify</title><meta name="description" content="What happened at the end of 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+<section class="part"><div><h2>The Riemann hypothesis</h2></div>
+<ol><li value="1"><a href="problem-06-1-counting-primes.html" data-lesson="problem-06-1-counting-primes"><span class="n">1</span><span class="t">Counting primes</span></a></li><li value="2"><a href="problem-06-2-a-sum-that-knows-the-primes.html" data-lesson="problem-06-2-a-sum-that-knows-the-primes"><span class="n">2</span><span class="t">A sum that knows the primes</span></a></li><li value="3"><a href="problem-06-3-the-critical-line.html" data-lesson="problem-06-3-the-critical-line"><span class="n">3</span><span class="t">The critical line</span></a></li><li value="4"><a href="problem-06-4-the-music-of-the-primes.html" data-lesson="problem-06-4-the-music-of-the-primes"><span class="n">4</span><span class="t">The music of the primes</span></a></li><li value="5"><a href="problem-06-5-proved-by-machines.html" data-lesson="problem-06-5-proved-by-machines" aria-current="page"><span class="n">5</span><span class="t">Proved, and not yet understood</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-06-5-proved-by-machines"><p class="where"><a href="riemann-hypothesis.html">The Riemann hypothesis</a>, lesson 5 of 5</p><h1>Proved, and not yet understood</h1>
+
+<p>For 167 years this was the most famous open question. Then everything happened within three months.</p>
+<ul><li><strong>October 2026.</strong> OpenAI published a proof that no zero lies beyond 7/8. No such strip had been known before.</li><li><strong>20 November.</strong> The mathematician Levent Alpöge, who works at Anthropic, published a full proof that he had made with the AI model Claude. It was written only in Lean, the language in which computers check proofs.</li><li><strong>12 December.</strong> OpenAI published a second, quite different proof, on paper and in Lean. It holds for a larger family of zeta functions as well.</li></ul>
+<section class="theorem" id="the-riemann-hypothesis-proofs-from-2026"><h2>The Riemann hypothesis (proofs from 2026)</h2><p>All <span class="g">zeros</span> of the zeta function in the strip lie on the <span class="a">middle line</span>.</p></section>
+<h2>The idea of the second proof</h2>
+<p>How can you count primes without letting too many through? Use a trick by Sergei Stepanov. Suppose you want to show that there are <strong>few</strong> special points. Build one object that has a zero at each of them, and not just once but many times over. If the object is not too large, there cannot be many such points.</p>
+<p>For primes there is an old fact that helps: the clock rule of Fermat.</p>
+<figure class="demo" data-demo="px-clocks"><figcaption>Choose a clock. Take each number to the power of the clock. Which clocks give everything back?</figcaption></figure>
+<p>On a clock with a prime number of hours, <span class="m"><i>a</i><sup><i>p</i></sup></span> always gives back <span class="m"><i>a</i></span>. So <span class="m"><i>a</i><sup><i>p</i></sup> − <i>a</i></span> is "zero" for the prime <span class="m"><i>p</i></span>. The proof builds a giant grid of numbers that is divisible by each prime many times and yet not too large. If a zero lay beside the line, there would be a place with too many primes, and that grid could not exist.</p>
+<h2>Has it been checked?</h2>
+<p>The two Lean proofs have been checked several times by people outside the companies. The groups that look after Lean and its library say of the November proof that they have full confidence in it. For the December proof, Andrew Sutherland and Michael Rubinstein report that all checks passed.</p>
+<p><strong>But being checked is not being understood.</strong> By 23 December 2026 no journal had published either proof, and the million dollars had not been awarded. Number theorists are now trying to find out <em>why</em> it is true.</p>
+<h2>What is still open</h2>
+<ul><li>What do these proofs really mean? Can they be made short and clear?</li><li>The same question for the many relatives of the zeta function is only partly answered.</li><li>Are the gaps between zeros really like those of random matrices?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="fermat-s-little-theorem-1640"><h3>Fermat's little theorem (1640)</h3><p>On a clock with a <span class="g">prime number <span class="m"><i>p</i></span></span> of hours, <span class="a"><span class="m"><i>a</i><sup><i>p</i></sup></span> gives back <span class="m"><i>a</i></span></span>.</p><p class="use">It is behind the coding of messages and now also behind a proof of the Riemann hypothesis.</p></div><div class="fact" id="weil-s-theorem-1948"><h3>Weil's Theorem (1948)</h3><p>For <span class="g">curves over finite worlds of numbers</span> the matching hypothesis has been <span class="a">proved</span> for a long time.</p><p class="use">It was the model on which many attempts were based, including the one from December 2026.</p></div></section><section class="matters"><h2>Why it matters</h2><p>If it stands, hundreds of theorems lose their "if" at one stroke. And mathematics has to think about what a proof is for.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What did the first full proof look like?</legend><button type="button" data-ok="1">It was written in a language for computers</button><button type="button" data-ok="0">It was an article in a journal</button>
+      <p class="why" role="status" hidden>A readable version was missing. That is unusual and led to much debate.</p></fieldset>
+<fieldset class="q"><legend>What remains to be done?</legend><button type="button" data-ok="1">To understand the proofs</button><button type="button" data-ok="0">To check a few more zeros</button>
+      <p class="why" role="status" hidden>A proof should not only convince but also explain.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>At the end of 2026 two different proofs of the Riemann hypothesis were published. Computers have checked them, and people are only beginning to understand them.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="riemann-hypothesis.html" data-finish>Finish the course</a>
+<a href="problem-06-4-the-music-of-the-primes.html">Back to “The music of the primes”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

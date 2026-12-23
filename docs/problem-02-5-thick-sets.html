@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thick sets always have patterns | Mathify</title><meta name="description" content="What was announced in 2026, and how the proof goes.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Ten great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+<section class="part"><div><h2>Patterns in numbers</h2></div>
+<ol><li value="1"><a href="problem-02-1-evenly-spaced.html" data-lesson="problem-02-1-evenly-spaced"><span class="n">1</span><span class="t">Evenly spaced numbers</span></a></li><li value="2"><a href="problem-02-2-how-many-can-you-keep.html" data-lesson="problem-02-2-how-many-can-you-keep"><span class="n">2</span><span class="t">How many can you keep?</span></a></li><li value="3"><a href="problem-02-3-sums-without-end.html" data-lesson="problem-02-3-sums-without-end"><span class="n">3</span><span class="t">Sums without end</span></a></li><li value="4"><a href="problem-02-4-patterns-in-primes.html" data-lesson="problem-02-4-patterns-in-primes"><span class="n">4</span><span class="t">Patterns in the primes</span></a></li><li value="5"><a href="problem-02-5-thick-sets.html" data-lesson="problem-02-5-thick-sets" aria-current="page"><span class="n">5</span><span class="t">Thick sets always have patterns</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All ten problems</a></p></nav>
+<main id="main" data-slug="problem-02-5-thick-sets"><p class="where"><a href="patterns-in-numbers.html">Patterns in numbers</a>, lesson 5 of 5</p><h1>Thick sets always have patterns</h1>
+
+<p>In the autumn of 2026 OpenAI published a proof, found by one of its AI models, that Erdős was right.</p>
+<section class="theorem" id="erdo-s-s-conjecture-proof-announced-in-2026"><h2>Erdős's conjecture (proof announced in 2026)</h2><p>If the sum of the <span class="a">upside-down numbers</span> of a set grows without limit, the set contains <span class="g">evenly spaced runs</span> of every length.</p></section>
+<h2>The idea: zoom in</h2>
+<p>Suppose a set has <em>no</em> evenly spaced runs of some length. Then something must be out of balance. A random set of the same size would have many runs. So this set is not random. It has a hidden rhythm.</p>
+<p>If there is a rhythm, you can zoom in. Pick out the numbers that keep the beat, for example every third number. In that smaller world the set is <strong>more crowded</strong> than before. Then you repeat this. But a share cannot rise above 100 per cent. So after some steps the game must end, and a run must appear.</p>
+<figure class="demo" data-demo="px-zoom"><figcaption>Find the step and the start at which the set is most crowded.</figcaption></figure>
+<p>This idea goes back to Roth. The hard part is the <strong>price of zooming</strong>: every step loses numbers. If you lose too many, nothing is left at the end. The new proof keeps this loss small, for runs of every length. It builds on work by James Leng, Ashwin Sah and Mehtaab Sawhney from 2024.</p>
+<h2>Has it been checked?</h2>
+<p>The conjecture itself has been checked by computer in Lean. The paper also claims an exact limit for how large a set without runs can be, and that part is not covered by the computer check. By 23 December 2026 the paper had not been published in a journal.</p>
+<h2>What is still open</h2>
+<ul><li>How large can a set without three evenly spaced numbers <em>really</em> be? The best examples and the best limits are still far apart.</li><li>How long can the colour game of lesson 1 last? For most lengths there are only rough bounds.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="behrend-s-example-1946"><h3>Behrend's example (1946)</h3><p>There are surprisingly <span class="a">large sets</span> without <span class="g">three evenly spaced numbers</span>. They come from the points on a sphere in many dimensions.</p><p class="use">So there is a limit to how good such theorems can get.</p></div></section><section class="matters"><h2>Why it matters</h2><p>It was one of the best-known questions of Erdős, and it says how little is needed for order to appear. Zooming in on a rhythm is also a way to find structure in data.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What happens when you zoom in on a hidden rhythm?</legend><button type="button" data-ok="1">The set becomes more crowded</button><button type="button" data-ok="0">The set disappears</button>
+      <p class="why" role="status" hidden>And since a share cannot pass 100 per cent, the zooming must stop.</p></fieldset>
+<fieldset class="q"><legend>What does the new theorem say about primes?</legend><button type="button" data-ok="1">It contains the Green–Tao Theorem as a special case</button><button type="button" data-ok="0">Nothing</button>
+      <p class="why" role="status" hidden>The primes are a thick set, and thickness is all that is needed.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Every thick set contains evenly spaced runs of every length. The proof zooms in on hidden rhythms again and again without losing too much.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="patterns-in-numbers.html" data-finish>Finish the course</a>
+<a href="problem-02-4-patterns-in-primes.html">Back to “Patterns in the primes”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>
