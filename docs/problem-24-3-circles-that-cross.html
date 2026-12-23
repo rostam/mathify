@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Circles that cross | Mathify</title><meta name="description" content="An upper limit.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Equal distances</h2></div>
+<ol><li value="1"><a href="problem-24-1-the-same-distance.html" data-lesson="problem-24-1-the-same-distance"><span class="n">1</span><span class="t">The same distance</span></a></li><li value="2"><a href="problem-24-2-the-trick-with-the-grid.html" data-lesson="problem-24-2-the-trick-with-the-grid"><span class="n">2</span><span class="t">The trick with the grid</span></a></li><li value="3"><a href="problem-24-3-circles-that-cross.html" data-lesson="problem-24-3-circles-that-cross" aria-current="page"><span class="n">3</span><span class="t">Circles that cross</span></a></li><li value="4"><a href="problem-24-4-different-distances.html" data-lesson="problem-24-4-different-distances"><span class="n">4</span><span class="t">Different distances</span></a></li><li value="5"><a href="problem-24-5-two-surprises.html" data-lesson="problem-24-5-two-surprises"><span class="n">5</span><span class="t">Two surprises</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-24-3-circles-that-cross"><p class="where"><a href="equal-distances.html">Equal distances</a>, lesson 3 of 5</p><h1>Circles that cross</h1>
+
+<p>How do you show that something is impossible? Draw <span class="g">a circle of radius 1</span> around each point. Two points have distance 1 exactly if one lies on the other's circle. So we count how often <span class="a">points lie on circles</span>.</p>
+<figure class="demo" data-demo="px-circles"><figcaption>Drag the points. How many pairs have distance 1?</figcaption></figure>
+<p>Two circles meet <span class="a">at most twice</span>. So for any two points there are at most two others at distance 1 from both. From this alone it follows that there cannot be all too many pairs.</p>
+<p>And it goes further, with an idea from <a href="problem-16-4-the-tin-can.html">the brick factory</a>. Regard the arcs between neighbouring points on a circle as lines of a network. If there are very many pairs, there are very many lines, and then they <strong>must cross very often</strong>. But the circles can only cross at most twice for each two. So there cannot be all that many.</p>
+<section class="theorem" id="spencer-szemere-di-and-trotter-1984"><h2>Spencer, Szemerédi and Trotter (1984)</h2><p>Among <span class="g"><span class="m"><i>n</i></span> points</span> there are at most about <span class="a"><span class="m"><i>n</i><sup>4/3</sup></span></span> pairs at distance 1.</p></section>
+<p>For a thousand points this is about 10,000 times a fixed number. For decades nobody could lower the power 4/3 even a little.</p>
+<details><summary>How a mathematician would write it</summary><p>Counting common neighbours gives <span class="m"><i>n</i><sup>3/2</sup></span>. The crossing lemma gives <span class="m"><i>n</i><sup>4/3</sup></span> (Székely, 1997). This second argument uses hardly anything about circles. For other curves with the same crossing rule, 4/3 is really attained.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="points-on-lines"><h3>Points on lines</h3><p><span class="g"><span class="m"><i>n</i></span> points and <span class="m"><i>n</i></span> lines</span> meet at most about <span class="a"><span class="m"><i>n</i><sup>4/3</sup></span></span> times, and grids really reach this.</p><p class="use">For lines the question is settled. Circles are harder.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The same argument, counting crossings, helps with bricks, with chips and with distances. A good idea pays off many times.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does it mean if a point lies on another's circle?</legend><button type="button" data-ok="1">The two have distance 1</button><button type="button" data-ok="0">The two lie at the same place</button>
+      <p class="why" role="status" hidden>The circle has radius 1.</p></fieldset>
+<fieldset class="q"><legend>How often can two circles of the same size meet?</legend><button type="button" data-ok="1">At most twice</button><button type="button" data-ok="0">As often as you like</button>
+      <p class="why" role="status" hidden>Two different circles have at most two points in common.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>With circles, a question about distances becomes one about crossings. This gives the upper limit <span class="m"><i>n</i><sup>4/3</sup></span>.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-24-4-different-distances.html" data-finish>Finish and go to “Different distances”</a>
+<a href="problem-24-2-the-trick-with-the-grid.html">Back to “The trick with the grid”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

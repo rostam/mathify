@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Few friends, many strangers | Mathify</title><meta name="description" content="Circles with clever jumps.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Friends and strangers</h2></div>
+<ol><li value="1"><a href="problem-23-1-six-guests.html" data-lesson="problem-23-1-six-guests"><span class="n">1</span><span class="t">Six guests</span></a></li><li value="2"><a href="problem-23-2-order-is-unavoidable.html" data-lesson="problem-23-2-order-is-unavoidable"><span class="n">2</span><span class="t">Order is unavoidable</span></a></li><li value="3"><a href="problem-23-3-toss-a-coin.html" data-lesson="problem-23-3-toss-a-coin"><span class="n">3</span><span class="t">Toss a coin</span></a></li><li value="4"><a href="problem-23-4-few-friends-many-strangers.html" data-lesson="problem-23-4-few-friends-many-strangers" aria-current="page"><span class="n">4</span><span class="t">Few friends, many strangers</span></a></li><li value="5"><a href="problem-23-5-closing-the-gap.html" data-lesson="problem-23-5-closing-the-gap"><span class="n">5</span><span class="t">Closing the gap</span></a></li></ol></section>
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-23-4-few-friends-many-strangers"><p class="where"><a href="friends-and-strangers.html">Friends and strangers</a>, lesson 4 of 5</p><h1>Few friends, many strangers</h1>
+
+<p>Now let the sizes differ. We fix a small number of friends, say <span class="g">3</span>, and look for a large number of strangers, <span class="a"><span class="m"><i>t</i></span></span>. How large must the party be?</p>
+<p>Good examples often come from a circle. Place the guests in a ring. Two know each other if the distance between their seats belongs to a chosen list of <span class="a">jumps</span>.</p>
+<figure class="demo" data-demo="px-ring"><figcaption>Choose a famous ring, or set your own jumps. How large are the largest groups?</figcaption></figure>
+<p>In the ring with 17 seats and jumps 1, 2, 4 and 8 there are no four mutual friends and no four mutual strangers. That is why you need 18.</p>
+<p>For three friends and very many strangers, Jeong Han Kim found out in 1995 how the number grows: like <span class="a"><span class="m"><i>t</i><sup>2</sup></span> divided by the logarithm of <span class="m"><i>t</i></span></span>. For four friends it took until 2023. Then Sam Mattheus and Jacques Verstraëte found a wonderful example from <strong>geometry</strong>: the guests are lines, and they know each other if the lines meet in a certain way.</p>
+<section class="theorem" id="kim-s-theorem-1995"><h2>Kim's Theorem (1995)</h2><p>For <span class="g">3 friends or <span class="m"><i>t</i></span> strangers</span> one needs about <span class="a"><span class="m"><i>t</i><sup>2</sup> / <i>l</i><i>o</i><i>g</i> <i>t</i></span></span> guests, up to a fixed factor.</p></section>
+
+<details><summary>How a mathematician would write it</summary><p>Ajtai, Komlós and Szemerédi showed in 1980 that <span class="m"><i>r</i>(<i>s</i>, <i>t</i>)</span> is at most a constant times <span class="m"><i>t</i><sup><i>s</i>−1</sup> / (<i>l</i><i>o</i><i>g</i> <i>t</i>)<sup><i>s</i>−2</sup></span>. For <span class="m"><i>s</i> = 4</span>, Mattheus and Verstraëte reached <span class="m"><i>t</i><sup>3</sup> / (<i>l</i><i>o</i><i>g</i> <i>t</i>)<sup>4</sup></span> from below.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-paley-networks"><h3>The Paley networks</h3><p>Join two seats if their distance is <span class="a">a square</span> when divided by <span class="g">a suitable prime</span>. This looks like chance but is fixed.</p><p class="use">With 17 seats one gets exactly the jumps 1, 2, 4 and 8.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Pure chance is good, but geometry can be even better. The best results of recent years combine both.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why are 17 guests not enough for four and four?</legend><button type="button" data-ok="1">There is a ring of 17 without such a group</button><button type="button" data-ok="0">17 is a prime number</button>
+      <p class="why" role="status" hidden>The ring is the example that avoids both.</p></fieldset>
+<fieldset class="q"><legend>Where did the breakthrough for four friends come from?</legend><button type="button" data-ok="1">From geometry</button><button type="button" data-ok="0">From tossing coins</button>
+      <p class="why" role="status" hidden>Lines and points form networks with few friends in common and yet many lines.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>If the group of friends is small and that of strangers large, good examples come from rings and from geometry.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-23-5-closing-the-gap.html" data-finish>Finish and go to “Closing the gap”</a>
+<a href="problem-23-3-toss-a-coin.html">Back to “Toss a coin”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black and white | Mathify</title><meta name="description" content="Barnette's extra condition.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Round trips on solids</h2></div>
+<ol><li value="1"><a href="problem-26-1-hamiltons-game.html" data-lesson="problem-26-1-hamiltons-game"><span class="n">1</span><span class="t">Hamilton's game</span></a></li><li value="2"><a href="problem-26-2-every-edge-once.html" data-lesson="problem-26-2-every-edge-once"><span class="n">2</span><span class="t">Every edge once</span></a></li><li value="3"><a href="problem-26-3-round-trips-and-colours.html" data-lesson="problem-26-3-round-trips-and-colours"><span class="n">3</span><span class="t">Round trips and colours</span></a></li><li value="4"><a href="problem-26-4-black-and-white.html" data-lesson="problem-26-4-black-and-white" aria-current="page"><span class="n">4</span><span class="t">Black and white</span></a></li><li value="5"><a href="problem-26-5-two-trees.html" data-lesson="problem-26-5-two-trees"><span class="n">5</span><span class="t">Two trees</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-26-4-black-and-white"><p class="where"><a href="round-trips.html">Round trips on solids</a>, lesson 4 of 5</p><h1>Black and white</h1>
+
+<p>What was wrong with Tutte's solid? It contains faces with an <span class="a">odd</span> number of corners, for example pentagons. In 1969 David Barnette asked what happens if one forbids them: <strong>every face should have 4, 6, 8 or another even number of corners.</strong></p>
+<p>Then the corners can be coloured <span class="g">black and white</span> so that every edge goes from black to white. On the cube this works. On Hamilton's solid with its pentagons it does not.</p>
+<figure class="demo" data-demo="px-checker"><figcaption>Choose a solid. Can its corners be coloured black and white?</figcaption></figure>
+
+<section class="theorem" id="even-faces"><h2>Even faces</h2><p>A network <span class="g">without crossings</span> can be coloured black and white exactly if <span class="a">every face has an even number of corners</span>.</p></section>
+<p>If also three edges meet at each corner, then even the <strong>faces</strong> can be coloured with only three colours, as you can see in the figure. So these solids are especially orderly.</p>
+<p>Barnette suspected: every such solid has a round trip. For more than 50 years this was checked in many cases. It was right for all solids with up to 90 corners, and for those with small faces.</p>
+<details><summary>How a mathematician would write it</summary><p>Barnette's conjecture: every cubic, bipartite, planar, 3-connected graph is Hamiltonian. For planar cubic graphs, bipartite is equivalent to the faces being 3-colourable. Goodey (1975) treated the case of faces with 4 or 6 sides.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="equally-many-of-both"><h3>Equally many of both</h3><p>If there is a round trip and the corners are <span class="g">black and white</span>, there are <span class="a">equally many</span> of both.</p><p class="use">This is a quick test: with unequal numbers you can stop searching at once.</p></div></section><section class="matters"><h2>Why it matters</h2><p>If a conjecture fails, one asks which extra condition would save it. This is how good new questions arise.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What did Barnette demand in addition?</legend><button type="button" data-ok="1">All faces have an even number of corners</button><button type="button" data-ok="0">All faces are triangles</button>
+      <p class="why" role="status" hidden>A triangle has an odd number of corners.</p></fieldset>
+<fieldset class="q"><legend>Why does black and white fail on a pentagon?</legend><button type="button" data-ok="1">Going round, the colours would not match at the end</button><button type="button" data-ok="0">A pentagon has too few corners</button>
+      <p class="why" role="status" hidden>Black, white, black, white, black: then the last and the first are the same.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Barnette suspected that a round trip exists whenever all faces are even and three edges meet at each corner.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-26-5-two-trees.html" data-finish>Finish and go to “Two trees”</a>
+<a href="problem-26-3-round-trips-and-colours.html">Back to “Round trips and colours”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

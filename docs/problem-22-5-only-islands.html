@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Only islands | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Islands of primes</h2></div>
+<ol><li value="1"><a href="problem-22-1-gaps-between-primes.html" data-lesson="problem-22-1-gaps-between-primes"><span class="n">1</span><span class="t">Gaps between primes</span></a></li><li value="2"><a href="problem-22-2-numbers-in-a-plane.html" data-lesson="problem-22-2-numbers-in-a-plane"><span class="n">2</span><span class="t">Numbers in a plane</span></a></li><li value="3"><a href="problem-22-3-the-walk.html" data-lesson="problem-22-3-the-walk"><span class="n">3</span><span class="t">The walk</span></a></li><li value="4"><a href="problem-22-4-a-pattern-of-holes.html" data-lesson="problem-22-4-a-pattern-of-holes"><span class="n">4</span><span class="t">A pattern of holes</span></a></li><li value="5"><a href="problem-22-5-only-islands.html" data-lesson="problem-22-5-only-islands" aria-current="page"><span class="n">5</span><span class="t">Only islands</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-22-5-only-islands"><p class="where"><a href="prime-islands.html">Islands of primes</a>, lesson 5 of 5</p><h1>Only islands</h1>
+
+
+<section class="theorem" id="the-gaussian-moat-announced-in-2026"><h2>The Gaussian moat (announced in 2026)</h2><p>For <span class="a">every step length</span> the <span class="g">Gaussian primes</span> fall into islands, and <span class="a">no island has more than a fixed number of stones</span>.</p></section>
+<p>So nobody can walk to infinity, whether starting in the middle or anywhere else. The theorem says even more than was asked: for each step length there is one common limit for the size of <strong>all</strong> islands.</p>
+<figure class="demo" data-demo="px-islands"><figcaption>Choose a place and a step length. Each island has its own colour.</figcaption></figure>
+<h2>A walker who gives too much away</h2>
+<p>The proof shows that a finite sieve can cut every way. Suppose somebody walked to infinity and avoided all the holes of the sieve. Look at the way at <span class="g">a randomly chosen moment</span>. From the avoided holes one learns something about the place, a little from each prime. For a very long way these pieces of <span class="a">information</span> add up to more than there can be. <strong>So such a way does not exist.</strong></p>
+<p>And because the sieve repeats, there is only a limited number of different islands. This gives the common limit.</p>
+<h2>Has it been checked?</h2>
+<p>The theorem has been checked by computer in Lean. According to MathWorld, others have repeated the check independently. Bogdan Grechuk has explained the result for a wide audience. We found no full review by experts by 23 December 2026.</p>
+<h2>What is still open</h2>
+<ul><li>How large can the islands become? The proof gives no number for a given step length.</li><li>How wide are the moats at a given distance from the middle?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="information-has-a-limit-shannon-1948"><h3>Information has a limit (Shannon, 1948)</h3><p>A choice among <span class="g"><span class="m"><i>N</i></span> possibilities</span> carries at most <span class="a"><span class="m"><i>l</i><i>o</i><i>g</i><sub>2</sub> <i>N</i></span> bits</span> of information.</p><p class="use">On this rest data compression, mobile phones and the proof of this course.</p></div></section><section class="matters"><h2>Why it matters</h2><p>"Information" was invented for telephone lines. Today it proves theorems about primes. Good ideas do not stay in their own field.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does the theorem say about the islands?</legend><button type="button" data-ok="1">For each step length there is a limit for their size</button><button type="button" data-ok="0">There are only finitely many islands</button>
+      <p class="why" role="status" hidden>There are infinitely many islands, but each is small.</p></fieldset>
+<fieldset class="q"><legend>How does the proof lead to a contradiction?</legend><button type="button" data-ok="1">An endless way would give away too much information</button><button type="button" data-ok="0">An endless way would cross itself</button>
+      <p class="why" role="status" hidden>Information can be measured, and here there would be more of it than possible.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from 2026 the Gaussian primes consist only of islands, for every step length. A repeating sieve separates them.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="prime-islands.html" data-finish>Finish the course</a>
+<a href="problem-22-4-a-pattern-of-holes.html">Back to “A pattern of holes”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seven shuffles | Mathify</title><meta name="description" content="The most famous answer.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Shuffling cards</h2></div>
+<ol><li value="1"><a href="problem-28-1-how-mixed-is-mixed.html" data-lesson="problem-28-1-how-mixed-is-mixed"><span class="n">1</span><span class="t">How mixed is mixed?</span></a></li><li value="2"><a href="problem-28-2-measuring-order.html" data-lesson="problem-28-2-measuring-order"><span class="n">2</span><span class="t">Measuring order</span></a></li><li value="3"><a href="problem-28-3-seven-shuffles.html" data-lesson="problem-28-3-seven-shuffles" aria-current="page"><span class="n">3</span><span class="t">Seven shuffles</span></a></li><li value="4"><a href="problem-28-4-pairs-and-coins.html" data-lesson="problem-28-4-pairs-and-coins"><span class="n">4</span><span class="t">Pairs and coins</span></a></li><li value="5"><a href="problem-28-5-as-fast-as-possible.html" data-lesson="problem-28-5-as-fast-as-possible"><span class="n">5</span><span class="t">As fast as possible</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-28-3-seven-shuffles"><p class="where"><a href="shuffling-cards.html">Shuffling cards</a>, lesson 3 of 5</p><h1>Seven shuffles</h1>
+
+<p>Back to the real riffle. In 1992 Dave Bayer and Persi Diaconis calculated exactly how well a deck is mixed after each shuffle. Diaconis had been a magician before he became a mathematician.</p>
+<p>They count <span class="a">rising runs</span>. Lay down the deck and look for card 1, then card 2 behind it, then card 3 behind that, and so on until you must start again at the front. In the old order there is <span class="g">one</span> run. A riffle can at most <span class="a">double</span> the number of runs.</p>
+<figure class="demo" data-demo="px-cutoff"><figcaption>Choose the number of shuffles and the size of the deck. How far are you from the perfect mix?</figcaption></figure>
+
+<section class="theorem" id="seven-shuffles-bayer-and-diaconis-1992"><h2>Seven shuffles (Bayer and Diaconis, 1992)</h2><p>For <span class="g">52 cards</span> the distance stays near 100 percent for four shuffles, and then it falls: after <span class="a">7 riffles</span> it is 33 percent, and with each further one it is about half as large.</p></section>
+<p>So "seven shuffles are enough" is a good rule. It is striking how <strong>sudden</strong> this is. For a long time nearly nothing happens, and then quickly nearly everything. This is called a cutoff, a relative of <a href="problem-27-2-the-sudden-change.html">the threshold</a>.</p>
+<details><summary>How a mathematician would write it</summary><p>After <span class="m"><i>k</i></span> riffles an order with <span class="m"><i>r</i></span> rising runs has probability <span class="m"><i>C</i>(2<sup><i>k</i></sup> + <i>n</i> − <i>r</i>, <i>n</i>) / 2<sup><i>k</i><i>n</i></sup></span>. The Eulerian numbers count the orders with <span class="m"><i>r</i></span> runs. The cutoff lies at about <span class="m">(3/2) <i>l</i><i>o</i><i>g</i><sub>2</sub> <i>n</i></span> riffles.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="too-few-shuffles"><h3>Too few shuffles</h3><p>After <span class="g"><span class="m"><i>k</i></span> riffles</span> at most <span class="a"><span class="m">2<sup><i>k</i></sup></span> rising runs</span> are possible. A deck in random order has about half as many runs as cards.</p><p class="use">For 52 cards this is about 26. So fewer than 5 riffles can never be enough.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Casinos changed their machines after such studies. One machine, tested by Diaconis and Susan Holmes, left so much order that one could guess more than nine cards correctly on average.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does a riffle do with the number of runs?</legend><button type="button" data-ok="1">It doubles it at most</button><button type="button" data-ok="0">It always halves it</button>
+      <p class="why" role="status" hidden>So after 5 riffles there are at most 32 runs, too few for most orders.</p></fieldset>
+<fieldset class="q"><legend>What is a cutoff?</legend><button type="button" data-ok="1">For a long time little happens and then all at once much</button><button type="button" data-ok="0">The deck is cut into two halves</button>
+      <p class="why" role="status" hidden>It is like with the threshold in percolation.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>After seven riffles a deck of 52 cards is well mixed. Before that surprisingly much of the old order remains.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-28-4-pairs-and-coins.html" data-finish>Finish and go to “Pairs and coins”</a>
+<a href="problem-28-2-measuring-order.html">Back to “Measuring order”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

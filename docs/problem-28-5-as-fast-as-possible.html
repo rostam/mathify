@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>As fast as possible | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Shuffling cards</h2></div>
+<ol><li value="1"><a href="problem-28-1-how-mixed-is-mixed.html" data-lesson="problem-28-1-how-mixed-is-mixed"><span class="n">1</span><span class="t">How mixed is mixed?</span></a></li><li value="2"><a href="problem-28-2-measuring-order.html" data-lesson="problem-28-2-measuring-order"><span class="n">2</span><span class="t">Measuring order</span></a></li><li value="3"><a href="problem-28-3-seven-shuffles.html" data-lesson="problem-28-3-seven-shuffles"><span class="n">3</span><span class="t">Seven shuffles</span></a></li><li value="4"><a href="problem-28-4-pairs-and-coins.html" data-lesson="problem-28-4-pairs-and-coins"><span class="n">4</span><span class="t">Pairs and coins</span></a></li><li value="5"><a href="problem-28-5-as-fast-as-possible.html" data-lesson="problem-28-5-as-fast-as-possible" aria-current="page"><span class="n">5</span><span class="t">As fast as possible</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-28-5-as-fast-as-possible"><p class="where"><a href="shuffling-cards.html">Shuffling cards</a>, lesson 5 of 5</p><h1>As fast as possible</h1>
+
+<p>How many Thorp shuffles does the whole deck need? For <span class="g"><span class="m">2<sup><i>d</i></sup></span> cards</span> the first good answer was <span class="a"><span class="m"><i>d</i><sup>44</sup></span></span>. That was in 2005, by Ben Morris. For 1,024 cards this would be a number with 45 digits. Then the power sank: 29, 4, 3. And on 3 October 2026 Yunjiang Jiang published 5/3.</p>
+<section class="theorem" id="thorp-s-shuffle-announced-in-2026"><h2>Thorp's shuffle (announced in 2026)</h2><p>For decks of <span class="g"><span class="m">2<sup><i>d</i></sup></span> cards</span> <span class="a">a fixed number times <span class="m"><i>d</i></span></span> shuffles are enough.</p></section>
+<p>It cannot be done essentially faster, as a count shows.</p>
+<figure class="demo" data-demo="px-bits"><figcaption>Choose the size of the deck. How many shuffles are needed at the very least?</figcaption></figure>
+<p>Each shuffle uses one coin toss per pair. After few shuffles there are fewer sequences of tosses than orders. Then <strong>not all orders can occur</strong>. From this it follows that one needs at least about <span class="a"><span class="m">2<i>d</i></span></span> shuffles.</p>
+<h2>First most, then all</h2>
+<p>The proof has two stages. First it shows that after about 200 times <span class="m"><i>d</i></span> shuffles <span class="g">seven eighths of the cards</span> lie nearly at random. In the second stage it transfers this to the whole deck, with the theory of symmetries.</p>
+<h2>Has it been checked?</h2>
+<p>The theorem has been checked by computer in Lean. We found no comments by experts by 23 December 2026. The number in the proof is <span class="a">1,600 times <span class="m"><i>d</i></span></span>. For a real deck that is far more than necessary. The theorem says how the number <strong>grows</strong>, not how often you should shuffle at home.</p>
+<h2>What is still open</h2>
+<ul><li>How large is the fixed number really? Between 2 and 1,600 nearly everything is possible.</li><li>What about decks whose size is not a power of two, such as 52?</li><li>Is there a cutoff here too?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="counting-is-enough"><h3>Counting is enough</h3><p>With <span class="g"><span class="m"><i>t</i></span> coin tosses</span> one can reach at most <span class="a"><span class="m">2<sup><i>t</i></sup></span> different orders</span>.</p><p class="use">For 52 cards one therefore needs at least 226 tosses, however clever the method.</p></div></section><section class="matters"><h2>Why it matters</h2><p>From the power 44 to the power 1: this is how progress often looks. First someone shows that it works at all. Then it gets better step by step.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why are fewer than about <span class="m">2<i>d</i></span> shuffles not enough?</legend><button type="button" data-ok="1">There are too few coin tosses for all the orders</button><button type="button" data-ok="0">The cards get too warm</button>
+      <p class="why" role="status" hidden>A simple count is enough for this.</p></fieldset>
+<fieldset class="q"><legend>What does the number 1,600 mean for card players?</legend><button type="button" data-ok="1">Hardly anything, for it is only a rough upper limit</button><button type="button" data-ok="0">One must shuffle 1,600 times</button>
+      <p class="why" role="status" hidden>The proof was not aimed at a good number.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from 2026 Thorp's shuffle mixes as fast as is conceivable, up to a fixed factor. This holds for decks with a power of two of cards.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="shuffling-cards.html" data-finish>Finish the course</a>
+<a href="problem-28-4-pairs-and-coins.html">Back to “Pairs and coins”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

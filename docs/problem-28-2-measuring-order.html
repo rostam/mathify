@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measuring order | Mathify</title><meta name="description" content="A bet against the dealer.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Shuffling cards</h2></div>
+<ol><li value="1"><a href="problem-28-1-how-mixed-is-mixed.html" data-lesson="problem-28-1-how-mixed-is-mixed"><span class="n">1</span><span class="t">How mixed is mixed?</span></a></li><li value="2"><a href="problem-28-2-measuring-order.html" data-lesson="problem-28-2-measuring-order" aria-current="page"><span class="n">2</span><span class="t">Measuring order</span></a></li><li value="3"><a href="problem-28-3-seven-shuffles.html" data-lesson="problem-28-3-seven-shuffles"><span class="n">3</span><span class="t">Seven shuffles</span></a></li><li value="4"><a href="problem-28-4-pairs-and-coins.html" data-lesson="problem-28-4-pairs-and-coins"><span class="n">4</span><span class="t">Pairs and coins</span></a></li><li value="5"><a href="problem-28-5-as-fast-as-possible.html" data-lesson="problem-28-5-as-fast-as-possible"><span class="n">5</span><span class="t">As fast as possible</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-28-2-measuring-order"><p class="where"><a href="shuffling-cards.html">Shuffling cards</a>, lesson 2 of 5</p><h1>Measuring order</h1>
+
+<p>How do you measure how well a deck is mixed? With <span class="a">a bet</span>. Someone knows the old order and may bet on the new one. If all orders are equally likely, there is no advantage. <strong>The greatest possible advantage tells how badly the deck is mixed.</strong></p>
+<p>Let us look at a tiny deck with 4 cards and a very simple shuffle: take the top card and put it <span class="g">anywhere</span>. There are 24 orders.</p>
+<figure class="demo" data-demo="px-orders"><figcaption>Shuffle step by step. How likely is each of the 24 orders?</figcaption></figure>
+<p>At first a single bar has everything. Then the bars even out. The number below shows <span class="a">the distance</span> from the perfect mix, from 100 percent down to 0.</p>
+<section class="theorem" id="top-card-to-a-random-place-aldous-and-diaconis-1986"><h2>Top card to a random place (Aldous and Diaconis, 1986)</h2><p>A deck of <span class="g"><span class="m"><i>n</i></span> cards</span> is well mixed with this shuffle after about <span class="a"><span class="m"><i>n</i> × <i>l</i><i>n</i> <i>n</i></span></span> steps.</p></section>
+<p>The proof is a gem. Watch the card at the very bottom. It slowly rises, since cards are put below it. And <strong>all orders of the cards below it are equally likely</strong>. When it has come to the top and is itself put somewhere at random, everything is perfectly mixed.</p>
+<details><summary>How a mathematician would write it</summary><p>The distance is the total variation: half the sum of <span class="m">|<i>P</i>(<i>g</i>) − 1/<i>n</i>!|</span> over all orders <span class="m"><i>g</i></span>. For 52 cards the expected time until the bottom card has risen and been inserted is about 236 steps.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-coupon-collector"><h3>The coupon collector</h3><p>If <span class="g"><span class="m"><i>n</i></span> different pictures</span> come at random in packets, you need about <span class="a"><span class="m"><i>n</i> × <i>l</i><i>n</i> <i>n</i></span> packets</span> until you have all.</p><p class="use">It is the same calculation as for the bottom card.</p></div></section><section class="matters"><h2>Why it matters</h2><p>"How far is this from pure chance?" is asked wherever computers simulate something: in physics, in medicine and in forecasts.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does the distance measure?</legend><button type="button" data-ok="1">The greatest advantage in a bet</button><button type="button" data-ok="0">The number of cards that lie in the wrong place</button>
+      <p class="why" role="status" hidden>With distance 0 nobody can bet better than by chance.</p></fieldset>
+<fieldset class="q"><legend>Why does one watch the bottom card?</legend><button type="button" data-ok="1">The cards below it are perfectly mixed</button><button type="button" data-ok="0">It is the most valuable</button>
+      <p class="why" role="status" hidden>When it reaches the top, this is true for the whole deck.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>The distance from the perfect mix is the greatest advantage in a bet. With a very simple shuffle one can follow exactly how it falls.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-28-3-seven-shuffles.html" data-finish>Finish and go to “Seven shuffles”</a>
+<a href="problem-28-1-how-mixed-is-mixed.html">Back to “How mixed is mixed?”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

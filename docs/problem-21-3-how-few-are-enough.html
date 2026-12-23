@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How few are enough? | Mathify</title><meta name="description" content="The search for the shortest sum.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Egyptian fractions</h2></div>
+<ol><li value="1"><a href="problem-21-1-sharing-bread.html" data-lesson="problem-21-1-sharing-bread"><span class="n">1</span><span class="t">Sharing bread</span></a></li><li value="2"><a href="problem-21-2-the-greedy-way.html" data-lesson="problem-21-2-the-greedy-way"><span class="n">2</span><span class="t">The greedy way</span></a></li><li value="3"><a href="problem-21-3-how-few-are-enough.html" data-lesson="problem-21-3-how-few-are-enough" aria-current="page"><span class="n">3</span><span class="t">How few are enough?</span></a></li><li value="4"><a href="problem-21-4-almost-one.html" data-lesson="problem-21-4-almost-one"><span class="n">4</span><span class="t">Almost one</span></a></li><li value="5"><a href="problem-21-5-as-short-as-possible.html" data-lesson="problem-21-5-as-short-as-possible"><span class="n">5</span><span class="t">As short as possible</span></a></li></ol></section>
+
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-21-3-how-few-are-enough"><p class="where"><a href="egyptian-fractions.html">Egyptian fractions</a>, lesson 3 of 5</p><h1>How few are enough?</h1>
+
+<p>Let us count more carefully. For each fraction we look for <span class="a">the smallest number of pieces</span>. For small denominators a computer can find it by trying.</p>
+<figure class="demo" data-demo="px-fewest"><figcaption>Choose a denominator. How many pieces does each fraction need?</figcaption></figure>
+<p>Most fractions need only two or three pieces. A few are stubborn. Up to a denominator of 10 nothing needs more than three. The first that needs four is 8/11.</p>
+<section class="theorem" id="two-pieces"><h2>Two pieces</h2><p><span class="g"><span class="m"><i>a</i>/<i>b</i></span></span> is a sum of two unit fractions exactly if <span class="a">two different divisors of <span class="m"><i>b</i></span></span> add up to a multiple of <span class="m"><i>a</i></span>, after the fraction has been shortened.</p></section>
+<p>Even seemingly small questions are hard here. In 1948 Paul Erdős and Ernst Straus asked whether 4/n is always a sum of <strong>three</strong> unit fractions. It has been checked for all n up to a 1 with 17 zeros. A proof is still missing.</p>
+<p>In this course we ask about the worst case. Fix the denominator. Which numerator needs the most pieces, and how many?</p>
+<details><summary>How a mathematician would write it</summary><p><span class="m"><i>N</i>(<i>a</i>, <i>b</i>)</span> is the smallest number of terms for <span class="m"><i>a</i>/<i>b</i></span>. The worst case is <span class="m"><i>N</i>(<i>b</i>)</span>, the maximum over all <span class="m"><i>a</i></span> from 1 to <span class="m"><i>b</i> − 1</span>. In 1950 Erdős showed that <span class="m"><i>N</i>(<i>b</i>)</span> is at most about <span class="m"><i>l</i><i>o</i><i>g</i> <i>b</i> / <i>l</i><i>o</i><i>g</i> <i>l</i><i>o</i><i>g</i> <i>b</i></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="croot-s-theorem-2003"><h3>Croot's Theorem (2003)</h3><p>If you colour the whole numbers from 2 on with <span class="a">finitely many colours</span>, some colour contains <span class="g">different unit fractions that add up to 1</span>.</p><p class="use">Erdős and Graham had asked for this. Later Thomas Bloom showed that every set that is thick enough contains such a sum.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The question of the shortest description turns up everywhere in mathematics and computing, from compressing pictures to planning routes.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What is the first fraction that needs four pieces?</legend><button type="button" data-ok="1">8/11</button><button type="button" data-ok="0">1/2</button>
+      <p class="why" role="status" hidden>1/2 is itself a single piece.</p></fieldset>
+<fieldset class="q"><legend>What do Erdős and Straus ask?</legend><button type="button" data-ok="1">Whether 4/n always needs at most three pieces</button><button type="button" data-ok="0">Whether every fraction needs three pieces</button>
+      <p class="why" role="status" hidden>8/11 already needs four. Their question is only about fractions with 4 on top.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Most fractions need few pieces, but some are stubborn. We ask how many the worst fraction with a given denominator needs.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-21-4-almost-one.html" data-finish>Finish and go to “Almost one”</a>
+<a href="problem-21-2-the-greedy-way.html">Back to “The greedy way”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

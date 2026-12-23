@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Almost one | Mathify</title><meta name="description" content="Why some fractions are stubborn.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Egyptian fractions</h2></div>
+<ol><li value="1"><a href="problem-21-1-sharing-bread.html" data-lesson="problem-21-1-sharing-bread"><span class="n">1</span><span class="t">Sharing bread</span></a></li><li value="2"><a href="problem-21-2-the-greedy-way.html" data-lesson="problem-21-2-the-greedy-way"><span class="n">2</span><span class="t">The greedy way</span></a></li><li value="3"><a href="problem-21-3-how-few-are-enough.html" data-lesson="problem-21-3-how-few-are-enough"><span class="n">3</span><span class="t">How few are enough?</span></a></li><li value="4"><a href="problem-21-4-almost-one.html" data-lesson="problem-21-4-almost-one" aria-current="page"><span class="n">4</span><span class="t">Almost one</span></a></li><li value="5"><a href="problem-21-5-as-short-as-possible.html" data-lesson="problem-21-5-as-short-as-possible"><span class="n">5</span><span class="t">As short as possible</span></a></li></ol></section>
+
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-21-4-almost-one"><p class="where"><a href="egyptian-fractions.html">Egyptian fractions</a>, lesson 4 of 5</p><h1>Almost one</h1>
+
+<p>How close to 1 can you get with few pieces, without reaching it? Start with 1/2. Then add the largest piece that still leaves a gap: 1/3. Then 1/7. Then 1/43.</p>
+<figure class="demo" data-demo="px-closer"><figcaption>Add pieces. How large is the gap that remains?</figcaption></figure>
+<p>The gaps are <span class="a">1/2, 1/6, 1/42, 1/1806</span>. Each is about the <strong>square</strong> of the one before. So the denominators explode: with five pieces the gap is already smaller than one in three million.</p>
+<section class="theorem" id="nobody-gets-closer-curtiss-1922"><h2>Nobody gets closer (Curtiss, 1922)</h2><p>With <span class="a"><span class="m"><i>k</i></span> different unit fractions</span> whose sum is below 1, <span class="g">1/2 + 1/3 + 1/7 + 1/43 + …</span> comes closest to 1.</p></section>
+<p>Now turn this round. The fraction <span class="g"><span class="m">(<i>b</i>−1)/<i>b</i></span></span> is close to 1, for its gap is only 1/b. If b is huge, few pieces cannot do it: with k pieces the gap cannot be that small. So this fraction <strong>must</strong> need more and more pieces when b grows.</p>
+<p>But slowly! With 10 pieces one could already reach gaps with hundreds of zeros. This very slow growth is called the <span class="a">double logarithm</span>: take the number of digits, and then of that the number of digits.</p>
+<details><summary>How a mathematician would write it</summary><p>Sylvester's sequence is <span class="m"><i>s</i><sub>1</sub> = 2</span> and <span class="m"><i>s</i><sub><i>k</i>+1</sub> = <i>s</i><sub><i>k</i></sub>(<i>s</i><sub><i>k</i></sub> − 1) + 1</span>. The first <span class="m"><i>k</i></span> terms give <span class="m">1 − 1/(<i>s</i><sub><i>k</i>+1</sub> − 1)</span>. Since <span class="m"><i>s</i><sub><i>k</i></sub></span> grows doubly exponentially, <span class="m"><i>N</i>(<i>b</i>) ≥ <i>c</i> <i>l</i><i>o</i><i>g</i> <i>l</i><i>o</i><i>g</i> <i>b</i></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="sylvester-s-numbers"><h3>Sylvester's numbers</h3><p>The numbers <span class="a">2, 3, 7, 43, 1807, …</span> have <span class="g">no common prime factors</span> with one another.</p><p class="use">Each is the product of all the earlier ones plus 1. This gives a new proof that there are infinitely many primes.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Such a lower limit is worth gold. It says: do not search any further, for it cannot be done with fewer.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What gap remains after 1/2 + 1/3 + 1/7?</legend><button type="button" data-ok="1">1/42</button><button type="button" data-ok="0">1/12</button>
+      <p class="why" role="status" hidden>The sum is 41/42.</p></fieldset>
+<fieldset class="q"><legend>Why does 999/1000 need several pieces?</legend><button type="button" data-ok="1">With few pieces you cannot come that close to 1</button><button type="button" data-ok="0">Because 1000 is an even number</button>
+      <p class="why" role="status" hidden>With three pieces the gap is at least 1/42.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>With few unit fractions you cannot come arbitrarily close to 1. So some fractions need more and more pieces, though the number grows very slowly.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-21-5-as-short-as-possible.html" data-finish>Finish and go to “As short as possible”</a>
+<a href="problem-21-3-how-few-are-enough.html">Back to “How few are enough?”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

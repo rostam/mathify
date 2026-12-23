@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Round trips and colours | Mathify</title><meta name="description" content="Tait's beautiful mistake.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Round trips on solids</h2></div>
+<ol><li value="1"><a href="problem-26-1-hamiltons-game.html" data-lesson="problem-26-1-hamiltons-game"><span class="n">1</span><span class="t">Hamilton's game</span></a></li><li value="2"><a href="problem-26-2-every-edge-once.html" data-lesson="problem-26-2-every-edge-once"><span class="n">2</span><span class="t">Every edge once</span></a></li><li value="3"><a href="problem-26-3-round-trips-and-colours.html" data-lesson="problem-26-3-round-trips-and-colours" aria-current="page"><span class="n">3</span><span class="t">Round trips and colours</span></a></li><li value="4"><a href="problem-26-4-black-and-white.html" data-lesson="problem-26-4-black-and-white"><span class="n">4</span><span class="t">Black and white</span></a></li><li value="5"><a href="problem-26-5-two-trees.html" data-lesson="problem-26-5-two-trees"><span class="n">5</span><span class="t">Two trees</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-26-3-round-trips-and-colours"><p class="where"><a href="round-trips.html">Round trips on solids</a>, lesson 3 of 5</p><h1>Round trips and colours</h1>
+
+<p>Why did people look for round trips on solids? Because of <strong>maps</strong>. In 1852 the question arose whether four colours are enough to colour every map so that neighbouring countries differ.</p>
+<p>In 1884 Peter Tait had an idea. If there is <span class="g">a round trip</span> along the borders, it divides the map into an inside and an outside. Inside, the countries form a chain that branches but never closes. So <span class="a">two colours</span> are enough there. Outside, two others are. Together that makes <span class="a">four</span>.</p>
+<figure class="demo" data-demo="px-tait"><figcaption>Choose a map. The round trip divides it into inside and outside.</figcaption></figure>
+<p>Tait claimed: every such solid has a round trip. Then the four-colour theorem would be proved! For 62 years nobody found a mistake, but nobody found a proof either.</p>
+<section class="theorem" id="tutte-s-counterexample-1946"><h2>Tutte's counterexample (1946)</h2><p>There is <span class="g">a solid with 46 corners</span>, three edges at each, that has <span class="a">no round trip</span>.</p></section>
+<p>William Tutte, who had cracked German ciphers in the war, built it from three equal pieces. Each piece allows a trip only in certain ways, and the three do not fit together. So Tait's way to the four colours was closed. They were proved in 1976 by other means.</p>
+<details><summary>How a mathematician would write it</summary><p>By Steinitz's theorem, networks of convex solids are exactly the planar 3-connected graphs. Tait conjectured that all cubic ones are Hamiltonian. The smallest counterexamples have 38 vertices.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="four-connections-are-enough-tutte-1956"><h3>Four connections are enough (Tutte, 1956)</h3><p>If a network can be drawn without crossings, and one must remove <span class="a">at least four</span> dots to break it apart, then it has <span class="g">a round trip</span>.</p><p class="use">So the trouble lies only with solids where three dots are enough.</p></div></section><section class="matters"><h2>Why it matters</h2><p>A failed proof is not worthless. Tait's idea and Tutte's answer founded a part of the theory of networks.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How does a round trip give four colours?</legend><button type="button" data-ok="1">Two colours inside and two others outside</button><button type="button" data-ok="0">One colour for each edge</button>
+      <p class="why" role="status" hidden>Inside and outside the countries never form a closed ring.</p></fieldset>
+<fieldset class="q"><legend>What did Tutte show?</legend><button type="button" data-ok="1">Some solids have no round trip</button><button type="button" data-ok="0">Four colours are not enough</button>
+      <p class="why" role="status" hidden>Four colours are always enough. Only Tait's way of proving it failed.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>A round trip along the borders gives a colouring with four colours. But not every solid has such a trip.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-26-4-black-and-white.html" data-finish>Finish and go to “Black and white”</a>
+<a href="problem-26-2-every-edge-once.html">Back to “Every edge once”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

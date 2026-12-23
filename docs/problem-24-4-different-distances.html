@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Different distances | Mathify</title><meta name="description" content="The other question.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Equal distances</h2></div>
+<ol><li value="1"><a href="problem-24-1-the-same-distance.html" data-lesson="problem-24-1-the-same-distance"><span class="n">1</span><span class="t">The same distance</span></a></li><li value="2"><a href="problem-24-2-the-trick-with-the-grid.html" data-lesson="problem-24-2-the-trick-with-the-grid"><span class="n">2</span><span class="t">The trick with the grid</span></a></li><li value="3"><a href="problem-24-3-circles-that-cross.html" data-lesson="problem-24-3-circles-that-cross"><span class="n">3</span><span class="t">Circles that cross</span></a></li><li value="4"><a href="problem-24-4-different-distances.html" data-lesson="problem-24-4-different-distances" aria-current="page"><span class="n">4</span><span class="t">Different distances</span></a></li><li value="5"><a href="problem-24-5-two-surprises.html" data-lesson="problem-24-5-two-surprises"><span class="n">5</span><span class="t">Two surprises</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-24-4-different-distances"><p class="where"><a href="equal-distances.html">Equal distances</a>, lesson 4 of 5</p><h1>Different distances</h1>
+
+<p>Erdős asked a second question in the same paper. How many <strong>different</strong> distances are there at least? If you throw points at random, all distances differ. But in an orderly arrangement many are equal.</p>
+<figure class="demo" data-demo="px-distinct"><figcaption>Choose an arrangement. How many different distances occur?</figcaption></figure>
+<p><span class="g">A row</span> of n points has only <span class="a">n − 1</span> different distances. A square grid does a bit better, because the same sums of squares occur again and again. Erdős suspected that no arrangement can do much better than the grid.</p>
+<p>For 64 years people pushed the limit up bit by bit. In 2010 Larry Guth and Nets Katz came with a surprise. They turned the question into one about <span class="g">lines in space</span> and cut the space with curved surfaces.</p>
+<section class="theorem" id="guth-and-katz-2010"><h2>Guth and Katz (2010)</h2><p><span class="g"><span class="m"><i>n</i></span> points in the plane</span> always have at least about <span class="a"><span class="m"><i>n</i> / <i>l</i><i>o</i><i>g</i> <i>n</i></span></span> different distances.</p></section>
+<p>A finer question remained: is there always <strong>a single point</strong> from which one already sees nearly so many different distances?</p>
+<details><summary>How a mathematician would write it</summary><p>The grid gives about <span class="m"><i>n</i> / √(<i>l</i><i>o</i><i>g</i> <i>n</i>)</span> distances. The lower limit of Guth and Katz is <span class="m"><i>c</i> <i>n</i> / <i>l</i><i>o</i><i>g</i> <i>n</i></span>. The pinned question asks for one point <span class="m"><i>x</i></span> with many different distances <span class="m">|<i>x</i> − <i>y</i>|</span>. The best power before 2026 was about 0.864 (Katz and Tardos).</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-polynomial-method"><h3>The polynomial method</h3><p>Through <span class="g">any given points</span> one can lay <span class="a">a curved surface of low degree</span>. It cuts space so evenly that one can count in each piece.</p><p class="use">With this method several famous problems have been solved since 2008, among them a finite version of <a href="problem-14-1-turning-a-needle.html">the turning needle</a>.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Distances are what a sensor measures. How much is known if you know all distances? This matters for finding the shape of molecules or the places of radio masts.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many different distances does a row of 10 points have?</legend><button type="button" data-ok="1">9</button><button type="button" data-ok="0">45</button>
+      <p class="why" role="status" hidden>There are 45 pairs, but only the distances 1 to 9.</p></fieldset>
+<fieldset class="q"><legend>What did Guth and Katz turn the points into?</legend><button type="button" data-ok="1">Lines in space</button><button type="button" data-ok="0">Colours</button>
+      <p class="why" role="status" hidden>Each line describes the motions that carry one point to another.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Points always have many different distances. Guth and Katz showed almost exactly how many. The question about a single point stayed open.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-24-5-two-surprises.html" data-finish>Finish and go to “Two surprises”</a>
+<a href="problem-24-3-circles-that-cross.html">Back to “Circles that cross”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

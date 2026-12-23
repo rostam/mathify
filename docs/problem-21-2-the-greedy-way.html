@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The greedy way | Mathify</title><meta name="description" content="Always take the largest piece.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Egyptian fractions</h2></div>
+<ol><li value="1"><a href="problem-21-1-sharing-bread.html" data-lesson="problem-21-1-sharing-bread"><span class="n">1</span><span class="t">Sharing bread</span></a></li><li value="2"><a href="problem-21-2-the-greedy-way.html" data-lesson="problem-21-2-the-greedy-way" aria-current="page"><span class="n">2</span><span class="t">The greedy way</span></a></li><li value="3"><a href="problem-21-3-how-few-are-enough.html" data-lesson="problem-21-3-how-few-are-enough"><span class="n">3</span><span class="t">How few are enough?</span></a></li><li value="4"><a href="problem-21-4-almost-one.html" data-lesson="problem-21-4-almost-one"><span class="n">4</span><span class="t">Almost one</span></a></li><li value="5"><a href="problem-21-5-as-short-as-possible.html" data-lesson="problem-21-5-as-short-as-possible"><span class="n">5</span><span class="t">As short as possible</span></a></li></ol></section>
+
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-21-2-the-greedy-way"><p class="where"><a href="egyptian-fractions.html">Egyptian fractions</a>, lesson 2 of 5</p><h1>The greedy way</h1>
+
+<p>In 1202 Leonardo of Pisa, known as Fibonacci, described a method that everybody can carry out: <strong>take the largest unit fraction that fits. Then do the same with the rest.</strong></p>
+<p>For 4/5 the largest is 1/2, and 3/10 remains. The next is 1/4, and 1/20 remains. Done: <span class="a">4/5 = 1/2 + 1/4 + 1/20</span>.</p>
+<figure class="demo" data-demo="px-greedy"><figcaption>Choose a fraction and watch the greedy method. How large do the numbers become?</figcaption></figure>
+<p>Does this always come to an end? Yes. After each step the number <span class="g">on top</span> of the remaining fraction is smaller than before. In our example it goes 4, 3, 1. Whole numbers cannot fall for ever, so at some point nothing is left.</p>
+<section class="theorem" id="the-greedy-method-ends-fibonacci-1202-and-sylvester-1880"><h2>The greedy method ends (Fibonacci, 1202, and Sylvester, 1880)</h2><p>The greedy method needs <span class="a">at most as many pieces</span> as <span class="g">the number on top of the fraction</span>.</p></section>
+<p>But being greedy is not always clever. For 5/121 the method needs five pieces, and the last denominator has 25 digits. Yet three pieces are enough: 1/33 + 1/121 + 1/363. <strong>The best choice for the moment is not always the best in the end.</strong></p>
+<details><summary>How a mathematician would write it</summary><p>Let <span class="m">1/<i>n</i></span> be the largest unit fraction with <span class="m">1/<i>n</i> ≤ <i>a</i>/<i>b</i></span>. Then <span class="m"><i>a</i>/<i>b</i> − 1/<i>n</i> = (<i>a</i><i>n</i> − <i>b</i>)/(<i>b</i><i>n</i>)</span> and <span class="m">0 ≤ <i>a</i><i>n</i> − <i>b</i> &lt; <i>a</i></span>, because <span class="m">1/(<i>n</i> − 1) &gt; <i>a</i>/<i>b</i></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="greed-with-odd-numbers"><h3>Greed with odd numbers</h3><p>If only <span class="g">odd denominators</span> are allowed, does <span class="a">the greedy method</span> always end?</p><p class="use">Nobody knows. It has worked in every case that has been tried.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Greedy methods are found everywhere in computing: they are quick and easy. This example shows both sides, that they work and that they can be far from the best.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does the greedy method take first for 4/5?</legend><button type="button" data-ok="1">1/2</button><button type="button" data-ok="0">1/5</button>
+      <p class="why" role="status" hidden>1/2 is the largest unit fraction below 4/5.</p></fieldset>
+<fieldset class="q"><legend>Why does it always come to an end?</legend><button type="button" data-ok="1">The number on top gets smaller each time</button><button type="button" data-ok="0">The denominators get smaller each time</button>
+      <p class="why" role="status" hidden>The denominators grow, often terribly fast. But the top falls down to 0.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Always taking the largest unit fraction leads to the goal. But often there is a much shorter way.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-21-3-how-few-are-enough.html" data-finish>Finish and go to “How few are enough?”</a>
+<a href="problem-21-1-sharing-bread.html">Back to “Sharing bread”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

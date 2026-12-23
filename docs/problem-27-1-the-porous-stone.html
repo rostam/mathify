@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The porous stone | Mathify</title><meta name="description" content="Does the water get through?">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Water through stone</h2></div>
+<ol><li value="1"><a href="problem-27-1-the-porous-stone.html" data-lesson="problem-27-1-the-porous-stone" aria-current="page"><span class="n">1</span><span class="t">The porous stone</span></a></li><li value="2"><a href="problem-27-2-the-sudden-change.html" data-lesson="problem-27-2-the-sudden-change"><span class="n">2</span><span class="t">The sudden change</span></a></li><li value="3"><a href="problem-27-3-exactly-one-half.html" data-lesson="problem-27-3-exactly-one-half"><span class="n">3</span><span class="t">Exactly one half</span></a></li><li value="4"><a href="problem-27-4-at-the-threshold.html" data-lesson="problem-27-4-at-the-threshold"><span class="n">4</span><span class="t">At the threshold</span></a></li><li value="5"><a href="problem-27-5-no-giant-yet.html" data-lesson="problem-27-5-no-giant-yet"><span class="n">5</span><span class="t">No giant yet</span></a></li></ol></section>
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-27-1-the-porous-stone"><p class="where"><a href="percolation.html">Water through stone</a>, lesson 1 of 5</p><h1>The porous stone</h1>
+
+<p>Put a porous stone into water. Does its centre get wet? In 1957 Simon Broadbent and John Hammersley, who were thinking about filters in gas masks, turned this into mathematics.</p>
+<p>Imagine <span class="g">a large grid</span>. Each cell is open with a certain <span class="a">chance</span>, otherwise it is closed. For each cell one tosses a loaded coin. Water flows only through open cells that touch along a side.</p>
+<figure class="demo" data-demo="px-soak"><figcaption>Change the chance. When does the water reach the bottom?</figcaption></figure>
+<p>At 50 percent the water hardly ever gets through. At 65 percent it nearly always does. In between something happens <strong>suddenly</strong>.</p>
+<section class="theorem" id="more-openings-help"><h2>More openings help</h2><p>If <span class="a">the chance for open cells</span> grows, then <span class="g">the chance that the water gets through</span> can only grow as well.</p></section>
+<p>The model is called <span class="g">percolation</span>. It is the simplest one in which many small coincidences create a large sudden change. The same happens when ice melts, when a fire leaps through a forest or when a disease becomes an epidemic.</p>
+<details><summary>How a mathematician would write it</summary><p>In site percolation each cell is open independently with probability <span class="m"><i>p</i></span>. In bond percolation one decides about the connections between neighbours. An open cluster is a maximal connected set of open cells.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="harris-s-inequality-1960"><h3>Harris's inequality (1960)</h3><p>Good news about openings goes together: if you know that <span class="g">one connection</span> is open, <span class="a">the chance of another</span> never falls.</p><p class="use">This simple fact is used in nearly every proof of the subject.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Coffee through powder, oil through rock, electricity through a mixture of metal and plastic: all follow this pattern.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How is it decided which cells are open?</legend><button type="button" data-ok="1">By chance, separately for each cell</button><button type="button" data-ok="0">By the water</button>
+      <p class="why" role="status" hidden>The water then only follows the open cells.</p></fieldset>
+<fieldset class="q"><legend>What happens between 50 and 65 percent?</legend><button type="button" data-ok="1">Suddenly the water gets through</button><button type="button" data-ok="0">The water slowly evaporates</button>
+      <p class="why" role="status" hidden>This sudden change is the subject of the next lesson.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In percolation chance decides which cells are open. One asks whether there is a way through the whole grid.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-27-2-the-sudden-change.html" data-finish>Finish and go to “The sudden change”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

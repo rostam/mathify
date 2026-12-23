@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Every edge once | Mathify</title><meta name="description" content="The easy sister.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Round trips on solids</h2></div>
+<ol><li value="1"><a href="problem-26-1-hamiltons-game.html" data-lesson="problem-26-1-hamiltons-game"><span class="n">1</span><span class="t">Hamilton's game</span></a></li><li value="2"><a href="problem-26-2-every-edge-once.html" data-lesson="problem-26-2-every-edge-once" aria-current="page"><span class="n">2</span><span class="t">Every edge once</span></a></li><li value="3"><a href="problem-26-3-round-trips-and-colours.html" data-lesson="problem-26-3-round-trips-and-colours"><span class="n">3</span><span class="t">Round trips and colours</span></a></li><li value="4"><a href="problem-26-4-black-and-white.html" data-lesson="problem-26-4-black-and-white"><span class="n">4</span><span class="t">Black and white</span></a></li><li value="5"><a href="problem-26-5-two-trees.html" data-lesson="problem-26-5-two-trees"><span class="n">5</span><span class="t">Two trees</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-26-2-every-edge-once"><p class="where"><a href="round-trips.html">Round trips on solids</a>, lesson 2 of 5</p><h1>Every edge once</h1>
+
+<p>Let us change one word: visit every <strong>edge</strong> exactly once instead of every corner. In 1736 Leonhard Euler was asked this about the seven bridges of Königsberg.</p>
+<p>Suddenly it is easy. Each time you pass through a corner, you use one edge to arrive and <span class="a">one to leave</span>. So the edges at each corner go in pairs. If <span class="g">a corner</span> has an odd number of edges, then you must start or end there.</p>
+<figure class="demo" data-demo="px-onestroke"><figcaption>Choose a drawing. Can it be drawn in one stroke without lifting the pen?</figcaption></figure>
+
+<section class="theorem" id="euler-s-theorem-1736"><h2>Euler's Theorem (1736)</h2><p>A connected network can be drawn <span class="g">in one stroke</span> exactly if <span class="a">at most two corners</span> have an odd number of edges.</p></section>
+<p>Compare! For edges, counting at each corner is enough. For corners nobody knows a simple test, and there is a good reason: the question of a round trip is one of the <a href="problem-04-3-all-puzzles-are-one.html">hard puzzles</a>. Whoever could always answer it quickly could solve thousands of other puzzles too.</p>
+<p>So one looks for <strong>special</strong> networks in which a round trip certainly exists.</p>
+<details><summary>How a mathematician would write it</summary><p>A closed walk using every edge once exists exactly if the graph is connected and all degrees are even. Deciding whether a graph has a Hamiltonian cycle is NP-complete, even for planar cubic graphs (Garey, Johnson and Tarjan, 1976).</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="odd-corners-come-in-pairs"><h3>Odd corners come in pairs</h3><p>In every network <span class="a">the number of corners with an odd number of edges</span> is <span class="g">even</span>.</p><p class="use">At every party the number of guests who shake an odd number of hands is even.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Snow ploughs and postal workers must go along every street: that is Euler's question. Delivery vans must visit addresses: that is Hamilton's.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>When can you draw a figure in one stroke?</legend><button type="button" data-ok="1">If at most two corners have an odd number of edges</button><button type="button" data-ok="0">If it has at most seven edges</button>
+      <p class="why" role="status" hidden>Those corners are the start and the end.</p></fieldset>
+<fieldset class="q"><legend>What about visiting every corner once?</legend><button type="button" data-ok="1">No simple test is known</button><button type="button" data-ok="0">The same test works</button>
+      <p class="why" role="status" hidden>The two tasks sound alike but are very different.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Using every edge once is easy to decide. Visiting every corner once is hard. A small change can alter a problem completely.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-26-3-round-trips-and-colours.html" data-finish>Finish and go to “Round trips and colours”</a>
+<a href="problem-26-1-hamiltons-game.html">Back to “Hamilton's game”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

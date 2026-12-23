@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The same distance | Mathify</title><meta name="description" content="Points that are one step apart.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Equal distances</h2></div>
+<ol><li value="1"><a href="problem-24-1-the-same-distance.html" data-lesson="problem-24-1-the-same-distance" aria-current="page"><span class="n">1</span><span class="t">The same distance</span></a></li><li value="2"><a href="problem-24-2-the-trick-with-the-grid.html" data-lesson="problem-24-2-the-trick-with-the-grid"><span class="n">2</span><span class="t">The trick with the grid</span></a></li><li value="3"><a href="problem-24-3-circles-that-cross.html" data-lesson="problem-24-3-circles-that-cross"><span class="n">3</span><span class="t">Circles that cross</span></a></li><li value="4"><a href="problem-24-4-different-distances.html" data-lesson="problem-24-4-different-distances"><span class="n">4</span><span class="t">Different distances</span></a></li><li value="5"><a href="problem-24-5-two-surprises.html" data-lesson="problem-24-5-two-surprises"><span class="n">5</span><span class="t">Two surprises</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-24-1-the-same-distance"><p class="where"><a href="equal-distances.html">Equal distances</a>, lesson 1 of 5</p><h1>The same distance</h1>
+
+<p>Lay some coins on a table. How many pairs can be <strong>exactly one step apart</strong>, say 10 centimetres from centre to centre? In 1946 Paul Erdős asked this for any number of points. It is one of those questions that children understand and that experts despair of.</p>
+<figure class="demo" data-demo="px-ones"><figcaption>Choose a pattern and the number of points. How many pairs have distance 1?</figcaption></figure>
+<p>In <span class="g">a row</span> there is one pair fewer than there are points. A grid of squares is better: each inner point has 4 neighbours. A grid of triangles is better still, for there each has <span class="a">6</span>. So one gets almost <span class="a">3 pairs per point</span>.</p>
+<section class="theorem" id="neighbours-that-keep-their-distance"><h2>Neighbours that keep their distance</h2><p>If <span class="g">no two points are closer than 1</span>, then there are at most <span class="a"><span class="m">3<i>n</i></span> pairs</span> at distance 1 among <span class="m"><i>n</i></span> points.</p></section>
+<p>But the points may be closer than 1! Then much more is possible. With 7 points one gets 12 pairs in a triangular grid. With 9 points the best is 18, and there the points no longer lie on a simple grid.</p>
+<p>Can the number of pairs per point grow <strong>without limit</strong>? Yes. The next lesson shows how.</p>
+<details><summary>How a mathematician would write it</summary><p><span class="m"><i>u</i>(<i>n</i>)</span> is the largest number of pairs at distance 1 among <span class="m"><i>n</i></span> points in the plane. The first values, from <span class="m"><i>n</i> = 2</span> on, are 1, 3, 5, 7, 9, 12, 14, 18, 20.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="four-points"><h3>Four points</h3><p>In the plane, <span class="g">three points</span> can all be <span class="a">equally far apart</span>, but four cannot.</p><p class="use">In space four are possible. This is important in <a href="problem-25-3-one-more-than-the-dimension.html">the course on cutting shapes</a>.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Equal distances mean order. Whoever understands how much order fits into many points understands something about crystals, networks and codes.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many neighbours does an inner point of the triangular grid have?</legend><button type="button" data-ok="1">Six</button><button type="button" data-ok="0">Four</button>
+      <p class="why" role="status" hidden>Six triangles meet at each point.</p></fieldset>
+<fieldset class="q"><legend>What are two points allowed to do in Erdős's question?</legend><button type="button" data-ok="1">Be closer than 1</button><button type="button" data-ok="0">Lie on the same spot</button>
+      <p class="why" role="status" hidden>Only pairs at distance exactly 1 are counted. The others may be at any distance.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>We look for arrangements in which as many pairs as possible have the same distance. The triangular grid gives almost three pairs per point, but more is possible.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-24-2-the-trick-with-the-grid.html" data-finish>Finish and go to “The trick with the grid”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

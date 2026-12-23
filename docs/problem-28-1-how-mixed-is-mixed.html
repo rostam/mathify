@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How mixed is mixed? | Mathify</title><meta name="description" content="A deck has a memory.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Shuffling cards</h2></div>
+<ol><li value="1"><a href="problem-28-1-how-mixed-is-mixed.html" data-lesson="problem-28-1-how-mixed-is-mixed" aria-current="page"><span class="n">1</span><span class="t">How mixed is mixed?</span></a></li><li value="2"><a href="problem-28-2-measuring-order.html" data-lesson="problem-28-2-measuring-order"><span class="n">2</span><span class="t">Measuring order</span></a></li><li value="3"><a href="problem-28-3-seven-shuffles.html" data-lesson="problem-28-3-seven-shuffles"><span class="n">3</span><span class="t">Seven shuffles</span></a></li><li value="4"><a href="problem-28-4-pairs-and-coins.html" data-lesson="problem-28-4-pairs-and-coins"><span class="n">4</span><span class="t">Pairs and coins</span></a></li><li value="5"><a href="problem-28-5-as-fast-as-possible.html" data-lesson="problem-28-5-as-fast-as-possible"><span class="n">5</span><span class="t">As fast as possible</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-28-1-how-mixed-is-mixed"><p class="where"><a href="shuffling-cards.html">Shuffling cards</a>, lesson 1 of 5</p><h1>How mixed is mixed?</h1>
+
+<p>A deck of 52 cards can lie in <span class="a">52 × 51 × 50 × … × 1</span> orders. This is a number with 68 digits. If you shuffle well, you hold an order in your hand that most likely <strong>nobody has ever held before</strong>.</p>
+<p>But how often must you shuffle? The usual way: cut the deck into two halves and let them <span class="g">riffle</span> into each other.</p>
+<figure class="demo" data-demo="px-riffle"><figcaption>Shuffle several times. How long can you still see the old order?</figcaption></figure>
+<p>After one shuffle one can clearly see the two halves. After three there are still long runs of neighbouring colours. Only later does the picture become even.</p>
+<section class="theorem" id="shuffling-works"><h2>Shuffling works</h2><p>If every shuffle is <span class="a">random in the same way</span> and <span class="g">all orders</span> can be reached, then in the end <span class="a">every order is equally likely</span>, provided the shuffle does not go back and forth in a fixed rhythm.</p></section>
+<p>So in the end everything becomes well mixed. The question of this course is: <strong>how fast?</strong> This matters not only for card players. Computers shuffle too, when they encrypt data, simulate the weather or try out new medicines.</p>
+<details><summary>How a mathematician would write it</summary><p>Shuffling is a random walk on the group of all <span class="m"><i>n</i>!</span> permutations. If the set of possible shuffles generates the group and the walk is aperiodic, the distribution converges to the uniform one.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="borel-s-law-of-small-chances"><h3>Borel's law of small chances</h3><p>A deck in <span class="g">perfect order</span> is exactly as likely as <span class="a">any other</span> order.</p><p class="use">It only seems stranger, because we notice it. That is why "it looks mixed" is no proof.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Randomness is a raw material of our time. Whoever wants to use it must know when something is random enough.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many orders does a deck of 52 cards have?</legend><button type="button" data-ok="1">A number with 68 digits</button><button type="button" data-ok="0">52 × 52</button>
+      <p class="why" role="status" hidden>The product 52 × 51 × 50 and so on is unimaginably large.</p></fieldset>
+<fieldset class="q"><legend>What does "well mixed" mean?</legend><button type="button" data-ok="1">Every order is equally likely</button><button type="button" data-ok="0">No two neighbours stay together</button>
+      <p class="why" role="status" hidden>In a well mixed deck a few neighbours do stay together, by chance.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Shuffling leads to a state in which all orders are equally likely. We ask how many shuffles are needed.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-28-2-measuring-order.html" data-finish>Finish and go to “Measuring order”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

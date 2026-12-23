@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lines as points | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Cutting shapes smaller</h2></div>
+<ol><li value="1"><a href="problem-25-1-cut-it-smaller.html" data-lesson="problem-25-1-cut-it-smaller"><span class="n">1</span><span class="t">Cut it smaller</span></a></li><li value="2"><a href="problem-25-2-three-are-always-enough.html" data-lesson="problem-25-2-three-are-always-enough"><span class="n">2</span><span class="t">Three are always enough</span></a></li><li value="3"><a href="problem-25-3-one-more-than-the-dimension.html" data-lesson="problem-25-3-one-more-than-the-dimension"><span class="n">3</span><span class="t">One more than the dimension</span></a></li><li value="4"><a href="problem-25-4-the-crash.html" data-lesson="problem-25-4-the-crash"><span class="n">4</span><span class="t">The crash</span></a></li><li value="5"><a href="problem-25-5-lines-as-points.html" data-lesson="problem-25-5-lines-as-points" aria-current="page"><span class="n">5</span><span class="t">Lines as points</span></a></li></ol></section>
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-25-5-lines-as-points"><p class="where"><a href="cutting-shapes.html">Cutting shapes smaller</a>, lesson 5 of 5</p><h1>Lines as points</h1>
+
+<p>From 63 down to <span class="a">9</span> in one leap: this is what a paper by OpenAI claims.</p>
+<section class="theorem" id="borsuk-s-rule-fails-in-dimension-9-announced-in-2026"><h2>Borsuk's rule fails in dimension 9 (announced in 2026)</h2><p>There is <span class="g">a set in dimension 9</span> that cannot be cut into <span class="a">10</span> pieces of smaller diameter.</p></section>
+<h2>The set of all lines</h2>
+<p>The example is surprisingly natural. Take <strong>all lines through the centre</strong> of a space with four dimensions. Turn each line into a point: write down its direction and multiply all entries with one another. This gives a table of 10 numbers, and because one of them follows from the rest, <span class="a">9 dimensions</span> remain.</p>
+<p>Two of these points are farthest apart if <span class="g">the lines are perpendicular</span> to each other.</p>
+<figure class="demo" data-demo="px-twolines"><figcaption>Turn the two lines in the plane. When are their points farthest apart?</figcaption></figure>
+<p>So a piece of smaller diameter must not contain two perpendicular lines. The question becomes: into how many groups must one divide all lines so that <strong>no group contains two perpendicular ones</strong>? The proof shows that 10 groups are not enough. It uses topology, relatives of the Borsuk–Ulam Theorem. A tool that Borsuk himself created helps to bring down his conjecture.</p>
+<h2>Has it been checked?</h2>
+<p>The theorem has been checked by computer in Lean. The encyclopedias MathWorld and Wikipedia mention it. Note the difference: the new example has <strong>infinitely many</strong> points. For examples with finitely many points the record is still dimension 63. We found no review of the paper by 23 December 2026.</p>
+<h2>What is still open</h2>
+<ul><li>How is it in dimensions 4 to 8? Nobody knows. In dimension 4 it is only known that 7 pieces are enough, according to a paper from 2026.</li><li>Is there an example with finitely many points in dimension 9?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="perpendicular-lines"><h3>Perpendicular lines</h3><p>In <span class="g">a space of <span class="m"><i>d</i></span> dimensions</span> at most <span class="a"><span class="m"><i>d</i></span> lines</span> are all perpendicular to one another.</p><p class="use">For four dimensions this is four. So one may first think that 4 groups are enough. In fact more than 10 are needed.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The best counterexamples are often not monsters but well-known beauties seen in a new light.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What are the points of the new example?</legend><button type="button" data-ok="1">Lines through the centre of a four-dimensional space</button><button type="button" data-ok="0">Lists of zeros and ones</button>
+      <p class="why" role="status" hidden>Those were used by Kahn and Kalai.</p></fieldset>
+<fieldset class="q"><legend>When are two of these points farthest apart?</legend><button type="button" data-ok="1">When the lines are perpendicular</button><button type="button" data-ok="0">When the lines are the same</button>
+      <p class="why" role="status" hidden>The same line gives the same point, at distance 0.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from 2026 Borsuk's rule already fails in dimension 9. The example consists of all lines of a four-dimensional space.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="cutting-shapes.html" data-finish>Finish the course</a>
+<a href="problem-25-4-the-crash.html">Back to “The crash”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaps between primes | Mathify</title><meta name="description" content="How far do small steps take you?">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Islands of primes</h2></div>
+<ol><li value="1"><a href="problem-22-1-gaps-between-primes.html" data-lesson="problem-22-1-gaps-between-primes" aria-current="page"><span class="n">1</span><span class="t">Gaps between primes</span></a></li><li value="2"><a href="problem-22-2-numbers-in-a-plane.html" data-lesson="problem-22-2-numbers-in-a-plane"><span class="n">2</span><span class="t">Numbers in a plane</span></a></li><li value="3"><a href="problem-22-3-the-walk.html" data-lesson="problem-22-3-the-walk"><span class="n">3</span><span class="t">The walk</span></a></li><li value="4"><a href="problem-22-4-a-pattern-of-holes.html" data-lesson="problem-22-4-a-pattern-of-holes"><span class="n">4</span><span class="t">A pattern of holes</span></a></li><li value="5"><a href="problem-22-5-only-islands.html" data-lesson="problem-22-5-only-islands"><span class="n">5</span><span class="t">Only islands</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-22-1-gaps-between-primes"><p class="where"><a href="prime-islands.html">Islands of primes</a>, lesson 1 of 5</p><h1>Gaps between primes</h1>
+
+<p>Primes are numbers such as 2, 3, 5, 7 and 11, which only 1 and the number itself divide. Imagine them as <span class="g">stones in a river</span>. You start at 2 and may only make steps up to a fixed length. <strong>How far do you get?</strong></p>
+<figure class="demo" data-demo="px-jumps"><figcaption>Choose the longest step you can make. Where are you stuck?</figcaption></figure>
+<p>Sooner or later there is always a gap that is too wide. This is easy to prove. Do you want 10 numbers in a row without a prime? Multiply all numbers from 1 to 11. The result is divisible by 2, 3, 4 and so on up to 11. So if you add 2, it stays divisible by 2. If you add 3, it stays divisible by 3. In this way <span class="a">10 numbers in a row</span> fall through.</p>
+<section class="theorem" id="gaps-of-any-size"><h2>Gaps of any size</h2><p>Between <span class="g">neighbouring primes</span> there are <span class="a">gaps as large as you like</span>.</p></section>
+<p>So on the number line nobody reaches infinity with steps of limited length. But what if the stones do not lie on a line but <strong>in a plane</strong>? Then you can walk around the gaps. This is the question of this course.</p>
+<details><summary>How a mathematician would write it</summary><p>For <span class="m"><i>n</i> ≥ 2</span> the numbers <span class="m"><i>n</i>! + 2, <i>n</i>! + 3, …, <i>n</i>! + <i>n</i></span> are all composite. On average the gap near <span class="m"><i>x</i></span> is about <span class="m"><i>l</i><i>n</i> <i>x</i></span> by the prime number theorem.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="small-gaps-zhang-2013"><h3>Small gaps (Zhang, 2013)</h3><p>Infinitely often two <span class="g">primes</span> are at most <span class="a">70 million</span> apart.</p><p class="use">The limit was soon pushed down to 246. How it goes on is told in <a href="problem-15-1-two-twins.html">the course on adding primes</a>.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Gaps between primes are among the great themes of number theory. Small gaps lead to the twin primes, and large ones to this course.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why does one get stuck on the number line?</legend><button type="button" data-ok="1">There are arbitrarily large gaps</button><button type="button" data-ok="0">There are only finitely many primes</button>
+      <p class="why" role="status" hidden>There are infinitely many primes, but the gaps become as wide as you like.</p></fieldset>
+<fieldset class="q"><legend>What is different in a plane?</legend><button type="button" data-ok="1">You can walk around a gap</button><button type="button" data-ok="0">There are no gaps</button>
+      <p class="why" role="status" hidden>There are gaps as well, but they do not necessarily block every way.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Between primes there are gaps of any size. So on a line you get stuck with limited steps.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-22-2-numbers-in-a-plane.html" data-finish>Finish and go to “Numbers in a plane”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

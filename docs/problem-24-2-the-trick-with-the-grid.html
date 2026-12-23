@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The trick with the grid | Mathify</title><meta name="description" content="One distance, many directions.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Equal distances</h2></div>
+<ol><li value="1"><a href="problem-24-1-the-same-distance.html" data-lesson="problem-24-1-the-same-distance"><span class="n">1</span><span class="t">The same distance</span></a></li><li value="2"><a href="problem-24-2-the-trick-with-the-grid.html" data-lesson="problem-24-2-the-trick-with-the-grid" aria-current="page"><span class="n">2</span><span class="t">The trick with the grid</span></a></li><li value="3"><a href="problem-24-3-circles-that-cross.html" data-lesson="problem-24-3-circles-that-cross"><span class="n">3</span><span class="t">Circles that cross</span></a></li><li value="4"><a href="problem-24-4-different-distances.html" data-lesson="problem-24-4-different-distances"><span class="n">4</span><span class="t">Different distances</span></a></li><li value="5"><a href="problem-24-5-two-surprises.html" data-lesson="problem-24-5-two-surprises"><span class="n">5</span><span class="t">Two surprises</span></a></li></ol></section>
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-24-2-the-trick-with-the-grid"><p class="where"><a href="equal-distances.html">Equal distances</a>, lesson 2 of 5</p><h1>The trick with the grid</h1>
+
+<p>In a grid of squares each point has 4 neighbours at distance 1. But look at <span class="a">distance √5</span>: that is a knight's move in chess, 2 to one side and 1 to the other. There are <span class="g">8</span> of them! For distance √65 there are even 16, because 65 = 1 + 64 = 16 + 49.</p>
+<figure class="demo" data-demo="px-knight"><figcaption>Choose the square of the distance. How many grid points lie on the circle?</figcaption></figure>
+<p>So choose a distance that has many directions. Then shrink the whole grid until this distance becomes 1. <strong>And you have very many pairs at distance 1.</strong></p>
+<section class="theorem" id="erdo-s-s-grid-1946"><h2>Erdős's grid (1946)</h2><p>In <span class="g">a suitable grid</span> the number of pairs at distance 1 per point grows <span class="a">beyond every limit</span>, though very slowly.</p></section>
+<p>Where do the many directions come from? From the <a href="problem-22-2-numbers-in-a-plane.html">Gaussian primes</a>! 5, 13 and 17 fall apart into two factors. The product 5 × 13 × 17 = 1,105 can be put together in many ways, and each gives new directions: 32 in all.</p>
+<p>Erdős suspected that nothing better exists: that the number of pairs is hardly more than the number of points itself. For almost 80 years nearly everybody believed it.</p>
+<details><summary>How a mathematician would write it</summary><p>The number of ways to write <span class="m"><i>m</i></span> as a sum of two squares is 4 times the difference between its divisors with remainder 1 and those with remainder 3 modulo 4. The grid gives <span class="m"><i>n</i><sup>1 + <i>c</i>/<i>l</i><i>o</i><i>g</i> <i>l</i><i>o</i><i>g</i> <i>n</i></sup></span> pairs. Erdős conjectured <span class="m"><i>n</i><sup>1 + <i>o</i>(1)</sup></span> as an upper limit.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="many-directions-jacobi-1834"><h3>Many directions (Jacobi, 1834)</h3><p><span class="g">65</span> is a sum of two squares in <span class="a">16 ways</span>, if order and signs count.</p><p class="use">The formula counts divisors. So a question about circles becomes one about divisibility.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Number theory helps geometry here. Such bridges between fields often lead to the deepest results. The solution from 2026 is a bridge of this kind too.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many grid points have distance √5 from the middle?</legend><button type="button" data-ok="1">8</button><button type="button" data-ok="0">4</button>
+      <p class="why" role="status" hidden>These are the knight's moves on a chessboard.</p></fieldset>
+<fieldset class="q"><legend>What do you do with the grid in the end?</legend><button type="button" data-ok="1">You shrink it until the chosen distance is 1</button><button type="button" data-ok="0">You turn it by 45 degrees</button>
+      <p class="why" role="status" hidden>Shrinking does not change which pairs are equally far apart.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In a grid some distances occur in very many directions. This gives more and more pairs per point. Erdős believed that this is about the best possible.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-24-3-circles-that-cross.html" data-finish>Finish and go to “Circles that cross”</a>
+<a href="problem-24-1-the-same-distance.html">Back to “The same distance”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

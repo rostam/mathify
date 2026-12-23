@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six guests | Mathify</title><meta name="description" content="A pattern that you cannot avoid.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Friends and strangers</h2></div>
+<ol><li value="1"><a href="problem-23-1-six-guests.html" data-lesson="problem-23-1-six-guests" aria-current="page"><span class="n">1</span><span class="t">Six guests</span></a></li><li value="2"><a href="problem-23-2-order-is-unavoidable.html" data-lesson="problem-23-2-order-is-unavoidable"><span class="n">2</span><span class="t">Order is unavoidable</span></a></li><li value="3"><a href="problem-23-3-toss-a-coin.html" data-lesson="problem-23-3-toss-a-coin"><span class="n">3</span><span class="t">Toss a coin</span></a></li><li value="4"><a href="problem-23-4-few-friends-many-strangers.html" data-lesson="problem-23-4-few-friends-many-strangers"><span class="n">4</span><span class="t">Few friends, many strangers</span></a></li><li value="5"><a href="problem-23-5-closing-the-gap.html" data-lesson="problem-23-5-closing-the-gap"><span class="n">5</span><span class="t">Closing the gap</span></a></li></ol></section>
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-23-1-six-guests"><p class="where"><a href="friends-and-strangers.html">Friends and strangers</a>, lesson 1 of 5</p><h1>Six guests</h1>
+
+<p>Invite six people to a party. Any two of them either know each other or do not. Then there are always <strong>three who all know each other, or three who are all strangers</strong>. No matter whom you invite!</p>
+<p>Draw the guests as dots. <span class="g">A pink line</span> means that two know each other, <span class="a">a blue line</span> that they do not. Try to avoid a triangle of one colour.</p>
+<figure class="demo" data-demo="px-party"><figcaption>Tap the lines to change their colour. Can you avoid every triangle of one colour?</figcaption></figure>
+<p>With five guests it can be done. With six it cannot. And the proof is short. Take one guest, say Ada. Ada has five lines. At least <span class="a">three</span> of them have the same colour, let us say pink. They lead to three guests. If two of these know each other, they form a pink triangle with Ada. If none do, the three form a blue triangle. <strong>Done.</strong></p>
+<section class="theorem" id="six-are-enough"><h2>Six are enough</h2><p>Among <span class="g">six people</span> there are always <span class="a">three</span> who all know each other or three who are all strangers.</p></section>
+<p>You have checked 32,768 possible parties with one small thought.</p>
+<details><summary>How a mathematician would write it</summary><p>The Ramsey number <span class="m"><i>r</i>(<i>s</i>, <i>t</i>)</span> is the smallest <span class="m"><i>n</i></span> such that every network on <span class="m"><i>n</i></span> dots contains <span class="m"><i>s</i></span> dots that are all joined or <span class="m"><i>t</i></span> dots of which no two are joined. So <span class="m"><i>r</i>(3, 3) = 6</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-pigeonhole-principle"><h3>The pigeonhole principle</h3><p>If <span class="g">more things than boxes</span> are given, some box holds <span class="a">at least two</span>.</p><p class="use">This simple principle is behind the proof. In the same way, in every large city there are two people with exactly the same number of hairs.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The sentence "complete disorder is impossible" begins here. In every large structure there is a small orderly one.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why does Ada have three lines of the same colour?</legend><button type="button" data-ok="1">Five lines and only two colours</button><button type="button" data-ok="0">Ada knows three people</button>
+      <p class="why" role="status" hidden>If each colour occurred at most twice, that would be only four lines.</p></fieldset>
+<fieldset class="q"><legend>Is it possible with five guests?</legend><button type="button" data-ok="1">Yes, with five one can avoid it</button><button type="button" data-ok="0">No, never</button>
+      <p class="why" role="status" hidden>Colour the outer ring pink and the inner star blue.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>At every party with six guests there are three who all know each other or three who are all strangers. With five guests this can be avoided.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-23-2-order-is-unavoidable.html" data-finish>Finish and go to “Order is unavoidable”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

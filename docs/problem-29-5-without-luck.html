@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Without luck | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Computing without luck</h2></div>
+<ol><li value="1"><a href="problem-29-1-dice-for-a-computer.html" data-lesson="problem-29-1-dice-for-a-computer"><span class="n">1</span><span class="t">Dice for a computer</span></a></li><li value="2"><a href="problem-29-2-lost-in-a-maze.html" data-lesson="problem-29-2-lost-in-a-maze"><span class="n">2</span><span class="t">Lost in a maze</span></a></li><li value="3"><a href="problem-29-3-a-tiny-notebook.html" data-lesson="problem-29-3-a-tiny-notebook"><span class="n">3</span><span class="t">A tiny notebook</span></a></li><li value="4"><a href="problem-29-4-a-hand-on-the-wall.html" data-lesson="problem-29-4-a-hand-on-the-wall"><span class="n">4</span><span class="t">A hand on the wall</span></a></li><li value="5"><a href="problem-29-5-without-luck.html" data-lesson="problem-29-5-without-luck" aria-current="page"><span class="n">5</span><span class="t">Without luck</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-29-5-without-luck"><p class="where"><a href="without-luck.html">Computing without luck</a>, lesson 5 of 5</p><h1>Without luck</h1>
+
+<p>Reingold's method works if one can go both ways. With <strong>one-way streets</strong> it fails. And chance itself has a hard time there: in the figure every wrong turn leads back to the start.</p>
+<figure class="demo" data-demo="px-oneway"><figcaption>Choose the length of the way. How many steps does a random walker need?</figcaption></figure>
+<p>Yet this maze is no evidence against removing luck. For in BPL the dice must lead to the goal <strong>quickly</strong>. The question is only about calculations in which chance really works.</p>
+<section class="theorem" id="small-memory-needs-no-luck-announced-in-2026"><h2>Small memory needs no luck (announced in 2026)</h2><p>Every task that can be solved with <span class="g">a tiny notebook and dice</span> in reasonable time can also be solved <span class="a">without dice</span> and with a tiny notebook.</p></section>
+<p>In short: <span class="a">L = BPL</span>. For the first time this kind of luck has been removed for a whole class of tasks, without any unproved assumption.</p>
+<h2>Averages instead of dice</h2>
+<p>Instead of throwing dice, the new method <strong>calculates the chance</strong> of getting to the goal, up to a tiny error. For this it would have to multiply large tables of chances, and the notebook is much too small for them. The paper describes how to compute only rough values, correct their errors again and again, and use the same bit of memory many times. It has 108 pages.</p>
+<h2>Has it been checked?</h2>
+<p>The main statement, that the two classes are equal, has been checked by computer in Lean. The more exact statements about the running time were not. Ran Raz of Princeton told Scientific American that he had seen no promising way before. We found no full review by 23 December 2026.</p>
+<h2>What is still open</h2>
+<ul><li>Is luck unnecessary for <strong>fast</strong> calculations as well, if memory does not matter? Most experts believe so. This is the question whether P = BPP.</li><li>Can one always find a way through one-way streets with a tiny memory? This is the question whether L = NL.</li><li>Is the new method any good in practice? It is not made for that.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="hard-puzzles-replace-dice-impagliazzo-and-wigderson-1997"><h3>Hard puzzles replace dice (Impagliazzo and Wigderson, 1997)</h3><p>If there are <span class="g">tasks that are hard enough</span>, then <span class="a">P = BPP</span>, so fast calculations need no luck.</p><p class="use">The results of hard tasks look like chance. Avi Wigderson received the Turing Award for 2023, also for work of this kind.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Is chance a real power or only a convenience? This question reaches from computer science into philosophy. Here there is now a clear answer for one part.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does L = BPL mean?</legend><button type="button" data-ok="1">With tiny memory dice give no advantage</button><button type="button" data-ok="0">Dice are always useless</button>
+      <p class="why" role="status" hidden>For fast calculations with much memory the question is open.</p></fieldset>
+<fieldset class="q"><legend>How does the method replace the dice?</legend><button type="button" data-ok="1">It calculates the chance of success</button><button type="button" data-ok="0">It throws the same dice again and again</button>
+      <p class="why" role="status" hidden>If the chance is known well enough, the answer is clear.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from 2026 a computer with a tiny memory needs no luck. For computers with much memory the question is open.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="without-luck.html" data-finish>Finish the course</a>
+<a href="problem-29-4-a-hand-on-the-wall.html">Back to “A hand on the wall”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

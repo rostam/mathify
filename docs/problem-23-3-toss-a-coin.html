@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toss a coin | Mathify</title><meta name="description" content="Proof by chance.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Friends and strangers</h2></div>
+<ol><li value="1"><a href="problem-23-1-six-guests.html" data-lesson="problem-23-1-six-guests"><span class="n">1</span><span class="t">Six guests</span></a></li><li value="2"><a href="problem-23-2-order-is-unavoidable.html" data-lesson="problem-23-2-order-is-unavoidable"><span class="n">2</span><span class="t">Order is unavoidable</span></a></li><li value="3"><a href="problem-23-3-toss-a-coin.html" data-lesson="problem-23-3-toss-a-coin" aria-current="page"><span class="n">3</span><span class="t">Toss a coin</span></a></li><li value="4"><a href="problem-23-4-few-friends-many-strangers.html" data-lesson="problem-23-4-few-friends-many-strangers"><span class="n">4</span><span class="t">Few friends, many strangers</span></a></li><li value="5"><a href="problem-23-5-closing-the-gap.html" data-lesson="problem-23-5-closing-the-gap"><span class="n">5</span><span class="t">Closing the gap</span></a></li></ol></section>
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-23-3-toss-a-coin"><p class="where"><a href="friends-and-strangers.html">Friends and strangers</a>, lesson 3 of 5</p><h1>Toss a coin</h1>
+
+<p>How do you find a large party <strong>without</strong> a big group of friends or strangers? One could think hard about it. In 1947 Paul Erdős had a wild idea: <strong>toss a coin</strong> for every pair.</p>
+<p>Then count how many groups of one colour are to be expected on average. If the average is <span class="a">less than 1</span>, then at least one party must have none at all. For if every party had at least one, the average could not be below 1.</p>
+<figure class="demo" data-demo="px-coin"><figcaption>Choose the sizes. Is the average below 1?</figcaption></figure>
+<p>So such a party exists, although nobody has seen it. The proof does not show it to you. It only says that it is there.</p>
+<section class="theorem" id="erdo-s-1947"><h2>Erdős (1947)</h2><p>There are parties with <span class="a">more than <span class="m">2<sup><i>k</i>/2</sup></span> guests</span> without <span class="g"><span class="m"><i>k</i></span> mutual friends or <span class="m"><i>k</i></span> mutual strangers</span>.</p></section>
+<p>This way of proving is called the probabilistic method. Strange but true: for large sizes nobody can <strong>build</strong> a party that is as good as one from coin tosses. Finding hay in a haystack is hard when you can only ever name needles.</p>
+<details><summary>How a mathematician would write it</summary><p>The expected number of single-coloured groups of size <span class="m"><i>k</i></span> among <span class="m"><i>n</i></span> dots is <span class="m"><i>C</i>(<i>n</i>, <i>k</i>) × 2<sup>1 − <i>k</i>(<i>k</i>−1)/2</sup></span>. If it is less than 1, then <span class="m"><i>r</i>(<i>k</i>, <i>k</i>) &gt; <i>n</i></span>. The upper limit was about <span class="m">4<sup><i>k</i></sup></span> for a long time. In 2023 it was lowered to a power with a smaller base for the first time.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="a-smaller-base-campos-griffiths-morris-and-sahasrabudhe-2023"><h3>A smaller base (Campos, Griffiths, Morris and Sahasrabudhe, 2023)</h3><p>The number for <span class="g"><span class="m"><i>k</i></span> friends or <span class="m"><i>k</i></span> strangers</span> is at most <span class="a"><span class="m">3.993<sup><i>k</i></sup></span></span> for large <span class="m"><i>k</i></span>.</p><p class="use">After almost 90 years this was the first real progress on the limit <span class="m">4<sup><i>k</i></sup></span>.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The probabilistic method is one of the most powerful in mathematics today. With it one designs networks, codes and fast computer methods.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What follows if the average is below 1?</legend><button type="button" data-ok="1">At least one party has no such group</button><button type="button" data-ok="0">No party has such a group</button>
+      <p class="why" role="status" hidden>If each had one or more, the average would be at least 1.</p></fieldset>
+<fieldset class="q"><legend>What does the proof not deliver?</legend><button type="button" data-ok="1">An example that one can look at</button><button type="button" data-ok="0">Certainty</button>
+      <p class="why" role="status" hidden>It is a complete proof that such a party exists. It just does not show one.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Random parties have few large groups. From the average it follows that good parties exist, even if nobody can name one.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-23-4-few-friends-many-strangers.html" data-finish>Finish and go to “Few friends, many strangers”</a>
+<a href="problem-23-2-order-is-unavoidable.html">Back to “Order is unavoidable”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

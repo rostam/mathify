@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order is unavoidable | Mathify</title><meta name="description" content="Ramsey's Theorem.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Friends and strangers</h2></div>
+<ol><li value="1"><a href="problem-23-1-six-guests.html" data-lesson="problem-23-1-six-guests"><span class="n">1</span><span class="t">Six guests</span></a></li><li value="2"><a href="problem-23-2-order-is-unavoidable.html" data-lesson="problem-23-2-order-is-unavoidable" aria-current="page"><span class="n">2</span><span class="t">Order is unavoidable</span></a></li><li value="3"><a href="problem-23-3-toss-a-coin.html" data-lesson="problem-23-3-toss-a-coin"><span class="n">3</span><span class="t">Toss a coin</span></a></li><li value="4"><a href="problem-23-4-few-friends-many-strangers.html" data-lesson="problem-23-4-few-friends-many-strangers"><span class="n">4</span><span class="t">Few friends, many strangers</span></a></li><li value="5"><a href="problem-23-5-closing-the-gap.html" data-lesson="problem-23-5-closing-the-gap"><span class="n">5</span><span class="t">Closing the gap</span></a></li></ol></section>
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-23-2-order-is-unavoidable"><p class="where"><a href="friends-and-strangers.html">Friends and strangers</a>, lesson 2 of 5</p><h1>Order is unavoidable</h1>
+
+<p>What about four who all know each other, or five? In 1930 the young English mathematician Frank Ramsey showed: <strong>if the party is only large enough, every size turns up.</strong></p>
+<figure class="demo" data-demo="px-ramsey"><figcaption>Choose the sizes. How many guests are needed?</figcaption></figure>
+<p>For <span class="g">four friends or four strangers</span> you need <span class="a">18</span> guests. For five and five nobody knows the exact number. It lies <span class="a">between 43 and 46</span>.</p>
+<p>That sounds close. But for 43 guests there are more possible parties than atoms in the universe, by far. Paul Erdős put it like this: if aliens threatened us and demanded the number for five, we should set all computers to work. If they demanded it for six, we should rather try to destroy the aliens.</p>
+<section class="theorem" id="ramsey-s-theorem-1930"><h2>Ramsey's Theorem (1930)</h2><p>For all sizes <span class="g"><span class="m"><i>s</i></span> and <span class="m"><i>t</i></span></span> there is <span class="a">a number of guests</span> from which on there are always <span class="m"><i>s</i></span> who all know each other or <span class="m"><i>t</i></span> who are all strangers.</p></section>
+
+<details><summary>How a mathematician would write it</summary><p>Erdős and Szekeres showed in 1935 that <span class="m"><i>r</i>(<i>s</i>, <i>t</i>) ≤ <i>r</i>(<i>s</i> − 1, <i>t</i>) + <i>r</i>(<i>s</i>, <i>t</i> − 1)</span>. The argument is that of Ada: look at one dot and at the larger of its two groups. So <span class="m"><i>r</i>(<i>s</i>, <i>t</i>)</span> is at most a binomial coefficient, <span class="m"><i>s</i> + <i>t</i> − 2</span> over <span class="m"><i>s</i> − 1</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="order-in-rows-erdo-s-and-szekeres-1935"><h3>Order in rows (Erdős and Szekeres, 1935)</h3><p>Among <span class="g"><span class="m"><i>n</i><sup>2</sup> + 1</span> different numbers in a row</span> there are always <span class="a"><span class="m"><i>n</i> + 1</span> that rise</span> or <span class="m"><i>n</i> + 1</span> that fall, read from left to right.</p><p class="use">Among 10 different numbers there are always 4 that rise or 4 that fall.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Ramsey needed the theorem for a question of logic. He died in 1930 aged 26. A whole field of mathematics now bears his name.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many guests are needed for four and four?</legend><button type="button" data-ok="1">18</button><button type="button" data-ok="0">8</button>
+      <p class="why" role="status" hidden>With 17 it can still be avoided, as you will see in lesson 4.</p></fieldset>
+<fieldset class="q"><legend>What is known about five and five?</legend><button type="button" data-ok="1">Only that the number lies between 43 and 46</button><button type="button" data-ok="0">It is exactly 25</button>
+      <p class="why" role="status" hidden>Far too many parties would have to be checked.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Every large enough party contains a large group of friends or of strangers. The exact numbers are known only in small cases.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-23-3-toss-a-coin.html" data-finish>Finish and go to “Toss a coin”</a>
+<a href="problem-23-1-six-guests.html">Back to “Six guests”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

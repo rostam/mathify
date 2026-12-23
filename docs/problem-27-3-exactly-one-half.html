@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exactly one half | Mathify</title><meta name="description" content="A perfect game in the plane.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Water through stone</h2></div>
+<ol><li value="1"><a href="problem-27-1-the-porous-stone.html" data-lesson="problem-27-1-the-porous-stone"><span class="n">1</span><span class="t">The porous stone</span></a></li><li value="2"><a href="problem-27-2-the-sudden-change.html" data-lesson="problem-27-2-the-sudden-change"><span class="n">2</span><span class="t">The sudden change</span></a></li><li value="3"><a href="problem-27-3-exactly-one-half.html" data-lesson="problem-27-3-exactly-one-half" aria-current="page"><span class="n">3</span><span class="t">Exactly one half</span></a></li><li value="4"><a href="problem-27-4-at-the-threshold.html" data-lesson="problem-27-4-at-the-threshold"><span class="n">4</span><span class="t">At the threshold</span></a></li><li value="5"><a href="problem-27-5-no-giant-yet.html" data-lesson="problem-27-5-no-giant-yet"><span class="n">5</span><span class="t">No giant yet</span></a></li></ol></section>
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-27-3-exactly-one-half"><p class="where"><a href="percolation.html">Water through stone</a>, lesson 3 of 5</p><h1>Exactly one half</h1>
+
+<p>There is one case that can be solved completely. Now it is not the cells but <span class="g">the connections</span> between dots that are open or closed.</p>
+<p>Draw a second grid whose dots lie in the middle of the squares. Each connection of the first grid crosses exactly one of the second. Rule: <span class="g">if the pink one is open</span>, <span class="a">the blue one is closed</span>, and the other way round.</p>
+<figure class="demo" data-demo="px-dual"><figcaption>Toss anew. Who gets through: pink from left to right or blue from top to bottom?</figcaption></figure>
+<p><strong>Always exactly one of the two gets through!</strong> Never both, never neither. And if the chance is one half, both have the same prospects. The board is chosen so that it looks the same for both after a quarter turn. So pink wins with a chance of exactly <span class="a">50 percent</span>, no matter how large the board is.</p>
+<section class="theorem" id="kesten-s-theorem-1980"><h2>Kesten's Theorem (1980)</h2><p>For connections in the square grid, the threshold is <span class="a">exactly 1/2</span>.</p></section>
+<p>It had been suspected for 20 years. The upper half was the hard one. And at 1/2 itself? In 1960 Theodore Harris had shown: <strong>there all pieces are still finite.</strong></p>
+<details><summary>How a mathematician would write it</summary><p>On a rectangle of <span class="m">(<i>n</i> + 1) × <i>n</i></span> dots the crossing probability at <span class="m"><i>p</i> = 1/2</span> is exactly <span class="m">1/2</span> for every <span class="m"><i>n</i></span>. Harris proved <span class="m">θ(1/2) = 0</span>, where <span class="m">θ(<i>p</i>)</span> is the chance that a given dot lies in an infinite cluster.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-game-of-hex"><h3>The game of Hex</h3><p>In <span class="g">the board game Hex</span> there is <span class="a">never a draw</span>.</p><p class="use">The reason is the same: either one colour gets through or the other does. It also yields a proof of Brouwer's fixed point theorem.</p></div></section><section class="matters"><h2>Why it matters</h2><p>A symmetry can replace long calculations. Here you see why mathematicians love it so much.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Can pink and blue both get through?</legend><button type="button" data-ok="1">No, never</button><button type="button" data-ok="0">Yes, often</button>
+      <p class="why" role="status" hidden>A pink path from left to right would have to cross a blue one from top to bottom.</p></fieldset>
+<fieldset class="q"><legend>What is the threshold for connections in the square grid?</legend><button type="button" data-ok="1">Exactly one half</button><button type="button" data-ok="0">About 0.5927</button>
+      <p class="why" role="status" hidden>That was the value for cells.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In the square grid pink and blue play a fair game. This is why the threshold is exactly 1/2, and at the threshold there is no infinite piece.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-27-4-at-the-threshold.html" data-finish>Finish and go to “At the threshold”</a>
+<a href="problem-27-2-the-sudden-change.html">Back to “The sudden change”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

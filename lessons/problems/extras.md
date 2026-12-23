@@ -419,3 +419,203 @@ An exception does not destroy an idea. It shows where its border runs. Good math
 @ 100
 What everyday life suggests is sometimes true after all. But only the search for exceptions showed exactly when.
 + At most two (Nadirashvili) | A {g:flat plate without holes} has at most {a:two really different} slowest patterns. | A square has two: warm to cold from left to right, and from top to bottom.
+
+@ 101
+Fair sharing is one of the oldest problems in mathematics. It led to a question that stayed open until our time.
++ You can always split further | {a:1/n = 1/(n+1) + 1/(n(n+1))} turns {g:one piece} into two smaller ones. | So every fraction has infinitely many Egyptian forms. For example, 1/2 = 1/3 + 1/6.
+
+@ 102
+Greedy methods are found everywhere in computing: they are quick and easy. This example shows both sides, that they work and that they can be far from the best.
++ Greed with odd numbers | If only {g:odd denominators} are allowed, does {a:the greedy method} always end? | Nobody knows. It has worked in every case that has been tried.
+
+@ 103
+The question of the shortest description turns up everywhere in mathematics and computing, from compressing pictures to planning routes.
++ Croot's Theorem (2003) | If you colour the whole numbers from 2 on with {a:finitely many colours}, some colour contains {g:different unit fractions that add up to 1}. | Erdős and Graham had asked for this. Later Thomas Bloom showed that every set that is thick enough contains such a sum.
+
+@ 104
+Such a lower limit is worth gold. It says: do not search any further, for it cannot be done with fewer.
++ Sylvester's numbers | The numbers {a:2, 3, 7, 43, 1807, …} have {g:no common prime factors} with one another. | Each is the product of all the earlier ones plus 1. This gives a new proof that there are infinitely many primes.
+
+@ 105
+Here you see how a result of a machine becomes human knowledge: people read it, tidy it up and explain it.
++ How many ways to make 1 (announced in 2026) | The number of ways to write 1 with {g:$k$ different unit fractions} grows {a:doubly exponentially} in $k$. | It comes from the same paper, and Bloom and van Doorn explain this part too.
+
+@ 106
+Gaps between primes are among the great themes of number theory. Small gaps lead to the twin primes, and large ones to this course.
++ Small gaps (Zhang, 2013) | Infinitely often two {g:primes} are at most {a:70 million} apart. | The limit was soon pushed down to 246. How it goes on is told in [the course on adding primes](@15.1).
+
+@ 107
+The Gaussian numbers solve questions about ordinary numbers, such as which are sums of two squares. Similar number worlds are used today in encryption.
++ Unique building blocks | Every {g:Gaussian number} other than zero is a product of Gaussian primes in {a:only one way}, up to order and quarter turns. | This is not true in every extension of the numbers. Its failure started a whole theory.
+
+@ 108
+Everyone can understand the question, and pictures can suggest an answer. But no picture is large enough to prove it.
++ Lonely primes | For every distance there are {g:Gaussian primes} without {a:a single neighbour} within that distance. | The number 20,785,207 is a Gaussian prime with no other within 17 steps.
+
+@ 109
+Sieves are the oldest tool for primes, more than 2,000 years old. Here the sieve does not search for primes. It builds a wall.
++ Independent remainders (Chinese Remainder Theorem) | For {g:different primes} the remainders can be {a:prescribed freely and all at once}. | So the holes of the different primes are spread as if they knew nothing of each other.
+
+@ 110
+"Information" was invented for telephone lines. Today it proves theorems about primes. Good ideas do not stay in their own field.
++ Information has a limit (Shannon, 1948) | A choice among {g:$N$ possibilities} carries at most {a:$log_2 N$ bits} of information. | On this rest data compression, mobile phones and the proof of this course.
+
+@ 111
+The sentence "complete disorder is impossible" begins here. In every large structure there is a small orderly one.
++ The pigeonhole principle | If {g:more things than boxes} are given, some box holds {a:at least two}. | This simple principle is behind the proof. In the same way, in every large city there are two people with exactly the same number of hairs.
+
+@ 112
+Ramsey needed the theorem for a question of logic. He died in 1930 aged 26. A whole field of mathematics now bears his name.
++ Order in rows (Erdős and Szekeres, 1935) | Among {g:$n^2 + 1$ different numbers in a row} there are always {a:$n + 1$ that rise} or $n + 1$ that fall, read from left to right. | Among 10 different numbers there are always 4 that rise or 4 that fall.
+
+@ 113
+The probabilistic method is one of the most powerful in mathematics today. With it one designs networks, codes and fast computer methods.
++ A smaller base (Campos, Griffiths, Morris and Sahasrabudhe, 2023) | The number for {g:$k$ friends or $k$ strangers} is at most {a:$3.993^k$} for large $k$. | After almost 90 years this was the first real progress on the limit $4^k$.
+
+@ 114
+Pure chance is good, but geometry can be even better. The best results of recent years combine both.
++ The Paley networks | Join two seats if their distance is {a:a square} when divided by {g:a suitable prime}. This looks like chance but is fixed. | With 17 seats one gets exactly the jumps 1, 2, 4 and 8.
+
+@ 115
+Here people and machines built on each other: geometry by people, then a refinement by a machine.
++ Random things cannot be shortened | Of all {g:rows of $n$ coin tosses}, fewer than {a:one in 500} can be described with 10 or more signs fewer. | There are simply not enough short descriptions. Many modern proofs use this.
+
+@ 116
+Equal distances mean order. Whoever understands how much order fits into many points understands something about crystals, networks and codes.
++ Four points | In the plane, {g:three points} can all be {a:equally far apart}, but four cannot. | In space four are possible. This is important in [the course on cutting shapes](@25.3).
+
+@ 117
+Number theory helps geometry here. Such bridges between fields often lead to the deepest results. The solution from 2026 is a bridge of this kind too.
++ Many directions (Jacobi, 1834) | {g:65} is a sum of two squares in {a:16 ways}, if order and signs count. | The formula counts divisors. So a question about circles becomes one about divisibility.
+
+@ 118
+The same argument, counting crossings, helps with bricks, with chips and with distances. A good idea pays off many times.
++ Points on lines | {g:$n$ points and $n$ lines} meet at most about {a:$n^{4/3}$} times, and grids really reach this. | For lines the question is settled. Circles are harder.
+
+@ 119
+Distances are what a sensor measures. How much is known if you know all distances? This matters for finding the shape of molecules or the places of radio masts.
++ The polynomial method | Through {g:any given points} one can lay {a:a curved surface of low degree}. It cuts space so evenly that one can count in each piece. | With this method several famous problems have been solved since 2008, among them a finite version of [the turning needle](@14.1).
+
+@ 120
+Nearly all experts had believed the opposite. Even good intuition can be wrong, and that is why proofs are needed.
++ In space (announced in 2026) | In {g:three dimensions} $n$ points have at least about {a:$n^{2/3}$} different distances, as many as in a grid. | This comes from a further paper, which has not been checked by computer.
+
+@ 121
+Cutting things into smaller pieces is the basic idea of every map, every index and every fast search. Here we ask for the smallest number.
++ The Borsuk–Ulam Theorem (1933) | At every moment there are {g:two opposite places on Earth} with {a:the same temperature and the same air pressure}. | You know it from [the topology course](algebraic-topology.html). It is the reason why a ball needs so many pieces.
+
+@ 122
+Instead of treating infinitely many cases, one finds a single one that contains them all. This trick is worth remembering.
++ The smallest cover (Lebesgue's question, 1914) | What is {a:the smallest area} of a shape without dents into which {g:every shape of diameter 1} fits? | This is still unknown. The answer lies between 0.832 and 0.8441.
+
+@ 123
+Patterns from small dimensions are tempting. Our imagination ends at three, and that is exactly where many surprises begin.
++ Points at equal distance | In {g:dimension $d$} there are at most {a:$d + 1$ points} that are all equally far apart. | This is why the number of pieces can never be smaller than $d + 1$ for all shapes.
+
+@ 124
+Computers describe pictures, texts and customers by long lists, that is, by points in high dimensions. There our intuition fails, and it is good to know how.
++ Frankl and Wilson (1981) | If one {a:number of common elements} is forbidden for {g:groups of equal size}, there can be only comparatively few groups. | The theorem also gives explicit examples for [Ramsey's question](@23.3).
+
+@ 125
+The best counterexamples are often not monsters but well-known beauties seen in a new light.
++ Perpendicular lines | In {g:a space of $d$ dimensions} at most {a:$d$ lines} are all perpendicular to one another. | For four dimensions this is four. So one may first think that 4 groups are enough. In fact more than 10 are needed.
+
+@ 126
+Delivery vans, drills that make holes in circuit boards and telescopes that visit many stars all need good round trips.
++ The travelling salesperson | Find {a:the shortest} {g:round trip} through given cities. | Nobody knows a method that is always fast. But tours through tens of thousands of cities have been solved exactly by computer.
+
+@ 127
+Snow ploughs and postal workers must go along every street: that is Euler's question. Delivery vans must visit addresses: that is Hamilton's.
++ Odd corners come in pairs | In every network {a:the number of corners with an odd number of edges} is {g:even}. | At every party the number of guests who shake an odd number of hands is even.
+
+@ 128
+A failed proof is not worthless. Tait's idea and Tutte's answer founded a part of the theory of networks.
++ Four connections are enough (Tutte, 1956) | If a network can be drawn without crossings, and one must remove {a:at least four} dots to break it apart, then it has {g:a round trip}. | So the trouble lies only with solids where three dots are enough.
+
+@ 129
+If a conjecture fails, one asks which extra condition would save it. This is how good new questions arise.
++ Equally many of both | If there is a round trip and the corners are {g:black and white}, there are {a:equally many} of both. | This is a quick test: with unequal numbers you can stop searching at once.
+
+@ 130
+Often a problem becomes easier if you look at the areas instead of the lines. In mathematics this change of view is called duality.
++ Trees have one edge fewer | A tree with {g:$n$ dots} has exactly {a:$n − 1$ edges}. | With this simple count one can check that the two trees together contain the right number of faces.
+
+@ 131
+Coffee through powder, oil through rock, electricity through a mixture of metal and plastic: all follow this pattern.
++ Harris's inequality (1960) | Good news about openings goes together: if you know that {g:one connection} is open, {a:the chance of another} never falls. | This simple fact is used in nearly every proof of the subject.
+
+@ 132
+With epidemics the threshold decides everything: if each infected person infects fewer than one other on average, the disease dies out. Vaccination aims at this.
++ Only one giant (Aizenman, Kesten and Newman, 1987) | On these grids there is never more than {a:one} {g:infinite piece}. | Two giants would touch each other somewhere sooner or later.
+
+@ 133
+A symmetry can replace long calculations. Here you see why mathematicians love it so much.
++ The game of Hex | In {g:the board game Hex} there is {a:never a draw}. | The reason is the same: either one colour gets through or the other does. It also yields a proof of Brouwer's fixed point theorem.
+
+@ 134
+In nature the most interesting things happen at such thresholds: water that starts to boil, magnets that lose their force. There the same patterns appear on all scales.
++ Patterns in the plane (Smirnov, 2001) | For {g:cells shaped like hexagons} the pieces at the threshold keep {a:their laws of chance} if you bend the picture without changing angles. | Stanislav Smirnov received the Fields Medal for this in 2010.
+
+@ 135
+Here you can see how research works in 2026: people lay the ground, machines close a gap, and people then explain what has happened.
++ The threshold of a tree | In {g:a network that branches into $b$ new paths at every dot}, the threshold is {a:exactly $1/b$}. | Then each dot has one open path on average, just as in the families of lesson 4.
+
+@ 136
+Randomness is a raw material of our time. Whoever wants to use it must know when something is random enough.
++ Borel's law of small chances | A deck in {g:perfect order} is exactly as likely as {a:any other} order. | It only seems stranger, because we notice it. That is why "it looks mixed" is no proof.
+
+@ 137
+"How far is this from pure chance?" is asked wherever computers simulate something: in physics, in medicine and in forecasts.
++ The coupon collector | If {g:$n$ different pictures} come at random in packets, you need about {a:$n × ln n$ packets} until you have all. | It is the same calculation as for the bottom card.
+
+@ 138
+Casinos changed their machines after such studies. One machine, tested by Diaconis and Susan Holmes, left so much order that one could guess more than nine cards correctly on average.
++ Too few shuffles | After {g:$k$ riffles} at most {a:$2^k$ rising runs} are possible. A deck in random order has about half as many runs as cards. | For 52 cards this is about 26. So fewer than 5 riffles can never be enough.
+
+@ 139
+Shuffles of this kind are used to encrypt numbers such as those of credit cards, so that the result looks like a card number again. For this one must know how many rounds are needed.
++ Single things and the whole | {g:Each part} can be {a:perfectly random} and yet the whole can be fully determined. | Toss a coin and lay down a second one with the opposite side up. Each alone is random, but together they are not.
+
+@ 140
+From the power 44 to the power 1: this is how progress often looks. First someone shows that it works at all. Then it gets better step by step.
++ Counting is enough | With {g:$t$ coin tosses} one can reach at most {a:$2^t$ different orders}. | For 52 cards one therefore needs at least 226 tosses, however clever the method.
+
+@ 141
+Without random tests for primes there would be hardly any encryption on the internet.
++ Primes without luck (Agrawal, Kayal and Saxena, 2002) | There is a fast method that recognises {g:primes} {a:without any chance}. | Neeraj Kayal and Nitin Saxena had only just finished their first degree. For this one question luck is therefore not needed.
+
+@ 142
+The first search engines ranked web pages with a random walker who clicks on links. The pages that it visits often are important.
++ A walk in the plane (Pólya, 1921) | Whoever staggers at random on {g:an endless grid in the plane} {a:returns home with certainty}. In space one does so only with a chance of about 34 percent. | A drunk person finds the way home, but a drunk bird may not, as Shizuo Kakutani put it.
+
+@ 143
+Memory is expensive where much data flows by: in sensors, in network devices and in hearing aids. There one must manage with little.
++ Savitch's Theorem (1970) | Whoever can solve a task by {g:guessing the right way} with little memory can also do so without guessing, with {a:the square} of the memory. | The square of 20 is 400. That is still little, but no longer tiny.
+
+@ 144
+Networks without bottlenecks are also used to build telephone networks and codes that correct errors. More about them is in [the graph theory course](algebraic-graph-theory.html).
++ Universal instructions | There is {g:one fixed list of turns} that leads through {a:every maze} of a given size and visits all places. | A random list does it almost certainly. That is how one knows that such lists exist.
+
+@ 145
+Is chance a real power or only a convenience? This question reaches from computer science into philosophy. Here there is now a clear answer for one part.
++ Hard puzzles replace dice (Impagliazzo and Wigderson, 1997) | If there are {g:tasks that are hard enough}, then {a:P = BPP}, so fast calculations need no luck. | The results of hard tasks look like chance. Avi Wigderson received the Turing Award for 2023, also for work of this kind.
+
+@ 146
+Bees, bundles of cables, cans on pallets: wherever round things have to fit into little space, the triangular grid turns up.
++ Cannonballs (Hales, 1998) | In space {g:the pile of the greengrocer} is the densest: it fills {a:74 percent}. | Kepler had suspected this in 1611. Thomas Hales's proof was later checked completely by computer.
+
+@ 147
+The same pattern appears in superconductors, where tiny magnetic whirls repel each other. Alexei Abrikosov predicted it in 1957, and he received the Nobel Prize in 2003.
++ Points on a sphere (Thomson, 1904) | How do {g:$n$ electrons} arrange themselves on {a:a sphere}? | Proved only for a few numbers, such as 4, 6 and 12. On a sphere there must always be faults, just as every football needs pentagons.
+
+@ 148
+If one pattern is best for all forces, we understand why it appears in such different things in nature.
++ On a line (Cohn and Kumar, 2007) | On {g:a line} equal distances are {a:the best} for every push of this kind. | This was the first case in which an endless pattern was shown to be universally optimal.
+
+@ 149
+Packings of balls in 24 dimensions are no mere game: they are codes that correct errors. The Voyager space probes used a relative of the Leech lattice for their pictures.
++ Two-dimensional mystery | For {g:the plane} the best packing was long known, but {a:the helper function} was not. | The simple dimension was the harder one for this method. A paper from 2026 claims to have this function too.
+
+@ 150
+Why is there order in the world? For the plane there is now a proof that simple repulsion leads to a perfect pattern.
++ Poisson's formula | For {g:every grid} the sum over its points equals {a:a sum over the points of its mirror grid}. | This formula connects the helper function with its waves. It is the engine of all proofs in this course.

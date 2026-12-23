@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lost in a maze | Mathify</title><meta name="description" content="Stagger to the exit.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Computing without luck</h2></div>
+<ol><li value="1"><a href="problem-29-1-dice-for-a-computer.html" data-lesson="problem-29-1-dice-for-a-computer"><span class="n">1</span><span class="t">Dice for a computer</span></a></li><li value="2"><a href="problem-29-2-lost-in-a-maze.html" data-lesson="problem-29-2-lost-in-a-maze" aria-current="page"><span class="n">2</span><span class="t">Lost in a maze</span></a></li><li value="3"><a href="problem-29-3-a-tiny-notebook.html" data-lesson="problem-29-3-a-tiny-notebook"><span class="n">3</span><span class="t">A tiny notebook</span></a></li><li value="4"><a href="problem-29-4-a-hand-on-the-wall.html" data-lesson="problem-29-4-a-hand-on-the-wall"><span class="n">4</span><span class="t">A hand on the wall</span></a></li><li value="5"><a href="problem-29-5-without-luck.html" data-lesson="problem-29-5-without-luck"><span class="n">5</span><span class="t">Without luck</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-29-2-lost-in-a-maze"><p class="where"><a href="without-luck.html">Computing without luck</a>, lesson 2 of 5</p><h1>Lost in a maze</h1>
+
+<p>You are standing in <span class="g">a maze</span>, without a map and without a pencil. You cannot even remember where you have been. What do you do? <strong>Choose a way at random at each crossing.</strong></p>
+<figure class="demo" data-demo="px-maze"><figcaption>Let the walker go. Will it find the exit?</figcaption></figure>
+<p>It looks foolish, but it works. You will certainly reach the exit, and it does not even take terribly long.</p>
+<section class="theorem" id="random-walks-find-the-way-aleliunas-karp-lipton-lova-sz-and-rackoff-1979"><h2>Random walks find the way (Aleliunas, Karp, Lipton, Lovász and Rackoff, 1979)</h2><p>In a maze with <span class="g"><span class="m"><i>n</i></span> places and <span class="m"><i>m</i></span> passages</span>, a random walk visits every place after <span class="a">at most <span class="m">2<i>m</i>(<i>n</i> − 1)</span> steps</span> on average.</p></section>
+<p>For a maze with 100 places and 120 passages that is at most about 24,000 steps. In most mazes it is far quicker. The walker remembers <strong>nothing at all</strong>.</p>
+<p>The method needs no memory, but it needs luck. With bad luck it takes longer. Could one also find the way for certain, with just as little memory?</p>
+<details><summary>How a mathematician would write it</summary><p>In the long run a random walk on a connected graph uses each edge equally often in each direction. So it returns to a place with <span class="m"><i>d</i></span> passages after <span class="m">2<i>m</i>/<i>d</i></span> steps on average. Walking round a spanning tree gives the bound.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="a-walk-in-the-plane-po-lya-1921"><h3>A walk in the plane (Pólya, 1921)</h3><p>Whoever staggers at random on <span class="g">an endless grid in the plane</span> <span class="a">returns home with certainty</span>. In space one does so only with a chance of about 34 percent.</p><p class="use">A drunk person finds the way home, but a drunk bird may not, as Shizuo Kakutani put it.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The first search engines ranked web pages with a random walker who clicks on links. The pages that it visits often are important.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What must the random walker remember?</legend><button type="button" data-ok="1">Nothing about its way</button><button type="button" data-ok="0">All the places it has visited</button>
+      <p class="why" role="status" hidden>At each crossing it simply throws the dice again.</p></fieldset>
+<fieldset class="q"><legend>How long does it take at most on average?</legend><button type="button" data-ok="1">About twice the product of passages and places</button><button type="button" data-ok="0">For ever</button>
+      <p class="why" role="status" hidden>It is certain that it gets there at some point.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Whoever chooses at random at each crossing finds the way out of every maze. No memory is needed, only luck and patience.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-29-3-a-tiny-notebook.html" data-finish>Finish and go to “A tiny notebook”</a>
+<a href="problem-29-1-dice-for-a-computer.html">Back to “Dice for a computer”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dice for a computer | Mathify</title><meta name="description" content="How chance helps.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Computing without luck</h2></div>
+<ol><li value="1"><a href="problem-29-1-dice-for-a-computer.html" data-lesson="problem-29-1-dice-for-a-computer" aria-current="page"><span class="n">1</span><span class="t">Dice for a computer</span></a></li><li value="2"><a href="problem-29-2-lost-in-a-maze.html" data-lesson="problem-29-2-lost-in-a-maze"><span class="n">2</span><span class="t">Lost in a maze</span></a></li><li value="3"><a href="problem-29-3-a-tiny-notebook.html" data-lesson="problem-29-3-a-tiny-notebook"><span class="n">3</span><span class="t">A tiny notebook</span></a></li><li value="4"><a href="problem-29-4-a-hand-on-the-wall.html" data-lesson="problem-29-4-a-hand-on-the-wall"><span class="n">4</span><span class="t">A hand on the wall</span></a></li><li value="5"><a href="problem-29-5-without-luck.html" data-lesson="problem-29-5-without-luck"><span class="n">5</span><span class="t">Without luck</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-29-1-dice-for-a-computer"><p class="where"><a href="without-luck.html">Computing without luck</a>, lesson 1 of 5</p><h1>Dice for a computer</h1>
+
+<p>Is 1,000,003 a prime? You could try all possible divisors. For numbers with 300 digits this is hopeless. But there is a trick: <strong>ask a random witness.</strong></p>
+<p>Choose <span class="g">a random number</span> below the one in question and carry out a short calculation with it. If the number is not a prime, then most witnesses <span class="a">expose</span> it. If ten witnesses find nothing, you can be nearly sure.</p>
+<figure class="demo" data-demo="px-witness"><figcaption>Choose a number. How many of the possible witnesses expose it?</figcaption></figure>
+
+<section class="theorem" id="honest-witnesses-rabin-1980"><h2>Honest witnesses (Rabin, 1980)</h2><p>If <span class="g">an odd number is not a prime</span>, then <span class="a">at least three quarters</span> of the possible witnesses expose it.</p></section>
+<p>With ten random witnesses the risk of a mistake is less than one in a million. With 50 it is smaller than the chance that the computer breaks down during the calculation. Every time you open a secure web page, primes found in this way are at work.</p>
+<p>This leads to the question of the course: does the computer <strong>need</strong> this luck? Or can one always do without?</p>
+<details><summary>How a mathematician would write it</summary><p>For <span class="m"><i>n</i> − 1 = 2<sup><i>s</i></sup> <i>d</i></span> with odd <span class="m"><i>d</i></span>, the number <span class="m"><i>a</i></span> is a witness if <span class="m"><i>a</i><sup><i>d</i></sup></span> is not 1 and none of <span class="m"><i>a</i><sup><i>d</i></sup>, <i>a</i><sup>2<i>d</i></sup>, …, <i>a</i><sup>2^{<i>s</i>−1</sup><i>d</i>}</span> is −1 modulo <span class="m"><i>n</i></span>. Gary Miller had found the test in 1976.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="primes-without-luck-agrawal-kayal-and-saxena-2002"><h3>Primes without luck (Agrawal, Kayal and Saxena, 2002)</h3><p>There is a fast method that recognises <span class="g">primes</span> <span class="a">without any chance</span>.</p><p class="use">Neeraj Kayal and Nitin Saxena had only just finished their first degree. For this one question luck is therefore not needed.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Without random tests for primes there would be hardly any encryption on the internet.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does a witness do?</legend><button type="button" data-ok="1">It shows that a number is not a prime</button><button type="button" data-ok="0">It names a divisor</button>
+      <p class="why" role="status" hidden>It exposes the number without saying which divisors it has.</p></fieldset>
+<fieldset class="q"><legend>How safe are ten random witnesses?</legend><button type="button" data-ok="1">The risk is below one in a million</button><button type="button" data-ok="0">They are right half the time</button>
+      <p class="why" role="status" hidden>A quarter times itself ten times is less than a millionth.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Chance can make calculations very fast, with a tiny risk of error. We ask whether one can always do without it.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-29-2-lost-in-a-maze.html" data-finish>Finish and go to “Lost in a maze”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The crash | Mathify</title><meta name="description" content="False in high dimensions.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Cutting shapes smaller</h2></div>
+<ol><li value="1"><a href="problem-25-1-cut-it-smaller.html" data-lesson="problem-25-1-cut-it-smaller"><span class="n">1</span><span class="t">Cut it smaller</span></a></li><li value="2"><a href="problem-25-2-three-are-always-enough.html" data-lesson="problem-25-2-three-are-always-enough"><span class="n">2</span><span class="t">Three are always enough</span></a></li><li value="3"><a href="problem-25-3-one-more-than-the-dimension.html" data-lesson="problem-25-3-one-more-than-the-dimension"><span class="n">3</span><span class="t">One more than the dimension</span></a></li><li value="4"><a href="problem-25-4-the-crash.html" data-lesson="problem-25-4-the-crash" aria-current="page"><span class="n">4</span><span class="t">The crash</span></a></li><li value="5"><a href="problem-25-5-lines-as-points.html" data-lesson="problem-25-5-lines-as-points"><span class="n">5</span><span class="t">Lines as points</span></a></li></ol></section>
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-25-4-the-crash"><p class="where"><a href="cutting-shapes.html">Cutting shapes smaller</a>, lesson 4 of 5</p><h1>The crash</h1>
+
+<p>In 1993 Jeff Kahn and Gil Kalai refuted the conjecture in a paper of three pages. Their example lives in dimension 1,325. How can one think in 1,325 dimensions?</p>
+<p>With <span class="g">lists of zeros and ones</span>. A list with 1,325 entries is a point in dimension 1,325. Two lists are farther apart the <span class="a">more places they differ in</span>. So a question about shapes becomes one about lists. And for lists there was a strong theorem: whoever avoids a certain number of agreements can have only few lists.</p>
+<figure class="demo" data-demo="px-places"><figcaption>Tap to change the entries. When do two lists have the greatest distance?</figcaption></figure>
+<p>So each piece can hold only few lists, but there are very many lists in all. <strong>Therefore one needs very many pieces</strong>, far more than 1,326.</p>
+<section class="theorem" id="kahn-and-kalai-1993"><h2>Kahn and Kalai (1993)</h2><p>In <span class="g">high dimensions</span> Borsuk's rule is false. The number of pieces needed grows even <span class="a">faster than any power of the dimension</span>.</p></section>
+<p>After that a hunt began for the lowest dimension with an exception: 946, then 561, 323, 298. In 2013 Andriy Bondarenko reached 65 with a network of 416 points. Then came 64, and in May 2026 Max Grinsztajn found one in dimension 63 with the help of an AI model.</p>
+<details><summary>How a mathematician would write it</summary><p>Kahn and Kalai use a theorem of Frankl and Wilson on families of sets with one forbidden intersection size. The number of pieces is at least <span class="m">1.2<sup>√<i>d</i></sup></span> for large <span class="m"><i>d</i></span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="frankl-and-wilson-1981"><h3>Frankl and Wilson (1981)</h3><p>If one <span class="a">number of common elements</span> is forbidden for <span class="g">groups of equal size</span>, there can be only comparatively few groups.</p><p class="use">The theorem also gives explicit examples for <a href="problem-23-3-toss-a-coin.html">Ramsey's question</a>.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Computers describe pictures, texts and customers by long lists, that is, by points in high dimensions. There our intuition fails, and it is good to know how.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What takes the place of points in 1,325 dimensions?</legend><button type="button" data-ok="1">Lists with 1,325 entries</button><button type="button" data-ok="0">Drawings with 1,325 colours</button>
+      <p class="why" role="status" hidden>Each entry says how far to go in one direction.</p></fieldset>
+<fieldset class="q"><legend>Why does one need so many pieces?</legend><button type="button" data-ok="1">Each piece can hold only few of the many lists</button><button type="button" data-ok="0">The pieces are too large</button>
+      <p class="why" role="status" hidden>A theorem about lists limits each piece.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In 1993 Borsuk's rule fell in very high dimensions. Then the record was lowered bit by bit, down to dimension 63.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-25-5-lines-as-points.html" data-finish>Finish and go to “Lines as points”</a>
+<a href="problem-25-3-one-more-than-the-dimension.html">Back to “One more than the dimension”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

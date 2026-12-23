@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pairs and coins | Mathify</title><meta name="description" content="Thorp's shuffle.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Shuffling cards</h2></div>
+<ol><li value="1"><a href="problem-28-1-how-mixed-is-mixed.html" data-lesson="problem-28-1-how-mixed-is-mixed"><span class="n">1</span><span class="t">How mixed is mixed?</span></a></li><li value="2"><a href="problem-28-2-measuring-order.html" data-lesson="problem-28-2-measuring-order"><span class="n">2</span><span class="t">Measuring order</span></a></li><li value="3"><a href="problem-28-3-seven-shuffles.html" data-lesson="problem-28-3-seven-shuffles"><span class="n">3</span><span class="t">Seven shuffles</span></a></li><li value="4"><a href="problem-28-4-pairs-and-coins.html" data-lesson="problem-28-4-pairs-and-coins" aria-current="page"><span class="n">4</span><span class="t">Pairs and coins</span></a></li><li value="5"><a href="problem-28-5-as-fast-as-possible.html" data-lesson="problem-28-5-as-fast-as-possible"><span class="n">5</span><span class="t">As fast as possible</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-28-4-pairs-and-coins"><p class="where"><a href="shuffling-cards.html">Shuffling cards</a>, lesson 4 of 5</p><h1>Pairs and coins</h1>
+
+<p>Edward Thorp became famous because he showed how to win at blackjack. In 1973 he described a shuffle that is ideal for computers.</p>
+<p>Cut the deck exactly in half. Now take the first card of <span class="g">the left half</span> and the first of <span class="g">the right half</span>. <span class="a">Toss a coin</span> for which comes first. Do the same with the second cards, and so on.</p>
+<figure class="demo" data-demo="px-thorp"><figcaption>Shuffle and follow the yellow card. How are the colours mixed?</figcaption></figure>
+<p>With 16 cards a single card is <strong>perfectly random after only 4 shuffles</strong>. Each shuffle decides with one toss about one digit of its place, written in the system with base 2. After 4 tosses the place is completely random.</p>
+<section class="theorem" id="one-single-card"><h2>One single card</h2><p>In a deck of <span class="g"><span class="m">2<sup><i>d</i></sup></span> cards</span>, after <span class="a"><span class="m"><i>d</i></span> Thorp shuffles</span> each single card is in every place <span class="a">with the same chance</span>.</p></section>
+<p>But this does not mean that the deck is mixed! The cards <strong>know something about each other</strong>: after one shuffle, for example, the partners still lie side by side. It is like with dancers. Each can stand anywhere, and yet they may still dance in pairs.</p>
+<details><summary>How a mathematician would write it</summary><p>Number the places from 0 to <span class="m">2<sup><i>d</i></sup> − 1</span> in binary. A Thorp shuffle moves the first digit to the end and replaces it by a fair coin, with opposite coins for the two partners. After <span class="m"><i>d</i></span> steps all digits are fresh.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="single-things-and-the-whole"><h3>Single things and the whole</h3><p><span class="g">Each part</span> can be <span class="a">perfectly random</span> and yet the whole can be fully determined.</p><p class="use">Toss a coin and lay down a second one with the opposite side up. Each alone is random, but together they are not.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Shuffles of this kind are used to encrypt numbers such as those of credit cards, so that the result looks like a card number again. For this one must know how many rounds are needed.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many tosses does one Thorp shuffle of 16 cards need?</legend><button type="button" data-ok="1">8</button><button type="button" data-ok="0">1</button>
+      <p class="why" role="status" hidden>One for each of the eight pairs.</p></fieldset>
+<fieldset class="q"><legend>What is not yet achieved after <span class="m"><i>d</i></span> shuffles?</legend><button type="button" data-ok="1">The order of the whole deck is random</button><button type="button" data-ok="0">The place of a single card is random</button>
+      <p class="why" role="status" hidden>Single cards are mixed, but they still depend on one another.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In Thorp's shuffle a coin decides for each pair. Single cards are soon random. The whole deck takes longer, and it was unclear how much.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-28-5-as-fast-as-possible.html" data-finish>Finish and go to “As fast as possible”</a>
+<a href="problem-28-3-seven-shuffles.html">Back to “Seven shuffles”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

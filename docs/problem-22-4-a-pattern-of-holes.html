@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A pattern of holes | Mathify</title><meta name="description" content="A sieve that repeats.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Islands of primes</h2></div>
+<ol><li value="1"><a href="problem-22-1-gaps-between-primes.html" data-lesson="problem-22-1-gaps-between-primes"><span class="n">1</span><span class="t">Gaps between primes</span></a></li><li value="2"><a href="problem-22-2-numbers-in-a-plane.html" data-lesson="problem-22-2-numbers-in-a-plane"><span class="n">2</span><span class="t">Numbers in a plane</span></a></li><li value="3"><a href="problem-22-3-the-walk.html" data-lesson="problem-22-3-the-walk"><span class="n">3</span><span class="t">The walk</span></a></li><li value="4"><a href="problem-22-4-a-pattern-of-holes.html" data-lesson="problem-22-4-a-pattern-of-holes" aria-current="page"><span class="n">4</span><span class="t">A pattern of holes</span></a></li><li value="5"><a href="problem-22-5-only-islands.html" data-lesson="problem-22-5-only-islands"><span class="n">5</span><span class="t">Only islands</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-22-4-a-pattern-of-holes"><p class="where"><a href="prime-islands.html">Islands of primes</a>, lesson 4 of 5</p><h1>A pattern of holes</h1>
+
+<p>How can one say something about <strong>all</strong> primes at once? With an old idea: the sieve. Cross out the multiples of 5, then those of 13, and so on. What is left contains all large primes, and other numbers too.</p>
+<p>In the plane, cross out all multiples of <span class="m">2 + <i>i</i></span> and of <span class="m">2 − <i>i</i></span>. <span class="a">16 of 25</span> numbers remain, in <span class="g">a pattern that repeats</span> every 5 steps. Then come the parts of 13, then those of 17.</p>
+<figure class="demo" data-demo="px-sieve"><figcaption>Add primes to the sieve. How much is left?</figcaption></figure>
+<p>The remaining numbers become fewer and fewer. And the pattern always repeats, though in longer and longer steps. <strong>This is the great advantage:</strong> the primes themselves are unruly, but a sieve with finitely many primes is as regular as wallpaper.</p>
+<section class="theorem" id="the-sieve-empties-the-plane"><h2>The sieve empties the plane</h2><p>With enough primes of <span class="a">remainder 1 modulo 4</span>, the share of <span class="g">numbers that remain</span> becomes <span class="a">as small as you like</span>.</p></section>
+<p>But few numbers can still form a path! A thin line through the plane takes hardly any room, and yet it leads to infinity. So it is not enough that little is left. You must also show that it <strong>does not hang together</strong>.</p>
+<details><summary>How a mathematician would write it</summary><p>The parts of a prime <span class="m"><i>p</i> = 1</span> modulo 4 each remove one of <span class="m"><i>p</i></span> residue classes. The remaining share is the product of <span class="m">(1 − 1/<i>p</i>)<sup>2</sup></span>, which tends to 0, because the sum of <span class="m">1/<i>p</i></span> over these primes diverges (Dirichlet).</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="independent-remainders-chinese-remainder-theorem"><h3>Independent remainders (Chinese Remainder Theorem)</h3><p>For <span class="g">different primes</span> the remainders can be <span class="a">prescribed freely and all at once</span>.</p><p class="use">So the holes of the different primes are spread as if they knew nothing of each other.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Sieves are the oldest tool for primes, more than 2,000 years old. Here the sieve does not search for primes. It builds a wall.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What is the advantage of a finite sieve?</legend><button type="button" data-ok="1">What remains has a repeating pattern</button><button type="button" data-ok="0">Only primes remain</button>
+      <p class="why" role="status" hidden>Other numbers remain too, but the pattern is regular.</p></fieldset>
+<fieldset class="q"><legend>Why is it not enough that few numbers remain?</legend><button type="button" data-ok="1">Even a thin line can lead to infinity</button><button type="button" data-ok="0">The primes are even fewer</button>
+      <p class="why" role="status" hidden>What counts is whether the rest hangs together.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Crossing out the multiples of finitely many primes gives a repeating pattern. Little is left, but that alone does not rule out a path.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-22-5-only-islands.html" data-finish>Finish and go to “Only islands”</a>
+<a href="problem-22-3-the-walk.html">Back to “The walk”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

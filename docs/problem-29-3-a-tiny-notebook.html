@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A tiny notebook | Mathify</title><meta name="description" content="How much must one remember?">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Computing without luck</h2></div>
+<ol><li value="1"><a href="problem-29-1-dice-for-a-computer.html" data-lesson="problem-29-1-dice-for-a-computer"><span class="n">1</span><span class="t">Dice for a computer</span></a></li><li value="2"><a href="problem-29-2-lost-in-a-maze.html" data-lesson="problem-29-2-lost-in-a-maze"><span class="n">2</span><span class="t">Lost in a maze</span></a></li><li value="3"><a href="problem-29-3-a-tiny-notebook.html" data-lesson="problem-29-3-a-tiny-notebook" aria-current="page"><span class="n">3</span><span class="t">A tiny notebook</span></a></li><li value="4"><a href="problem-29-4-a-hand-on-the-wall.html" data-lesson="problem-29-4-a-hand-on-the-wall"><span class="n">4</span><span class="t">A hand on the wall</span></a></li><li value="5"><a href="problem-29-5-without-luck.html" data-lesson="problem-29-5-without-luck"><span class="n">5</span><span class="t">Without luck</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-29-3-a-tiny-notebook"><p class="where"><a href="without-luck.html">Computing without luck</a>, lesson 3 of 5</p><h1>A tiny notebook</h1>
+
+<p>Now we count <span class="a">memory</span>. If the maze has a million places, you can write down <span class="g">your present place</span> with only <span class="a">20 digits</span> of 0 and 1. For that is enough to tell a million things apart.</p>
+<p>If, on the other hand, you wanted to tick off <strong>all visited places</strong>, you would need a million ticks.</p>
+<figure class="demo" data-demo="px-notebook"><figcaption>Choose the size of the maze. Compare the two notebooks.</figcaption></figure>
+<p>A calculation that needs only a notebook of the first kind uses <span class="a">logarithmic</span> memory. It can remember a few places and count a little, but no more. It is as if you were to search the whole internet with a note the size of a stamp.</p>
+<section class="theorem" id="room-for-a-few-numbers"><h2>Room for a few numbers</h2><p>To tell <span class="g"><span class="m"><i>n</i></span> places</span> apart one needs only <span class="a">about <span class="m"><i>l</i><i>o</i><i>g</i><sub>2</sub> <i>n</i></span></span> digits of 0 and 1.</p></section>
+<p>The class of tasks that can be solved in this way without luck is called L. If the dice are allowed, and small errors too, it is called BPL. Clearly BPL can do at least as much as L. <strong>Can it do more?</strong></p>
+<details><summary>How a mathematician would write it</summary><p>L contains the problems decidable with <span class="m"><i>O</i>(<i>l</i><i>o</i><i>g</i> <i>n</i>)</span> bits of work space. For BPL one may toss coins, must finish within polynomial time, and the answer must be right with probability at least 2/3. RL allows errors on one side only.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="savitch-s-theorem-1970"><h3>Savitch's Theorem (1970)</h3><p>Whoever can solve a task by <span class="g">guessing the right way</span> with little memory can also do so without guessing, with <span class="a">the square</span> of the memory.</p><p class="use">The square of 20 is 400. That is still little, but no longer tiny.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Memory is expensive where much data flows by: in sensors, in network devices and in hearing aids. There one must manage with little.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many digits of 0 and 1 are needed for a million places?</legend><button type="button" data-ok="1">20</button><button type="button" data-ok="0">A million</button>
+      <p class="why" role="status" hidden>2 multiplied by itself 20 times is a little more than a million.</p></fieldset>
+<fieldset class="q"><legend>What is BPL?</legend><button type="button" data-ok="1">Tasks for a tiny memory with dice</button><button type="button" data-ok="0">Tasks for a very large memory</button>
+      <p class="why" role="status" hidden>The dice are the only difference from L.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>With a tiny notebook one can remember only a few places. We ask whether dice help such a computer.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-29-4-a-hand-on-the-wall.html" data-finish>Finish and go to “A hand on the wall”</a>
+<a href="problem-29-2-lost-in-a-maze.html">Back to “Lost in a maze”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

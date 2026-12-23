@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Closing the gap | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Friends and strangers</h2></div>
+<ol><li value="1"><a href="problem-23-1-six-guests.html" data-lesson="problem-23-1-six-guests"><span class="n">1</span><span class="t">Six guests</span></a></li><li value="2"><a href="problem-23-2-order-is-unavoidable.html" data-lesson="problem-23-2-order-is-unavoidable"><span class="n">2</span><span class="t">Order is unavoidable</span></a></li><li value="3"><a href="problem-23-3-toss-a-coin.html" data-lesson="problem-23-3-toss-a-coin"><span class="n">3</span><span class="t">Toss a coin</span></a></li><li value="4"><a href="problem-23-4-few-friends-many-strangers.html" data-lesson="problem-23-4-few-friends-many-strangers"><span class="n">4</span><span class="t">Few friends, many strangers</span></a></li><li value="5"><a href="problem-23-5-closing-the-gap.html" data-lesson="problem-23-5-closing-the-gap" aria-current="page"><span class="n">5</span><span class="t">Closing the gap</span></a></li></ol></section>
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-23-5-closing-the-gap"><p class="where"><a href="friends-and-strangers.html">Friends and strangers</a>, lesson 5 of 5</p><h1>Closing the gap</h1>
+
+<p>In May 2026 Domagoj Bradač found an example from geometry for <strong>every</strong> number of friends. It showed: for <span class="m"><i>s</i></span> friends and <span class="m"><i>t</i></span> strangers one needs about <span class="a"><span class="m"><i>t</i><sup><i>s</i>−1</sup></span></span> guests. Only a power of the logarithm remained uncertain, a comparatively tiny factor.</p>
+<p>In autumn OpenAI published papers that settle this factor as well, for five and more friends.</p>
+<section class="theorem" id="few-friends-many-strangers-announced-in-2026"><h2>Few friends, many strangers (announced in 2026)</h2><p>For <span class="g"><span class="m"><i>s</i> ≥ 5</span> friends</span> the number of guests grows like <span class="a"><span class="m"><i>t</i><sup><i>s</i>−1</sup> / (<i>l</i><i>o</i><i>g</i> <i>t</i>)<sup><i>s</i>−2</sup></span></span>, up to factors that are smaller than any power of the logarithm.</p></section>
+
+<figure class="demo" data-demo="px-squeeze"><figcaption>Go through the steps. How close did the limits for five friends come?</figcaption></figure>
+<h2>Describing a group briefly</h2>
+<p>The example is Bradač's: guests are pairs of <span class="g">a point and a plane through it</span>, thrown at random. One must show that no large group of strangers appears. Suppose there is one. Then its members obey so many rules that one could describe the group in <strong>fewer words</strong> than is possible for something random. The proof shortens the description step by step until the contradiction appears.</p>
+<h2>Has it been checked?</h2>
+<p>The statement for five friends and the one for six and more have been checked by computer in Lean. The catalogue of Erdős problems, run by Thomas Bloom, lists the papers but says clearly that this is not a judgement. We found no review by 23 December 2026. The work of Bradač, on which all this rests, comes from a person.</p>
+<h2>What is still open</h2>
+<ul><li>What happens with <strong>four</strong> friends? There the power of the logarithm is not known.</li><li>What is the exact number for five and five?</li><li>How fast does the number grow for equal sizes? Between about <span class="m">1.41<sup><i>k</i></sup></span> and <span class="m">3.8<sup><i>k</i></sup></span> nearly everything is possible.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="random-things-cannot-be-shortened"><h3>Random things cannot be shortened</h3><p>Of all <span class="g">rows of <span class="m"><i>n</i></span> coin tosses</span>, fewer than <span class="a">one in 500</span> can be described with 10 or more signs fewer.</p><p class="use">There are simply not enough short descriptions. Many modern proofs use this.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Here people and machines built on each other: geometry by people, then a refinement by a machine.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What did Bradač find?</legend><button type="button" data-ok="1">Good examples for every number of friends</button><button type="button" data-ok="0">The number for five and five</button>
+      <p class="why" role="status" hidden>That one is still unknown.</p></fieldset>
+<fieldset class="q"><legend>What does a large group of strangers contradict?</legend><button type="button" data-ok="1">It would have a description that is too short</button><button type="button" data-ok="0">It would have too many friends</button>
+      <p class="why" role="status" hidden>Random things cannot be described briefly.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>For a fixed number of friends, from five on, it is now known quite exactly how large the party must be. The basis was an example by Domagoj Bradač.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="friends-and-strangers.html" data-finish>Finish the course</a>
+<a href="problem-23-4-few-friends-many-strangers.html">Back to “Few friends, many strangers”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

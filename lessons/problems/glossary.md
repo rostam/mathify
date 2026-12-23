@@ -1,6 +1,6 @@
 ---
 title: Glossary
-blurb: The special words of all twenty courses, each in a sentence or two.
+blurb: The special words of all thirty courses, each in a sentence or two.
 ---
 3-SAT
 The puzzle with switches and wishes of three parts each (lesson 4.1).
@@ -14,6 +14,9 @@ Numbers with equal steps, such as 3, 7, 11. In this course we say evenly spaced 
 Box dimension
 A number that says how quickly the number of touched boxes grows when the boxes get smaller (lesson 14.3).
 
+BPL
+The tasks that a computer with tiny memory can solve quickly with dice, with a small risk of error (lesson 29.3).
+
 Chromatic number
 The smallest number of colours that is enough (lesson 1.1).
 
@@ -26,17 +29,26 @@ A world with only finitely many numbers, in which you start again at 0 after the
 Conjecture
 A statement that many believe and nobody has proved yet.
 
+Critical point
+The exact chance at which an infinite piece begins to appear. In this course we say threshold (lesson 27.2).
+
 Crossing number
 The smallest number of crossings with which a network can be drawn on a flat sheet (lesson 16.1).
 
 Determinant
 A sum of products from a square table, in which half of the products get a minus sign (lesson 15.1).
 
+Diameter
+The greatest distance between two points of a shape (lesson 25.1).
+
 Diffeomorphic
 The same without any kink on the way. In this course: smoothly the same (lesson 10.2).
 
 Drawer principle
 If there are more things than drawers, two things share a drawer. It is also called the pigeonhole principle (lesson 12.2).
+
+Egyptian fraction
+A sum of different unit fractions (lesson 21.1).
 
 Elliptic curve
 A curve such as $y^2 = x^3 - 2$, whose points can be added (lesson 8.2).
@@ -50,8 +62,17 @@ The number that says how the work grows with the size of the tables (lesson 3.3)
 Exponential
 Growing by the same factor again and again, such as doubling (lesson 4.2).
 
+Gaussian prime
+A number in the plane that cannot be taken apart into smaller ones (lesson 22.2).
+
+Greedy method
+A method that always takes the largest possible piece, without looking ahead (lesson 21.2).
+
 Hadwiger number
 The size of the largest clique that you can find in a network by shrinking (lesson 13.2).
+
+Hamiltonian cycle
+A round trip that visits every corner exactly once. In this course we simply say round trip (lesson 26.1).
 
 Heat equation
 The rule that every place moves towards the average temperature of its surroundings (lesson 20.1).
@@ -86,6 +107,9 @@ Dividing a network into two teams so that as many links as possible are split (l
 Minor
 What remains of a network when you remove dots or lines, or melt linked dots together (lesson 13.2).
 
+Mixing time
+The number of shuffles after which a deck is nearly perfectly mixed (lesson 28.3).
+
 NP
 The puzzles whose solutions are quick to check (lesson 4.3).
 
@@ -94,6 +118,9 @@ A puzzle of this kind into which all others can be translated (lesson 4.3).
 
 P
 The puzzles that can be solved quickly (lesson 4.3).
+
+Percolation
+The study of when chance connections form a way from one end to the other (lesson 27.1).
 
 Periodic
 A pattern is periodic if a shifted copy lies exactly on the original. In this course we say that it repeats (lesson 17.2).
@@ -115,6 +142,9 @@ Says how extreme a hit for $a + b = c$ is (lesson 7.2).
 
 Radical
 The product of the different primes of a number, each taken once (lesson 7.1).
+
+Ramsey number
+The number of guests from which on a group of friends or of strangers of the wanted size must appear (lesson 23.2).
 
 Rank
 The number of independent starting points on an elliptic curve (lesson 8.3).
@@ -139,6 +169,12 @@ A question type for which no method can always give the right answer (lesson 9.2
 
 Unique game
 A network of rules in which each answer decides its neighbours (lesson 5.1).
+
+Unit fraction
+A fraction with a 1 on top, such as 1/2 or 1/7 (lesson 21.1).
+
+Universally optimal
+The best arrangement for every push of a whole family at once (lesson 30.3).
 
 VP and VNP
 Two classes of formulas: those with a short way, and huge sums of products that are easy to name (lesson 15.4).

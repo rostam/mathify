@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two trees | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Round trips on solids</h2></div>
+<ol><li value="1"><a href="problem-26-1-hamiltons-game.html" data-lesson="problem-26-1-hamiltons-game"><span class="n">1</span><span class="t">Hamilton's game</span></a></li><li value="2"><a href="problem-26-2-every-edge-once.html" data-lesson="problem-26-2-every-edge-once"><span class="n">2</span><span class="t">Every edge once</span></a></li><li value="3"><a href="problem-26-3-round-trips-and-colours.html" data-lesson="problem-26-3-round-trips-and-colours"><span class="n">3</span><span class="t">Round trips and colours</span></a></li><li value="4"><a href="problem-26-4-black-and-white.html" data-lesson="problem-26-4-black-and-white"><span class="n">4</span><span class="t">Black and white</span></a></li><li value="5"><a href="problem-26-5-two-trees.html" data-lesson="problem-26-5-two-trees" aria-current="page"><span class="n">5</span><span class="t">Two trees</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-26-5-two-trees"><p class="where"><a href="round-trips.html">Round trips on solids</a>, lesson 5 of 5</p><h1>Two trees</h1>
+
+
+<section class="theorem" id="barnette-s-conjecture-announced-in-2026"><h2>Barnette's conjecture (announced in 2026)</h2><p><span class="g">Every solid</span> on which three edges meet at each corner and <span class="a">all faces are even</span> has a round trip.</p></section>
+<p>The paper has only 11 pages.</p>
+<h2>Look at the faces</h2>
+<p>The proof does not look for the trip directly but looks at <span class="g">the faces</span>. A round trip divides them into inside and outside. On both sides the faces hang together like <span class="g">a tree</span>: with branches, but without a closed ring. And the reverse is true as well: <strong>whoever divides the faces into two trees has found a round trip.</strong></p>
+<figure class="demo" data-demo="px-twotrees"><figcaption>Look at the two trees. Search for further round trips.</figcaption></figure>
+<p>To find the two trees, the proof assigns each black corner one of its faces, so that every face occurs once. Such assignments can be changed step by step. The proof pairs them off with <span class="a">plus and minus signs</span>. Nearly all cancel, but a rest always remains. So there is at least one that gives two trees.</p>
+<h2>Has it been checked?</h2>
+<p>The theorem has been checked by computer in Lean. Zhentao Li has written an explanation that replaces some parts by simpler arguments. We found no formal review by 23 December 2026.</p>
+<p>Jake Boggan, who had thought about this question for 24 years, wrote on the day of the announcement that the news made him sad in a distant way, as if an old love had died. That too is part of the story.</p>
+<h2>What is still open</h2>
+<ul><li>Is there a fast method that finds the round trip? The proof does not directly give one that is quick.</li><li>What about networks that cannot be drawn without crossings? There are exceptions there, and nobody knows exactly where the border runs.</li><li>Does every network that looks the same from every dot have a path through all its dots? László Lovász asked this in 1969.</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="trees-have-one-edge-fewer"><h3>Trees have one edge fewer</h3><p>A tree with <span class="g"><span class="m"><i>n</i></span> dots</span> has exactly <span class="a"><span class="m"><i>n</i> − 1</span> edges</span>.</p><p class="use">With this simple count one can check that the two trees together contain the right number of faces.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Often a problem becomes easier if you look at the areas instead of the lines. In mathematics this change of view is called duality.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What do two trees of faces give?</legend><button type="button" data-ok="1">A round trip along their common border</button><button type="button" data-ok="0">A colouring with two colours</button>
+      <p class="why" role="status" hidden>The border between the two trees passes every corner exactly once.</p></fieldset>
+<fieldset class="q"><legend>Why is there always a solution?</legend><button type="button" data-ok="1">After cancelling with signs something always remains</button><button type="button" data-ok="0">A computer has tried all solids</button>
+      <p class="why" role="status" hidden>There are infinitely many solids, so trying is not enough.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a short paper from 2026 Barnette's conjecture is true. The key is to divide the faces into two trees.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="round-trips.html" data-finish>Finish the course</a>
+<a href="problem-26-4-black-and-white.html">Back to “Black and white”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

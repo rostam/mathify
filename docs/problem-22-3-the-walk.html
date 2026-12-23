@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The walk | Mathify</title><meta name="description" content="Can you walk to infinity?">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Islands of primes</h2></div>
+<ol><li value="1"><a href="problem-22-1-gaps-between-primes.html" data-lesson="problem-22-1-gaps-between-primes"><span class="n">1</span><span class="t">Gaps between primes</span></a></li><li value="2"><a href="problem-22-2-numbers-in-a-plane.html" data-lesson="problem-22-2-numbers-in-a-plane"><span class="n">2</span><span class="t">Numbers in a plane</span></a></li><li value="3"><a href="problem-22-3-the-walk.html" data-lesson="problem-22-3-the-walk" aria-current="page"><span class="n">3</span><span class="t">The walk</span></a></li><li value="4"><a href="problem-22-4-a-pattern-of-holes.html" data-lesson="problem-22-4-a-pattern-of-holes"><span class="n">4</span><span class="t">A pattern of holes</span></a></li><li value="5"><a href="problem-22-5-only-islands.html" data-lesson="problem-22-5-only-islands"><span class="n">5</span><span class="t">Only islands</span></a></li></ol></section>
+
+
+
+
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-22-3-the-walk"><p class="where"><a href="prime-islands.html">Islands of primes</a>, lesson 3 of 5</p><h1>The walk</h1>
+
+<p>Now the Gaussian primes are your stepping stones. In 1962 Basil Gordon asked: <strong>can you walk to infinity if each step has a limited length?</strong> You may walk round the gaps in any direction.</p>
+<figure class="demo" data-demo="px-moat"><figcaption>Choose the longest step. The pink stones can be reached from the middle.</figcaption></figure>
+<p>With steps of length <span class="a">1.42</span> you do not get past the first few stones. With length 2 you come a good way further, and with 2.83 further still. But each time you meet <span class="g">a moat</span>: a ring without stones that is too wide to cross.</p>
+<p>By computer this has been continued up to steps of length 6. There too a moat encloses the start.</p>
+<section class="theorem" id="a-moat-of-width-6-tsuchimura-2005"><h2>A moat of width 6 (Tsuchimura, 2005)</h2><p>With steps of <span class="a">length up to 6</span> nobody gets from <span class="g">the middle</span> to infinity.</p></section>
+<p>But that is only one step length after another. Perhaps with steps of length 100 you could walk for ever? To answer this a computer is no help. <strong>One needs an argument for every step length at once.</strong></p>
+<details><summary>How a mathematician would write it</summary><p>Join two Gaussian primes if their distance is at most <span class="m"><i>D</i></span>. The question is whether this network has an infinite connected part for some <span class="m"><i>D</i></span>. Large empty discs are easy to find, but one can walk round them.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="lonely-primes"><h3>Lonely primes</h3><p>For every distance there are <span class="g">Gaussian primes</span> without <span class="a">a single neighbour</span> within that distance.</p><p class="use">The number 20,785,207 is a Gaussian prime with no other within 17 steps.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Everyone can understand the question, and pictures can suggest an answer. But no picture is large enough to prove it.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What is a moat?</legend><button type="button" data-ok="1">A ring without stones around the start</button><button type="button" data-ok="0">A long row of stones</button>
+      <p class="why" role="status" hidden>If it is wider than your step, you cannot get across.</p></fieldset>
+<fieldset class="q"><legend>What can a computer show here?</legend><button type="button" data-ok="1">That a certain step length is not enough</button><button type="button" data-ok="0">That no step length is enough</button>
+      <p class="why" role="status" hidden>There are infinitely many step lengths, and it can try only one after another.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Can you walk to infinity on Gaussian primes with limited steps? For steps up to length 6 computers found a moat around the start.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-22-4-a-pattern-of-holes.html" data-finish>Finish and go to “A pattern of holes”</a>
+<a href="problem-22-2-numbers-in-a-plane.html">Back to “Numbers in a plane”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

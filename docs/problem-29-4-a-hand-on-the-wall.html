@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A hand on the wall | Mathify</title><meta name="description" content="Finding the way without luck.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Computing without luck</h2></div>
+<ol><li value="1"><a href="problem-29-1-dice-for-a-computer.html" data-lesson="problem-29-1-dice-for-a-computer"><span class="n">1</span><span class="t">Dice for a computer</span></a></li><li value="2"><a href="problem-29-2-lost-in-a-maze.html" data-lesson="problem-29-2-lost-in-a-maze"><span class="n">2</span><span class="t">Lost in a maze</span></a></li><li value="3"><a href="problem-29-3-a-tiny-notebook.html" data-lesson="problem-29-3-a-tiny-notebook"><span class="n">3</span><span class="t">A tiny notebook</span></a></li><li value="4"><a href="problem-29-4-a-hand-on-the-wall.html" data-lesson="problem-29-4-a-hand-on-the-wall" aria-current="page"><span class="n">4</span><span class="t">A hand on the wall</span></a></li><li value="5"><a href="problem-29-5-without-luck.html" data-lesson="problem-29-5-without-luck"><span class="n">5</span><span class="t">Without luck</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All thirty problems</a></p></nav>
+<main id="main" data-slug="problem-29-4-a-hand-on-the-wall"><p class="where"><a href="without-luck.html">Computing without luck</a>, lesson 4 of 5</p><h1>A hand on the wall</h1>
+
+<p>Perhaps you know the trick: <strong>keep one hand on the wall</strong> and walk on. In many mazes this certainly leads to the exit, without dice and without a notebook.</p>
+<figure class="demo" data-demo="px-wall"><figcaption>Choose a maze and start. Does the hand on the wall always help?</figcaption></figure>
+<p>But if you start at <span class="g">an island</span>, that is, a block of walls that is not joined to the outer wall, you walk round in circles for ever. So the trick does not work in every maze.</p>
+<p>For a long time it was open whether there is <strong>any</strong> certain method with a tiny memory. In 2005 Omer Reingold found one.</p>
+<section class="theorem" id="reingold-s-theorem-2005"><h2>Reingold's Theorem (2005)</h2><p>In <span class="g">every maze whose passages can be used both ways</span>, one can find the way <span class="a">without luck and with a tiny notebook</span>.</p></section>
+<p>His idea: change the maze in thought. Rebuild it step by step into a network in which <strong>everything is close to everything else</strong>, although each place has only few passages. In such a network it is enough to try all short ways. And one can carry out the rebuilding on the fly, without writing the new network down.</p>
+<details><summary>How a mathematician would write it</summary><p>Reingold's theorem says that undirected connectivity lies in L. He uses the zig-zag product of expanders by Reingold, Vadhan and Wigderson. An expander is a sparse network without bottlenecks.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="universal-instructions"><h3>Universal instructions</h3><p>There is <span class="g">one fixed list of turns</span> that leads through <span class="a">every maze</span> of a given size and visits all places.</p><p class="use">A random list does it almost certainly. That is how one knows that such lists exist.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Networks without bottlenecks are also used to build telephone networks and codes that correct errors. More about them is in <a href="algebraic-graph-theory.html">the graph theory course</a>.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>When does the hand on the wall fail?</legend><button type="button" data-ok="1">When you touch an island of walls</button><button type="button" data-ok="0">When the maze is large</button>
+      <p class="why" role="status" hidden>Then you go round the island for ever.</p></fieldset>
+<fieldset class="q"><legend>What was Reingold's idea?</legend><button type="button" data-ok="1">To rebuild the maze so that all ways become short</button><button type="button" data-ok="0">To mark all walls</button>
+      <p class="why" role="status" hidden>For marks a tiny notebook has no room.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>For mazes whose passages go both ways, no luck is needed. Omer Reingold found a certain method with a tiny memory.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-29-5-without-luck.html" data-finish>Finish and go to “Without luck”</a>
+<a href="problem-29-3-a-tiny-notebook.html">Back to “A tiny notebook”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>
