@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three houses, three wells | Mathify</title><meta name="description" content="One crossing is unavoidable.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Lines that cross</h2></div>
+<ol><li value="1"><a href="problem-16-1-the-brick-factory.html" data-lesson="problem-16-1-the-brick-factory"><span class="n">1</span><span class="t">The brick factory</span></a></li><li value="2"><a href="problem-16-2-three-houses-three-wells.html" data-lesson="problem-16-2-three-houses-three-wells" aria-current="page"><span class="n">2</span><span class="t">Three houses, three wells</span></a></li><li value="3"><a href="problem-16-3-a-cross-of-kilns.html" data-lesson="problem-16-3-a-cross-of-kilns"><span class="n">3</span><span class="t">A cross of kilns</span></a></li><li value="4"><a href="problem-16-4-the-tin-can.html" data-lesson="problem-16-4-the-tin-can"><span class="n">4</span><span class="t">The tin can</span></a></li><li value="5"><a href="problem-16-5-nothing-better.html" data-lesson="problem-16-5-nothing-better"><span class="n">5</span><span class="t">Nothing better</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-16-2-three-houses-three-wells"><p class="where"><a href="crossing-lines.html">Lines that cross</a>, lesson 2 of 5</p><h1>Three houses, three wells</h1>
+
+<p>An old puzzle: three houses are to be joined to water, gas and electricity. <strong>No two pipes may cross.</strong> Try it.</p>
+<figure class="demo" data-demo="px-wells"><figcaption>Drag the dots. How few crossings can you reach?</figcaption></figure>
+<p>You get down to one, and never to zero. That can be proved with a counting trick by Leonhard Euler. Imagine a drawing without crossings. It divides the sheet into <span class="g">regions</span>. For every such drawing in one piece:</p>
+<ul><li><strong>dots − lines + regions = 2.</strong> The region outside counts too.</li></ul>
+<p>Here there are 6 dots and 9 lines, so there would have to be 5 regions. But the border of each region goes from house to well to house to well, so it has at least 4 lines. Five regions need 20 sides of lines. Nine lines have only <span class="a">18</span> sides. <strong>That does not work.</strong></p>
+<section class="theorem" id="euler-s-formula-1758"><h2>Euler's Formula (1758)</h2><p>In every <span class="g">drawing without crossings</span> that hangs together, <span class="a">dots − lines + regions = 2</span>.</p></section>
+<p>The same trick shows that five dots, each joined to all others, cannot be drawn without a crossing. These two little networks are the only reasons why a network needs crossings. You find them again in <a href="problem-13-2-shrinking.html">the course on hidden cliques</a>.</p>
+<details><summary>How a mathematician would write it</summary><p>A simple planar graph with <span class="m"><i>n</i> ≥ 3</span> vertices has at most <span class="m">3<i>n</i> − 6</span> edges, and at most <span class="m">2<i>n</i> − 4</span> if it has no triangle. <span class="m"><i>K</i><sub>3,3</sub></span> has <span class="m">9 &gt; 8</span> edges and <span class="m"><i>K</i><sub>5</sub></span> has <span class="m">10 &gt; 9</span>.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="few-lines-without-crossings"><h3>Few lines without crossings</h3><p>A drawing without crossings on <span class="g"><span class="m"><i>n</i></span> dots</span> has at most <span class="a"><span class="m">3<i>n</i> − 6</span> lines</span>.</p><p class="use">So networks with many lines always need crossings, however cleverly you draw.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Here you see how a proof can say "impossible" although there are infinitely many drawings. One count covers them all.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>How many crossings are needed for three houses and three wells?</legend><button type="button" data-ok="1">One</button><button type="button" data-ok="0">None</button>
+      <p class="why" role="status" hidden>The count of regions shows that zero is impossible.</p></fieldset>
+<fieldset class="q"><legend>Why has every region at least four sides here?</legend><button type="button" data-ok="1">Its border goes back and forth between houses and wells</button><button type="button" data-ok="0">There are four houses</button>
+      <p class="why" role="status" hidden>Lines run only between a house and a well. So a border with three lines is impossible.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Three houses and three wells always give a crossing. Euler's formula for dots, lines and regions proves it.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-16-3-a-cross-of-kilns.html" data-finish>Finish and go to “A cross of kilns”</a>
+<a href="problem-16-1-the-brick-factory.html">Back to “The brick factory”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

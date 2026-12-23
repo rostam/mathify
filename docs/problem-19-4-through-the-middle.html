@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Through the middle | Mathify</title><meta name="description" content="Leaving the edges.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Finding the best plan</h2></div>
+<ol><li value="1"><a href="problem-19-1-the-bakery.html" data-lesson="problem-19-1-the-bakery"><span class="n">1</span><span class="t">The bakery</span></a></li><li value="2"><a href="problem-19-2-from-corner-to-corner.html" data-lesson="problem-19-2-from-corner-to-corner"><span class="n">2</span><span class="t">From corner to corner</span></a></li><li value="3"><a href="problem-19-3-very-long-walks.html" data-lesson="problem-19-3-very-long-walks"><span class="n">3</span><span class="t">Very long walks</span></a></li><li value="4"><a href="problem-19-4-through-the-middle.html" data-lesson="problem-19-4-through-the-middle" aria-current="page"><span class="n">4</span><span class="t">Through the middle</span></a></li><li value="5"><a href="problem-19-5-digits-should-not-matter.html" data-lesson="problem-19-5-digits-should-not-matter"><span class="n">5</span><span class="t">Digits should not matter</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-19-4-through-the-middle"><p class="where"><a href="the-best-plan.html">Finding the best plan</a>, lesson 4 of 5</p><h1>Through the middle</h1>
+
+<p>Who says that you must walk along the edges? You can also go <strong>right through the middle</strong>.</p>
+<p>In 1979 Leonid Khachiyan showed that linear programming can always be solved quickly, even in the worst case. It made the front page of the New York Times. But his method was slow in practice. In 1984 Narendra Karmarkar found one that was fast as well.</p>
+<p>The idea: imagine that the walls push you away. At first the push is strong, and you stand in <span class="g">the middle</span>. Then you slowly make the push weaker. You glide along <span class="g">a curved path</span> to the best corner.</p>
+<figure class="demo" data-demo="px-inner"><figcaption>Make the push of the walls weaker. Where does the path lead?</figcaption></figure>
+
+<section class="theorem" id="khachiyan-s-theorem-1979"><h2>Khachiyan's Theorem (1979)</h2><p>Every <span class="g">linear planning task</span> can be solved in a number of steps that is limited by a fixed power of <span class="a">the number of digits</span> in the task.</p></section>
+<p>Did you notice the last words? The limit depends on <strong>the digits</strong>. If somebody writes the limits of the bakery with a thousand decimal places, these methods need more steps, although the task still has the same few lines. That is a blemish. A good method, one feels, should count <strong>products and limits</strong> and not digits.</p>
+<details><summary>How a mathematician would write it</summary><p>The central path consists of the maxima of <span class="m"><i>t</i> <i>c</i> · <i>x</i> + Σ <i>l</i><i>o</i><i>g</i>(<i>b</i><sub><i>i</i></sub> − <i>a</i><sub><i>i</i></sub> <i>x</i>)</span> for <span class="m"><i>t</i></span> from 0 to infinity. Ellipsoid and interior point methods need a number of steps that grows with <span class="m"><i>L</i></span>, the length of the input in bits.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="karmarkar-s-method-1984"><h3>Karmarkar's method (1984)</h3><p>A path through <span class="g">the inside</span> is <span class="a">fast in theory and in practice</span>.</p><p class="use">The company AT&amp;T patented it, which caused a great dispute about whether mathematics may be patented.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Today's best programs use both ideas, the walk along the edges and the way through the middle. They compete, and the user wins.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What do the walls do in the new methods?</legend><button type="button" data-ok="1">They push you towards the middle, less and less</button><button type="button" data-ok="0">They show the way along the edges</button>
+      <p class="why" role="status" hidden>The path runs through the inside of the region.</p></fieldset>
+<fieldset class="q"><legend>What is the blemish of these methods?</legend><button type="button" data-ok="1">Their work grows with the number of digits</button><button type="button" data-ok="0">They do not find the best corner</button>
+      <p class="why" role="status" hidden>They find it, but the count of steps depends on how long the numbers are.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Methods that run through the middle solve every planning task quickly. But the number of their steps depends on the number of digits.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-19-5-digits-should-not-matter.html" data-finish>Finish and go to “Digits should not matter”</a>
+<a href="problem-19-3-very-long-walks.html">Back to “Very long walks”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

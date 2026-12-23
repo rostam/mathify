@@ -1,5 +1,5 @@
 ---
-title: What these fifteen problems are good for
+title: What these twenty problems are good for
 blurb: Honest answers, from passwords to space and time, with the course behind each use.
 ---
 None of these proofs will change your day tomorrow. Some of the *questions*, however, are closer to everyday life than you might think. This page says plainly what is used today and what is not.
@@ -19,6 +19,8 @@ Tap the dots to change their team, or let the computer improve step by step.
 - **Colouring** keeps radio channels apart, much as [the honeycomb](@1.3) keeps colours apart.
 - **Cutting networks** helps in planning and in sorting data. [The method with arrows](@5.4) comes with a guarantee.
 - **Determinants** tell engineers whether a system of equations has a single solution. [The trick with zeros](@15.2) finds them quickly.
+- **Finding the best plan** is routine for airlines, railways and power grids. [The walk from corner to corner](@19.2) and [the way through the middle](@19.4) do the work. The method announced in 2026 is far too slow for this.
+- **Few crossings** matter for computer chips and for maps of underground lines. [The cross](@16.3) shows how much a good arrangement saves.
 - **Good fractions** stand in for exact numbers in gears, calendars and computers. [The best ones](@12.1) can be found one after another.
 
 ## Limits that are useful to know
@@ -43,3 +45,5 @@ Tap the dots to change their team, or let the computer improve step by step.
 - [Box counting](@14.3) says how rough coastlines, clouds and lungs are.
 - [Small divisors](@12.4) appear when one asks whether the orbits of planets stay orderly.
 - [Shrinking networks](@13.2) keeps what is essential, and makes some hard questions about them quick to answer.
+- [Order without repetition](@17.3) exists in real crystals. Their discovery received the Nobel Prize in 2011.
+- [Heat patterns](@20.2) that fade slowly show where a network falls into groups. Computers use this to sort data.

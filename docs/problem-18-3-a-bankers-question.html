@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A banker's question | Mathify</title><meta name="description" content="Different powers.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Sums of powers</h2></div>
+<ol><li value="1"><a href="problem-18-1-squares-that-add-up.html" data-lesson="problem-18-1-squares-that-add-up"><span class="n">1</span><span class="t">Squares that add up</span></a></li><li value="2"><a href="problem-18-2-fermats-gap.html" data-lesson="problem-18-2-fermats-gap"><span class="n">2</span><span class="t">Fermat's gap</span></a></li><li value="3"><a href="problem-18-3-a-bankers-question.html" data-lesson="problem-18-3-a-bankers-question" aria-current="page"><span class="n">3</span><span class="t">A banker's question</span></a></li><li value="4"><a href="problem-18-4-squares-are-different.html" data-lesson="problem-18-4-squares-are-different"><span class="n">4</span><span class="t">Squares are different</span></a></li><li value="5"><a href="problem-18-5-an-upper-limit.html" data-lesson="problem-18-5-an-upper-limit"><span class="n">5</span><span class="t">An upper limit</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-18-3-a-bankers-question"><p class="where"><a href="sums-of-powers.html">Sums of powers</a>, lesson 3 of 5</p><h1>A banker's question</h1>
+
+<p>In 1993 Andrew Beal, a banker in Texas who loves numbers, was playing with Fermat's equation. What if the powers need <strong>not be equal</strong>? Then there suddenly are solutions again:</p>
+<ul><li><span class="m">3<sup>3</sup> + 6<sup>3</sup> = 3<sup>5</sup></span>, that is 27 + 216 = 243.</li><li><span class="m">7<sup>3</sup> + 7<sup>4</sup> = 14<sup>3</sup></span>, that is 343 + 2,401 = 2,744.</li></ul>
+<p>Beal had his computer search for more and noticed something. In every example the three <span class="g">bases</span> have <span class="a">a common prime factor</span>: in the first one it is 3, in the second it is 7.</p>
+<figure class="demo" data-demo="px-recipe"><figcaption>Choose two numbers. The recipe turns them into a solution, always with a common factor.</figcaption></figure>
+<p>The recipe is simple. Add two cubes, say 1 + 8 = 9. Then multiply everything by <span class="m">9<sup>3</sup></span>. On the left you still have two cubes, and on the right there is <span class="m">9 × 9<sup>3</sup> = 9<sup>4</sup></span>. So <span class="a"><span class="m">9<sup>3</sup> + 18<sup>3</sup> = 9<sup>4</sup></span></span>. The price is the common factor 9.</p>
+<section class="theorem" id="beal-s-conjecture-1993"><h2>Beal's conjecture (1993)</h2><p>If <span class="a"><span class="m"><i>x</i><sup><i>i</i></sup> + <i>y</i><sup><i>j</i></sup> = <i>z</i><sup><i>k</i></sup></span></span> with powers of at least 3, then <span class="g"><span class="m"><i>x</i></span>, <span class="m"><i>y</i></span> and <span class="m"><i>z</i></span></span> have <span class="a">a common prime factor</span>.</p></section>
+<p>Beal offered a prize for a proof or a counterexample. It has grown to <strong>one million dollars</strong>. If the conjecture is true, Fermat's Last Theorem follows at once: with equal powers one could divide out the common factor, again and again, until none is left.</p>
+<details><summary>How a mathematician would write it</summary><p>Equivalent: <span class="m"><i>x</i><sup><i>i</i></sup> + <i>y</i><sup><i>j</i></sup> = <i>z</i><sup><i>k</i></sup></span> has no solution in coprime positive integers with <span class="m"><i>i</i>, <i>j</i>, <i>k</i> ≥ 3</span>. The question was also posed by Robert Tijdeman and Don Zagier in 1994.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="fermat-follows-from-beal"><h3>Fermat follows from Beal</h3><p>If <span class="g">Beal's conjecture</span> is true, so is <span class="a">Fermat's Last Theorem</span>.</p><p class="use">One statement about all powers contains the most famous theorem about equal powers.</p></div></section><section class="matters"><h2>Why it matters</h2><p>You need no university to ask a deep question. You need curiosity, and sometimes a computer.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What did Beal notice?</legend><button type="button" data-ok="1">In every solution the bases share a prime factor</button><button type="button" data-ok="0">There are no solutions at all</button>
+      <p class="why" role="status" hidden>There are infinitely many solutions, but all have a common factor.</p></fieldset>
+<fieldset class="q"><legend>Where does the common factor in the recipe come from?</legend><button type="button" data-ok="1">Everything is multiplied by the same number</button><button type="button" data-ok="0">It is chosen at random</button>
+      <p class="why" role="status" hidden>This is how sums become powers, and at the same time the factor appears.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>With different powers there are many solutions. According to Beal's conjecture, the bases then always have a common prime factor.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-18-4-squares-are-different.html" data-finish>Finish and go to “Squares are different”</a>
+<a href="problem-18-2-fermats-gap.html">Back to “Fermat's gap”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

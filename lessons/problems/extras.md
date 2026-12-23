@@ -317,3 +317,105 @@ Shortcuts save energy and time, millions of times every day. To know that there 
 It is easy to show that a clever method exists: you write it down. To show that none exists is far harder, and for natural tasks like this one such proofs are very rare.
 + The ladder of formulas (announced in 2026) | {g:Chains, trees and square nets} show that {a:four classes} of formulas are all different. | The same paper from November 2026 separates VP from two simpler classes as well.
 + An older limit (Mignon and Ressayre, 2004) | To write the permanent of {g:$n$ rows} as a determinant one needs at least {a:$n^2 ÷ 2$} rows. | For two decades that was the best known limit of this kind.
+
+@ 76
+Turán said later that this question gave him some comfort in the factory. Today it returns in computer chips, where wires that cross cost money.
++ Bundles of lines | If two {g:rows} are drawn, their order can change the crossings only when {a:some lines are missing}. | Finding the best order is hard in general, and drawing programs use clever guesses.
+
+@ 77
+Here you see how a proof can say "impossible" although there are infinitely many drawings. One count covers them all.
++ Few lines without crossings | A drawing without crossings on {g:$n$ dots} has at most {a:$3n − 6$ lines}. | So networks with many lines always need crossings, however cleverly you draw.
+
+@ 78
+To find a good plan is one thing. To show that **no** plan is better is quite another, because then one has to argue about all drawings at once.
++ One small case is enough for many | If the plan is best for {a:an odd number} of kilns, then it is also best for {g:one more kiln}. | Leave out one kiln at a time and take the average. This trick halves the work.
+
+@ 79
+An artist found a pattern that experts could not improve for more than sixty years. Good questions belong to everyone.
++ The crossing lemma (1982) | A network with {g:many more lines than dots} has at least about {a:lines³ ÷ (64 × dots²)} crossings. | Found by Ajtai, Chvátal, Newborn and Szemerédi, and separately by Leighton, who needed it for computer chips.
+
+@ 80
+A question from a brick factory has waited more than eighty years. The answer is that the simple plan was right all along.
++ Points and lines (Szemerédi and Trotter, 1983) | {g:$n$ points and $n$ straight lines} meet at most about {a:$n^{4/3}$} times. | The shortest proof uses crossings: too many meetings would force too many of them.
++ Straight lines are worse | With {g:8 dots all joined by straight lines} one needs {a:19} crossings, but with curved lines only 18. | From then on straight drawings are always worse, apart from 9 dots, where both need 36.
+
+@ 81
+Tilings are more than floors. Atoms in a crystal, cells in a honeycomb and pieces of cloth on a cutting table all ask the same question.
++ The honeycomb (Hales, 1999) | To divide the plane into {g:cells of equal size}, {a:hexagons} need the least wall. | The bees save wax. People had believed it for 2,000 years before Thomas Hales proved it.
+
+@ 82
+If a tile has a repeating pattern, a computer can find it by trying. So the question of repetition decides whether tiles can be understood by a machine.
++ Repetition gives a method | If every tile that covers also has {g:a repeating pattern}, a computer can {a:always decide} whether a tile covers. | It searches for a pattern and for a contradiction at the same time. One of them will turn up.
+
+@ 83
+In 1982 Dan Shechtman discovered crystals with exactly this kind of order. At first nobody believed it. In 2011 the discovery received the Nobel Prize.
++ Undecidable tiles (Berger, 1966) | No {a:computer program} can decide for every {g:set of tiles} whether it covers the plane. | It is a relative of the [programs that never stop](@9.2).
+
+@ 84
+The argument "divide again and again until it is impossible" is more than 2,000 years old. Here it settles a question about tiles.
++ The square root of 2 | {a:$√2$} is not {g:a fraction}: numerator and denominator could be halved without end. | It is the same trick, and the most famous of its kind.
+
+@ 85
+A very simple object can force endless variety. Other researchers have already built on the result, which is a good sign for its use.
++ Undecidable in space (Demaine and Langerman, 2026) | No {a:program} can tell for every {g:single tile of cubes} whether it fills space. | In the plane, for sliding tiles made of squares, such a program exists.
++ Hilbert's question about tiles (1900) | Hilbert asked whether {g:a body} can fill space, though never in such a way that {a:symmetries carry every copy to every other}. | Karl Reinhardt found one in 1928. That was the start of this whole subject.
+
+@ 86
+With the numbers 3, 4 and 5 builders have made right angles for thousands of years: a rope with 12 knots is enough.
++ The Pythagorean Theorem | In {g:a triangle with a right angle} the squares over the short sides {a:add up} to the square over the long side. | That is why the numbers 3, 4 and 5 give a right angle.
+
+@ 87
+The theorem itself has hardly any use. But the search for a proof created whole fields of mathematics. That often happens with good questions.
++ Infinite descent (Fermat) | For {g:fourth powers}, every solution would give {a:a smaller one}, and so on without end. | This is one of the few proofs that Fermat really wrote down.
+
+@ 88
+You need no university to ask a deep question. You need curiosity, and sometimes a computer.
++ Fermat follows from Beal | If {g:Beal's conjecture} is true, so is {a:Fermat's Last Theorem}. | One statement about all powers contains the most famous theorem about equal powers.
+
+@ 89
+Chance is a good adviser when guessing. Where many tries meet rare targets, one expects few hits. But only a proof brings certainty.
++ Catalan's conjecture (Mihăilescu, 2002) | {a:8 and 9} are the only {g:neighbouring powers}. | The question had been open since 1844. The equation $1 + 2^3 = 3^2$ is therefore unique.
+
+@ 90
+"First a ceiling, then a search" is one of the most successful plans in number theory. It joins the strength of ideas with the patience of machines.
++ Three powerful neighbours (announced in 2026) | A number is called powerful if {a:each of its primes occurs at least twice}. Three {g:neighbours in a row} are never all powerful. | Two are possible: 8 and 9. The question goes back to Erdős, Mollin and Walsh. This paper has not been checked by computer.
+
+@ 91
+Airlines, railways, power grids, hospitals and factories solve such tasks every day. Hardly any other mathematics saves so much money and fuel.
++ Duality (von Neumann, 1947) | Every such task has {g:a mirror task} about prices, and both have {a:the same best value}. | The mirror task gives a proof that a plan really is the best, and it tells what an extra hour in the oven is worth.
+
+@ 92
+A simple idea that anybody can explain has changed the economy of the whole world. It still runs in planning programs today.
++ Why it is fast in practice (Spielman and Teng, 2001) | If one shakes {g:the numbers of a task} {a:a tiny bit}, the walk is short on average. | Bad examples are so delicate that they hardly ever occur in real life.
+
+@ 93
+A method can be excellent in practice and still have terrible worst cases. To understand both is one of the aims of computer science.
++ Kalai and Kleitman (1992) | Between two corners of {g:a body with $n$ flat sides} there is always a way of at most about {a:$n$ to the power of the logarithm of the dimension}. | So the ways are never as terribly long as on the dented cube.
+
+@ 94
+Today's best programs use both ideas, the walk along the edges and the way through the middle. They compete, and the user wins.
++ Karmarkar's method (1984) | A path through {g:the inside} is {a:fast in theory and in practice}. | The company AT&T patented it, which caused a great dispute about whether mathematics may be patented.
+
+@ 95
+First one asks what is possible at all. Often the useful version comes later. After Khachiyan's slow method it took only five years.
++ Games with chance (announced in 2026) | For {g:board games with dice and open cards}, the best way to play can be found {a:in reasonable time}, measured by the number of positions and digits. | It is claimed in the same paper. Real games usually have far too many positions, however.
+
+@ 96
+The same rule describes how ink spreads in water, how smells fill a room and how prices are calculated on the stock market.
++ The hottest place never gets hotter | In {g:a wrapped body} the highest temperature can only {a:fall}, and the lowest can only rise. | That is the maximum principle, one of the most useful tools for such equations.
+
+@ 97
+"The slowest one remains" is true of many things: of sounds that fade, of mixing paint and of rumours in a network. Computers use it to divide networks into groups.
++ Hearing the shape of a drum (Gordon, Webb and Wolpert, 1992) | There are {g:two different shapes} with exactly {a:the same tones}. | So the tones do not tell everything about the shape.
+
+@ 98
+Anybody can understand the question, and everyday experience suggests the answer. That is exactly why it is so annoying if one cannot prove it.
++ The public project (Polymath7, 2012) | Dozens of people worked together online on {g:triangles}. They made {a:progress}, but the full answer came only in 2020. | Such projects show that mathematics can be done together, in the open.
+
+@ 99
+An exception does not destroy an idea. It shows where its border runs. Good mathematics often comes from asking: what exactly went wrong here?
++ Many dimensions (de Dios Pont, 2024) | In spaces of {a:very high dimension} the conjecture is false even for {g:bodies without dents}. | So the flat world really is special.
+
+@ 100
+What everyday life suggests is sometimes true after all. But only the search for exceptions showed exactly when.
++ At most two (Nadirashvili) | A {g:flat plate without holes} has at most {a:two really different} slowest patterns. | A square has two: warm to cold from left to right, and from top to bottom.

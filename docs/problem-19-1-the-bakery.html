@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The bakery | Mathify</title><meta name="description" content="Making the best of what you have.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Finding the best plan</h2></div>
+<ol><li value="1"><a href="problem-19-1-the-bakery.html" data-lesson="problem-19-1-the-bakery" aria-current="page"><span class="n">1</span><span class="t">The bakery</span></a></li><li value="2"><a href="problem-19-2-from-corner-to-corner.html" data-lesson="problem-19-2-from-corner-to-corner"><span class="n">2</span><span class="t">From corner to corner</span></a></li><li value="3"><a href="problem-19-3-very-long-walks.html" data-lesson="problem-19-3-very-long-walks"><span class="n">3</span><span class="t">Very long walks</span></a></li><li value="4"><a href="problem-19-4-through-the-middle.html" data-lesson="problem-19-4-through-the-middle"><span class="n">4</span><span class="t">Through the middle</span></a></li><li value="5"><a href="problem-19-5-digits-should-not-matter.html" data-lesson="problem-19-5-digits-should-not-matter"><span class="n">5</span><span class="t">Digits should not matter</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-19-1-the-bakery"><p class="where"><a href="the-best-plan.html">Finding the best plan</a>, lesson 1 of 5</p><h1>The bakery</h1>
+
+<p>A bakery makes bread and cake. A loaf brings 2 euros, a cake 3. But flour, time and oven space are limited. <strong>How many of each should it bake to earn the most?</strong></p>
+<p>Every plan is a point in a picture: loaves to the right, cakes upwards. Each limit cuts off a part along <span class="g">a straight line</span>. What remains is <span class="g">the region of possible plans</span>.</p>
+<figure class="demo" data-demo="px-plan"><figcaption>Choose a plan. Where is the profit highest?</figcaption></figure>
+<p>All plans with the same profit lie on a straight line too. If you demand more profit, this line moves. The last point that it touches in the region is the best plan. And this last point is always <span class="g">a corner</span>.</p>
+<section class="theorem" id="the-best-plan-is-at-a-corner"><h2>The best plan is at a corner</h2><p>If <span class="g">all limits are straight</span> and there is <span class="a">a best value</span> at all, then it is reached at a corner, provided the region has corners.</p></section>
+<p>In the figure you can check all corners by hand. A real task may have a hundred thousand products and a million limits. Then there are more corners than atoms in the universe. <strong>You need a method.</strong> The task is called linear programming.</p>
+<details><summary>How a mathematician would write it</summary><p>Maximise <span class="m"><i>c</i> · <i>x</i></span> subject to <span class="m"><i>A</i><i>x</i> ≤ <i>b</i></span>. The set of solutions is a polyhedron. If it has a vertex and the maximum is finite, then a vertex attains it.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="duality-von-neumann-1947"><h3>Duality (von Neumann, 1947)</h3><p>Every such task has <span class="g">a mirror task</span> about prices, and both have <span class="a">the same best value</span>.</p><p class="use">The mirror task gives a proof that a plan really is the best, and it tells what an extra hour in the oven is worth.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Airlines, railways, power grids, hospitals and factories solve such tasks every day. Hardly any other mathematics saves so much money and fuel.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Where do you find the best plan?</legend><button type="button" data-ok="1">At a corner of the region</button><button type="button" data-ok="0">In the middle of the region</button>
+      <p class="why" role="status" hidden>In the middle you can always move on to a better plan.</p></fieldset>
+<fieldset class="q"><legend>What do the limits do in the picture?</legend><button type="button" data-ok="1">Each cuts off a part along a straight line</button><button type="button" data-ok="0">They make the region round</button>
+      <p class="why" role="status" hidden>So the region is a polygon.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Many planning tasks consist of straight limits and a value that should become as large as possible. The best plan lies at a corner.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-19-2-from-corner-to-corner.html" data-finish>Finish and go to “From corner to corner”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

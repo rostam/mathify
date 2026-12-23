@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The brick factory | Mathify</title><meta name="description" content="A question from hard times.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Lines that cross</h2></div>
+<ol><li value="1"><a href="problem-16-1-the-brick-factory.html" data-lesson="problem-16-1-the-brick-factory" aria-current="page"><span class="n">1</span><span class="t">The brick factory</span></a></li><li value="2"><a href="problem-16-2-three-houses-three-wells.html" data-lesson="problem-16-2-three-houses-three-wells"><span class="n">2</span><span class="t">Three houses, three wells</span></a></li><li value="3"><a href="problem-16-3-a-cross-of-kilns.html" data-lesson="problem-16-3-a-cross-of-kilns"><span class="n">3</span><span class="t">A cross of kilns</span></a></li><li value="4"><a href="problem-16-4-the-tin-can.html" data-lesson="problem-16-4-the-tin-can"><span class="n">4</span><span class="t">The tin can</span></a></li><li value="5"><a href="problem-16-5-nothing-better.html" data-lesson="problem-16-5-nothing-better"><span class="n">5</span><span class="t">Nothing better</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-16-1-the-brick-factory"><p class="where"><a href="crossing-lines.html">Lines that cross</a>, lesson 1 of 5</p><h1>The brick factory</h1>
+
+<p>In 1944 the mathematician Pál Turán had to do forced labour in a brick factory near Budapest. The bricks were pushed on small wagons from the <span class="g">kilns</span> to the <span class="g">storage yards</span>. A track led from every kiln to every yard. On the tracks the work was easy. But where <strong>two tracks crossed</strong>, the wagons jumped off the rails and the bricks fell down.</p>
+<p>Turán wondered: could the tracks be laid with fewer <span class="a">crossings</span>?</p>
+<figure class="demo" data-demo="px-rows"><figcaption>Choose the numbers of kilns and yards. All kilns stand in one row, all yards in another.</figcaption></figure>
+<p>With two rows the crossings are easy to count. Choose <strong>two kilns and two yards</strong>: their four tracks cross exactly once. So there are as many crossings as there are ways to choose two kilns and two yards.</p>
+<section class="theorem" id="two-rows"><h2>Two rows</h2><p>Place <span class="a"><span class="m"><i>m</i></span></span> kilns in one row and <span class="a"><span class="m"><i>n</i></span></span> yards in the other. Then straight <span class="g">tracks</span> cross <span class="a"><span class="m"><i>m</i>(<i>m</i>−1)/2 × <i>n</i>(<i>n</i>−1)/2</span></span> times.</p></section>
+<p>For 10 kilns and 10 yards that is 2,025. This is a lot, and one can do much better. In lesson 3 it will be only 400.</p>
+<details><summary>How a mathematician would write it</summary><p>The network with <span class="m"><i>m</i> + <i>n</i></span> dots and all lines between the two groups is the complete bipartite graph <span class="m"><i>K</i><sub><i>m</i>,<i>n</i></sub></span>. Its crossing number is the smallest number of crossings among all drawings in the plane, with curved lines allowed.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="bundles-of-lines"><h3>Bundles of lines</h3><p>If two <span class="g">rows</span> are drawn, their order can change the crossings only when <span class="a">some lines are missing</span>.</p><p class="use">Finding the best order is hard in general, and drawing programs use clever guesses.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Turán said later that this question gave him some comfort in the factory. Today it returns in computer chips, where wires that cross cost money.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What caused trouble in the factory?</legend><button type="button" data-ok="1">The places where two tracks crossed</button><button type="button" data-ok="0">The length of the tracks</button>
+      <p class="why" role="status" hidden>The wagons jumped off the rails there.</p></fieldset>
+<fieldset class="q"><legend>How often do the tracks from two kilns to two yards cross, if both stand in rows?</legend><button type="button" data-ok="1">Once</button><button type="button" data-ok="0">Four times</button>
+      <p class="why" role="status" hidden>Only the two diagonal tracks cross.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Turán wanted tracks from every kiln to every yard with as few crossings as possible. Two rows are a poor plan.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-16-2-three-houses-three-wells.html" data-finish>Finish and go to “Three houses, three wells”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

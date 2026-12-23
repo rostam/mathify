@@ -7,7 +7,7 @@ Courses for people who are not mathematicians, from first ideas to current resea
 - **Differential geometry**, 35 lessons, from a bend in the road to curved space
 - **Algebraic graph theory**, 34 lessons, from dots and lines to quantum walks
 - **The ideas of Maryam Mirzakhani**, 28 lessons, from rubber bands to the theorems behind her Fields Medal
-- **Fifteen great problems**, fifteen short courses with 5 lessons each, on famous problems for which solutions were announced in 2026, such as the Riemann hypothesis
+- **Twenty great problems**, twenty short courses with 5 lessons each, on famous problems for which solutions were announced in 2026, such as the Riemann hypothesis
 
 **Read it here: https://rostam.github.io/mathify/**
 
@@ -34,6 +34,6 @@ GitHub Pages serves the `docs/` folder. Do not edit it by hand, since each build
 
 `extras.md` in each folder holds, for every lesson, why it matters and further theorems and lemmas. The build puts them into the lessons and into the list of theorems. `applications.md` is the page on uses. The open problems are in the last lesson of each course and carry a date, so please check them again from time to time.
 
-The fifteen short courses are described in `lessons/problems/problems.mjs`: the question, what is claimed, what has been checked and the sources. When something changes, edit that file and its date `checked`. The last lesson of each short course tells the same story, so look at it too. Inside these lessons `[text](@4.1)` links to lesson 1 of course 4.
+The twenty short courses are described in `lessons/problems/problems.mjs`: the question, what is claimed, what has been checked and the sources. When something changes, edit that file and its date `checked`. The last lesson of each short course tells the same story, so look at it too. Inside these lessons `[text](@4.1)` links to lesson 1 of course 4.
 
 The fonts, Familjen Grotesk and Literata, are used under the SIL Open Font License.

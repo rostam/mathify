@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>An upper limit | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Sums of powers</h2></div>
+<ol><li value="1"><a href="problem-18-1-squares-that-add-up.html" data-lesson="problem-18-1-squares-that-add-up"><span class="n">1</span><span class="t">Squares that add up</span></a></li><li value="2"><a href="problem-18-2-fermats-gap.html" data-lesson="problem-18-2-fermats-gap"><span class="n">2</span><span class="t">Fermat's gap</span></a></li><li value="3"><a href="problem-18-3-a-bankers-question.html" data-lesson="problem-18-3-a-bankers-question"><span class="n">3</span><span class="t">A banker's question</span></a></li><li value="4"><a href="problem-18-4-squares-are-different.html" data-lesson="problem-18-4-squares-are-different"><span class="n">4</span><span class="t">Squares are different</span></a></li><li value="5"><a href="problem-18-5-an-upper-limit.html" data-lesson="problem-18-5-an-upper-limit" aria-current="page"><span class="n">5</span><span class="t">An upper limit</span></a></li></ol></section>
+
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-18-5-an-upper-limit"><p class="where"><a href="sums-of-powers.html">Sums of powers</a>, lesson 5 of 5</p><h1>An upper limit</h1>
+
+<p>On 14 December 2026 OpenAI published four papers. The first is about Beal's question.</p>
+<section class="theorem" id="beal-s-conjecture-announced-in-2026"><h2>Beal's conjecture (announced in 2026)</h2><p>If <span class="a"><span class="m"><i>x</i><sup><i>i</i></sup> + <i>y</i><sup><i>j</i></sup> = <i>z</i><sup><i>k</i></sup></span></span> with powers of at least 3, then <span class="g"><span class="m"><i>x</i></span>, <span class="m"><i>y</i></span> and <span class="m"><i>z</i></span></span> have a common prime factor.</p></section>
+<h2>First a ceiling, then a search</h2>
+<p>Numbers never end, so no computer can try them all. The proof therefore looks for <span class="a">a ceiling</span>: it shows that an exception <strong>cannot be large</strong>. After that only finitely many cases are left, and a computer goes through them.</p>
+<p>If at most one of the powers is a cube, the ceiling is <span class="a"><span class="m">2<sup>57</sup></span></span>, a number with 18 digits. This is small enough, because high powers are rare.</p>
+<figure class="demo" data-demo="px-rare"><figcaption>Raise the ceiling. How many candidates are there really?</figcaption></figure>
+<p>The ceiling comes from the same circle of ideas as <a href="problem-07-5-a-long-dispute.html">the proof of the abc conjecture</a>. Two cubes are the most stubborn case, and there the paper also uses results of other mathematicians.</p>
+<h2>Has it been checked?</h2>
+<p>The conjecture has been checked by computer in Lean, and Fermat's Last Theorem along with it. Andrew Sutherland at MIT has run the checks again, and all passed. But note: <strong>the computer proof takes a different route from the paper.</strong> So it supports the statement and not the text. No expert review had been published by 23 December 2026.</p>
+<p>The prize of one million dollars has not been awarded as far as we know. It requires a proof that has been reviewed and published.</p>
+<h2>What is still open</h2>
+<ul><li>Is the list of the ten exceptions complete? That is not settled by this.</li><li>Is there a short proof that people can follow?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="three-powerful-neighbours-announced-in-2026"><h3>Three powerful neighbours (announced in 2026)</h3><p>A number is called powerful if <span class="a">each of its primes occurs at least twice</span>. Three <span class="g">neighbours in a row</span> are never all powerful.</p><p class="use">Two are possible: 8 and 9. The question goes back to Erdős, Mollin and Walsh. This paper has not been checked by computer.</p></div></section><section class="matters"><h2>Why it matters</h2><p>"First a ceiling, then a search" is one of the most successful plans in number theory. It joins the strength of ideas with the patience of machines.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does the proof do with infinitely many numbers?</legend><button type="button" data-ok="1">It shows that an exception cannot be large, and then searches</button><button type="button" data-ok="0">It tries them all</button>
+      <p class="why" role="status" hidden>Above the ceiling there can be none, and below it one can look.</p></fieldset>
+<fieldset class="q"><legend>What is unusual about the computer check?</legend><button type="button" data-ok="1">It takes a different route from the paper</button><button type="button" data-ok="0">It failed</button>
+      <p class="why" role="status" hidden>It shows that the statement is right, but not that the paper is free of mistakes.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from December 2026 Beal's conjecture is true. The proof sets an upper limit and tries the rest. The computer check passed.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="sums-of-powers.html" data-finish>Finish the course</a>
+<a href="problem-18-4-squares-are-different.html">Back to “Squares are different”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

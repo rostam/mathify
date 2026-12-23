@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One tile in space | Mathify</title><meta name="description" content="What was announced in 2026.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Tiles that never repeat</h2></div>
+<ol><li value="1"><a href="problem-17-1-filling-the-floor.html" data-lesson="problem-17-1-filling-the-floor"><span class="n">1</span><span class="t">Filling the floor</span></a></li><li value="2"><a href="problem-17-2-patterns-that-repeat.html" data-lesson="problem-17-2-patterns-that-repeat"><span class="n">2</span><span class="t">Patterns that repeat</span></a></li><li value="3"><a href="problem-17-3-order-without-repetition.html" data-lesson="problem-17-3-order-without-repetition"><span class="n">3</span><span class="t">Order without repetition</span></a></li><li value="4"><a href="problem-17-4-a-rule-that-forbids.html" data-lesson="problem-17-4-a-rule-that-forbids"><span class="n">4</span><span class="t">A rule that forbids repetition</span></a></li><li value="5"><a href="problem-17-5-one-tile-in-space.html" data-lesson="problem-17-5-one-tile-in-space" aria-current="page"><span class="n">5</span><span class="t">One tile in space</span></a></li></ol></section>
+
+
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-17-5-one-tile-in-space"><p class="where"><a href="tiles-without-repetition.html">Tiles that never repeat</a>, lesson 5 of 5</p><h1>One tile in space</h1>
+
+<p>On a line and in the plane, sliding tiles made of squares can always repeat. In very high dimensions that is not so. <strong>Where does it begin to go wrong?</strong> Perhaps only in dimension 100?</p>
+<section class="theorem" id="a-tile-in-space-announced-in-2026"><h2>A tile in space (announced in 2026)</h2><p>There is <span class="g">a tile made of cubes</span> in ordinary space, in <span class="a">3 dimensions</span>, that fills space by sliding but never in a repeating pattern.</p></section>
+
+<figure class="demo" data-demo="px-dims"><figcaption>Choose the dimension. What is known about sliding tiles?</figcaption></figure>
+<p>So it goes wrong as early as it can.</p>
+<h2>Packing a puzzle into a tile</h2>
+<p>The paper takes the infinite Sudoku of Greenfeld and Tao, which works with the last digits of numbers. The Sudoku lives in the plane. All its rules have to fit into <span class="a">one more direction</span>. For this the authors arrange the rules in a circle, like hours on a clock, and roll the circle out in the third direction.</p>
+<p>If the tile could fill space with repetition, the Sudoku would also have a repeating solution. But the trap with the digits rules this out.</p>
+<p>You cannot buy this tile. It consists of an enormous number of cubes that do not even hang together, like a cloud that moves as one piece.</p>
+<h2>Has it been checked?</h2>
+<p>The result has been checked by computer in Lean. Bogdan Grechuk has explained it for a wide audience. And two experts, Erik Demaine and Stefan Langerman, have built on it: with the same method they show that <strong>no computer program</strong> can decide for every tile of cubes whether it fills space. Their tile hangs together, and that proof has also been checked in Lean. We found no formal review by 23 December 2026.</p>
+<h2>What is still open</h2>
+<ul><li>Can a program decide for every <strong>pair</strong> of tiles whether they cover the plane by sliding? For three tiles the answer is no.</li><li>Is there a simple tile of this kind that you could hold in your hand?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="undecidable-in-space-demaine-and-langerman-2026"><h3>Undecidable in space (Demaine and Langerman, 2026)</h3><p>No <span class="a">program</span> can tell for every <span class="g">single tile of cubes</span> whether it fills space.</p><p class="use">In the plane, for sliding tiles made of squares, such a program exists.</p></div><div class="fact" id="hilbert-s-question-about-tiles-1900"><h3>Hilbert's question about tiles (1900)</h3><p>Hilbert asked whether <span class="g">a body</span> can fill space, though never in such a way that <span class="a">symmetries carry every copy to every other</span>.</p><p class="use">Karl Reinhardt found one in 1928. That was the start of this whole subject.</p></div></section><section class="matters"><h2>Why it matters</h2><p>A very simple object can force endless variety. Other researchers have already built on the result, which is a good sign for its use.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>From which dimension on does repetition fail?</legend><button type="button" data-ok="1">From 3 on</button><button type="button" data-ok="0">From 2 on</button>
+      <p class="why" role="status" hidden>On the line and in the plane there is always a repeating pattern for tiles made of squares.</p></fieldset>
+<fieldset class="q"><legend>What does the tile in space look like?</legend><button type="button" data-ok="1">It is a huge cloud of cubes</button><button type="button" data-ok="0">It is a cube with a dent</button>
+      <p class="why" role="status" hidden>The cubes do not hang together, but they always move together.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from 2026 there is a tile in space that fills it by sliding, but only without repetition. In the plane that is impossible.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="tiles-without-repetition.html" data-finish>Finish the course</a>
+<a href="problem-17-4-a-rule-that-forbids.html">Back to “A rule that forbids repetition”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

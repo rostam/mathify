@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patterns that repeat | Mathify</title><meta name="description" content="Slide the floor onto itself.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Tiles that never repeat</h2></div>
+<ol><li value="1"><a href="problem-17-1-filling-the-floor.html" data-lesson="problem-17-1-filling-the-floor"><span class="n">1</span><span class="t">Filling the floor</span></a></li><li value="2"><a href="problem-17-2-patterns-that-repeat.html" data-lesson="problem-17-2-patterns-that-repeat" aria-current="page"><span class="n">2</span><span class="t">Patterns that repeat</span></a></li><li value="3"><a href="problem-17-3-order-without-repetition.html" data-lesson="problem-17-3-order-without-repetition"><span class="n">3</span><span class="t">Order without repetition</span></a></li><li value="4"><a href="problem-17-4-a-rule-that-forbids.html" data-lesson="problem-17-4-a-rule-that-forbids"><span class="n">4</span><span class="t">A rule that forbids repetition</span></a></li><li value="5"><a href="problem-17-5-one-tile-in-space.html" data-lesson="problem-17-5-one-tile-in-space"><span class="n">5</span><span class="t">One tile in space</span></a></li></ol></section>
+
+
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-17-2-patterns-that-repeat"><p class="where"><a href="tiles-without-repetition.html">Tiles that never repeat</a>, lesson 2 of 5</p><h1>Patterns that repeat</h1>
+
+<p>Copy the floor onto a transparent sheet and slide it. Sometimes the copy lies <strong>exactly on the original</strong> again. Then the pattern <span class="g">repeats</span>.</p>
+<figure class="demo" data-demo="px-slide"><figcaption>Slide the copy. Where does it fit exactly?</figcaption></figure>
+<p>If a floor repeats in two different directions, a small piece is enough to describe it completely, like a wallpaper. This is what most floors look like.</p>
+<p>In this course the tiles may only be <strong>slid</strong>, not turned or flipped. That seems to make things simpler. And one might suspect: if a tile covers the floor at all, then there must also be a way that repeats. This does not say that every floor repeats. With squares you can shift each row as you like. It only says that <strong>one</strong> repeating floor exists.</p>
+<section class="theorem" id="bhattacharya-s-theorem-published-in-2020"><h2>Bhattacharya's Theorem (published in 2020)</h2><p>If <span class="g">a tile made of squares</span> covers the plane by sliding along the grid, then it can also do so in <span class="a">a pattern that repeats</span>.</p></section>
+<p>The tile may even consist of separate pieces, like islands that always move together. On a line this has been known for much longer, and there the proof is short.</p>
+<details><summary>How a mathematician would write it</summary><p>A finite set <span class="m"><i>F</i> ⊂ <i>Z</i><sup>2</sup></span> tiles if there is a set <span class="m"><i>A</i></span> such that every point has exactly one representation <span class="m"><i>a</i> + <i>f</i></span>. The tiling is periodic if <span class="m"><i>A</i></span> does not change under two independent shifts. In <span class="m"><i>Z</i></span> every tiling by a finite tile is periodic (Newman, 1977).</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="repetition-gives-a-method"><h3>Repetition gives a method</h3><p>If every tile that covers also has <span class="g">a repeating pattern</span>, a computer can <span class="a">always decide</span> whether a tile covers.</p><p class="use">It searches for a pattern and for a contradiction at the same time. One of them will turn up.</p></div></section><section class="matters"><h2>Why it matters</h2><p>If a tile has a repeating pattern, a computer can find it by trying. So the question of repetition decides whether tiles can be understood by a machine.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>When does a pattern repeat?</legend><button type="button" data-ok="1">If a shifted copy lies exactly on the original</button><button type="button" data-ok="0">If it consists of squares</button>
+      <p class="why" role="status" hidden>With squares you can also lay patterns that do not repeat.</p></fieldset>
+<fieldset class="q"><legend>What does Bhattacharya's Theorem say?</legend><button type="button" data-ok="1">At least one covering that repeats exists</button><button type="button" data-ok="0">Every covering repeats</button>
+      <p class="why" role="status" hidden>One is enough. There may also be irregular ones.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>A pattern repeats if you can slide it onto itself. In the plane, every tile of squares that covers it by sliding can also do so with repetition.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-17-3-order-without-repetition.html" data-finish>Finish and go to “Order without repetition”</a>
+<a href="problem-17-1-filling-the-floor.html">Back to “Filling the floor”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

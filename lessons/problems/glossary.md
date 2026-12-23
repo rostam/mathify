@@ -1,6 +1,6 @@
 ---
 title: Glossary
-blurb: The special words of all fifteen courses, each in a sentence or two.
+blurb: The special words of all twenty courses, each in a sentence or two.
 ---
 3-SAT
 The puzzle with switches and wishes of three parts each (lesson 4.1).
@@ -26,6 +26,9 @@ A world with only finitely many numbers, in which you start again at 0 after the
 Conjecture
 A statement that many believe and nobody has proved yet.
 
+Crossing number
+The smallest number of crossings with which a network can be drawn on a flat sheet (lesson 16.1).
+
 Determinant
 A sum of products from a square table, in which half of the products get a minus sign (lesson 15.1).
 
@@ -50,6 +53,9 @@ Growing by the same factor again and again, such as doubling (lesson 4.2).
 Hadwiger number
 The size of the largest clique that you can find in a network by shrinking (lesson 13.2).
 
+Heat equation
+The rule that every place moves towards the average temperature of its surroundings (lesson 20.1).
+
 Homeomorphic
 The same if everything is made of rubber (lesson 10.2).
 
@@ -71,6 +77,9 @@ A closed loop of string in space (lesson 10.4).
 Lean
 A language in which proofs are written so that a computer can check every step. It checks the steps, but people must check that the statement says what was meant (lesson 6.5).
 
+Linear programming
+Finding the best plan when all limits and the goal are given by straight lines (lesson 19.1).
+
 Max-Cut
 Dividing a network into two teams so that as many links as possible are split (lesson 5.3).
 
@@ -86,8 +95,14 @@ A puzzle of this kind into which all others can be translated (lesson 4.3).
 P
 The puzzles that can be solved quickly (lesson 4.3).
 
+Periodic
+A pattern is periodic if a shifted copy lies exactly on the original. In this course we say that it repeats (lesson 17.2).
+
 Permanent
 The twin of the determinant, with plus signs only. It counts pairings (lesson 15.3).
+
+Power
+A number multiplied by itself several times, such as 2 × 2 × 2 = 8 (lesson 18.2).
 
 Preprint
 A paper that has been made public but has not yet been reviewed for a journal.
@@ -104,11 +119,20 @@ The product of the different primes of a number, each taken once (lesson 7.1).
 Rank
 The number of independent starting points on an elliptic curve (lesson 8.3).
 
+Simplex method
+A walk from corner to better corner that ends at the best plan (lesson 19.2).
+
+Simply connected
+Without holes (lesson 20.4).
+
 Sunflower
 Several sets of which any two share exactly the same elements (lesson 11.1).
 
 Tensor
 A cube of numbers, or an even higher arrangement, just as a table is a square of numbers (lesson 3.4).
+
+Tiling
+A covering with copies of a tile, without gaps and without overlaps (lesson 17.1).
 
 Undecidable
 A question type for which no method can always give the right answer (lesson 9.2).

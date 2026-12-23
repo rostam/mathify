@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A rule that forbids repetition | Mathify</title><meta name="description" content="Digits as a trap.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Tiles that never repeat</h2></div>
+<ol><li value="1"><a href="problem-17-1-filling-the-floor.html" data-lesson="problem-17-1-filling-the-floor"><span class="n">1</span><span class="t">Filling the floor</span></a></li><li value="2"><a href="problem-17-2-patterns-that-repeat.html" data-lesson="problem-17-2-patterns-that-repeat"><span class="n">2</span><span class="t">Patterns that repeat</span></a></li><li value="3"><a href="problem-17-3-order-without-repetition.html" data-lesson="problem-17-3-order-without-repetition"><span class="n">3</span><span class="t">Order without repetition</span></a></li><li value="4"><a href="problem-17-4-a-rule-that-forbids.html" data-lesson="problem-17-4-a-rule-that-forbids" aria-current="page"><span class="n">4</span><span class="t">A rule that forbids repetition</span></a></li><li value="5"><a href="problem-17-5-one-tile-in-space.html" data-lesson="problem-17-5-one-tile-in-space"><span class="n">5</span><span class="t">One tile in space</span></a></li></ol></section>
+
+
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-17-4-a-rule-that-forbids"><p class="where"><a href="tiles-without-repetition.html">Tiles that never repeat</a>, lesson 4 of 5</p><h1>A rule that forbids repetition</h1>
+
+<p>How can a rule forbid every repetition? Here is a simple example. Write the numbers 1, 2, 3, … in the <span class="a">system with base 3</span>, which has only the digits 0, 1 and 2. Then note for each number its <strong>last digit that is not zero</strong>.</p>
+<figure class="demo" data-demo="px-digits"><figcaption>Slide the copy. Does it ever fit everywhere?</figcaption></figure>
+<p>The row begins 1, 2, 1, 1, 2, 2, 1, 2, 1. Most positions are simple: in between there is always 1, 2, then 1, 2. Only the numbers divisible by 3 are different. And now comes the trick. If you look <strong>only at every third position</strong>, you see <span class="g">the same row again</span>.</p>
+<p>Suppose the row repeated after <span class="m"><i>M</i></span> steps. Because of the 1, 2 in between, <span class="m"><i>M</i></span> must be divisible by 3. So the row of every third position repeats after <span class="m"><i>M</i> ÷ 3</span> steps. But that is the same row! So <span class="m"><i>M</i> ÷ 3</span> must be divisible by 3 as well, and so on for ever. <strong>No number can be divided by 3 without end.</strong></p>
+<section class="theorem" id="a-row-without-repetition"><h2>A row without repetition</h2><p>The <span class="g">last digits that are not zero</span> never <span class="a">repeat with a fixed step</span>.</p></section>
+<p>In 2022 Rachel Greenfeld and Terence Tao built such a trap into tiles. They invented an infinite Sudoku: the rules can be satisfied, but never by a repeating pattern. Then they translated the Sudoku into <strong>one single tile</strong>. The price was a space with a gigantic number of dimensions.</p>
+<details><summary>How a mathematician would write it</summary><p>Let <span class="m"><i>f</i>(<i>n</i>)</span> be the last non-zero digit of <span class="m"><i>n</i></span> in base <span class="m"><i>p</i></span>. Then <span class="m"><i>f</i>(<i>p</i><i>n</i>) = <i>f</i>(<i>n</i>)</span>, and <span class="m"><i>f</i>(<i>n</i>) = <i>n</i></span> modulo <span class="m"><i>p</i></span> if <span class="m"><i>p</i></span> does not divide <span class="m"><i>n</i></span>. The published proof of Greenfeld and Tao appeared in 2024 in the Annals of Mathematics.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-square-root-of-2"><h3>The square root of 2</h3><p><span class="a"><span class="m">√2</span></span> is not <span class="g">a fraction</span>: numerator and denominator could be halved without end.</p><p class="use">It is the same trick, and the most famous of its kind.</p></div></section><section class="matters"><h2>Why it matters</h2><p>The argument "divide again and again until it is impossible" is more than 2,000 years old. Here it settles a question about tiles.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What do you see at every third position?</legend><button type="button" data-ok="1">The whole row once more</button><button type="button" data-ok="0">Only zeros</button>
+      <p class="why" role="status" hidden>Multiplying by 3 just adds a zero at the end, and zeros do not count.</p></fieldset>
+<fieldset class="q"><legend>Why is there no repetition?</legend><button type="button" data-ok="1">The step would have to be divisible by 3 again and again</button><button type="button" data-ok="0">The row is random</button>
+      <p class="why" role="status" hidden>It follows an exact rule. That is precisely why one can prove it.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>A row that contains itself on a larger scale cannot repeat. With such a trap Greenfeld and Tao built tiles for spaces of very high dimension.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-17-5-one-tile-in-space.html" data-finish>Finish and go to “One tile in space”</a>
+<a href="problem-17-3-order-without-repetition.html">Back to “Order without repetition”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

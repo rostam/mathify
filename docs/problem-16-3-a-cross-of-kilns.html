@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A cross of kilns | Mathify</title><meta name="description" content="Zarankiewicz's plan.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Lines that cross</h2></div>
+<ol><li value="1"><a href="problem-16-1-the-brick-factory.html" data-lesson="problem-16-1-the-brick-factory"><span class="n">1</span><span class="t">The brick factory</span></a></li><li value="2"><a href="problem-16-2-three-houses-three-wells.html" data-lesson="problem-16-2-three-houses-three-wells"><span class="n">2</span><span class="t">Three houses, three wells</span></a></li><li value="3"><a href="problem-16-3-a-cross-of-kilns.html" data-lesson="problem-16-3-a-cross-of-kilns" aria-current="page"><span class="n">3</span><span class="t">A cross of kilns</span></a></li><li value="4"><a href="problem-16-4-the-tin-can.html" data-lesson="problem-16-4-the-tin-can"><span class="n">4</span><span class="t">The tin can</span></a></li><li value="5"><a href="problem-16-5-nothing-better.html" data-lesson="problem-16-5-nothing-better"><span class="n">5</span><span class="t">Nothing better</span></a></li></ol></section>
+
+
+
+<p class="back"><a href="great-problems.html#lessons">All twenty problems</a></p></nav>
+<main id="main" data-slug="problem-16-3-a-cross-of-kilns"><p class="where"><a href="crossing-lines.html">Lines that cross</a>, lesson 3 of 5</p><h1>A cross of kilns</h1>
+
+<p>Two rows are bad. Kazimierz Zarankiewicz had a better idea in the 1950s. Place the <span class="g">kilns</span> on a horizontal line, half on the left and half on the right. Place the <span class="g">yards</span> on a vertical line, half above and half below. Now join everything with straight tracks.</p>
+<figure class="demo" data-demo="px-cross"><figcaption>Compare the two plans. How much does the cross save?</figcaption></figure>
+<p>The cross divides the sheet into four quarters. Tracks in different quarters never meet. So only small groups of tracks can cross.</p>
+<section class="theorem" id="zarankiewicz-s-plan"><h2>Zarankiewicz's plan</h2><p>In the <span class="g">cross</span>, <span class="m">2<i>s</i></span> kilns and <span class="m">2<i>t</i></span> yards give only <span class="a"><span class="m"><i>s</i>(<i>s</i>−1) × <i>t</i>(<i>t</i>−1)</span></span> crossings.</p></section>
+<p>With 10 kilns and 10 yards that is 5 × 4 × 5 × 4 = 400, not 2,025.</p>
+<p>Zarankiewicz believed that he had also proved that it <strong>cannot be done better</strong>. But around 1965 a gap was found in his proof. The plan was good, but nobody could show that it is the best. In 1970 Daniel Kleitman did it for up to 6 kilns with any number of yards. After that there was hardly any progress for decades.</p>
+<details><summary>How a mathematician would write it</summary><p>Zarankiewicz's conjecture: the crossing number of <span class="m"><i>K</i><sub><i>m</i>,<i>n</i></sub></span> is the product of <span class="m">⌊<i>m</i>/2⌋</span>, <span class="m">⌊(<i>m</i>−1)/2⌋</span>, <span class="m">⌊<i>n</i>/2⌋</span> and <span class="m">⌊(<i>n</i>−1)/2⌋</span>. Kleitman proved it if the smaller of <span class="m"><i>m</i></span> and <span class="m"><i>n</i></span> is at most 6.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="one-small-case-is-enough-for-many"><h3>One small case is enough for many</h3><p>If the plan is best for <span class="a">an odd number</span> of kilns, then it is also best for <span class="g">one more kiln</span>.</p><p class="use">Leave out one kiln at a time and take the average. This trick halves the work.</p></div></section><section class="matters"><h2>Why it matters</h2><p>To find a good plan is one thing. To show that <strong>no</strong> plan is better is quite another, because then one has to argue about all drawings at once.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why does the cross have fewer crossings?</legend><button type="button" data-ok="1">Tracks in different quarters never meet</button><button type="button" data-ok="0">The tracks are shorter</button>
+      <p class="why" role="status" hidden>Only within a quarter can tracks cross.</p></fieldset>
+<fieldset class="q"><legend>What was wrong with Zarankiewicz's proof?</legend><button type="button" data-ok="1">It did not show that nothing better exists</button><button type="button" data-ok="0">The plan had more crossings than he said</button>
+      <p class="why" role="status" hidden>The plan itself is fine. The gap was in the proof that it is best.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>With kilns and yards on a cross there are far fewer crossings. For a long time it was open whether one can do still better.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-16-4-the-tin-can.html" data-finish>Finish and go to “The tin can”</a>
+<a href="problem-16-2-three-houses-three-wells.html">Back to “Three houses, three wells”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>
