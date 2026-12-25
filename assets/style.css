@@ -102,7 +102,8 @@ dl div{display:grid;grid-template-columns:14rem 1fr;gap:.2rem 2rem;padding:1rem 
 .opens{color:var(--soft);max-width:36em;margin-bottom:1.6rem}.opens strong{color:var(--ink)}
 .all .part .partwhy{margin-top:.8rem}.partwhy strong{color:var(--ink)}
 .gloss h2{font-size:1.8rem;margin:3rem 0 .5rem}.from{color:var(--soft);font-family:var(--head);font-size:.95rem;white-space:nowrap}
-.top nav{flex-wrap:wrap;row-gap:.2rem}
+.top{column-gap:2.5rem}.top nav{flex-wrap:wrap;row-gap:.2rem}
+@media(min-width:50.01rem){.hub .top nav{gap:.2rem 1.15rem;font-size:.95rem;justify-content:flex-end}}
 
 /* short courses on great problems */
 .ten{list-style:none;counter-reset:t;margin:2.4rem 0 0;padding:0;border-top:2px solid var(--ink)}

@@ -68,6 +68,20 @@ const COURSES = [
       ['Third idea: motion', 'Earthquakes, billiards and the magic wand.', 'What happens to a shape that changes forever? The answer was expected to be wild. She proved that it is tidy.'],
       ['Her legacy', 'What grew from it, and what is still open.', 'Her ideas are at work in physics and geometry today. Some of her questions are still waiting.'],
     ] },
+  { id: 'continuum', prefix: 'continuum-', home: 'continuum-hypothesis.html', gloss: 'continuum-glossary.html', open: 'continuum-30-open-problems.html', name: 'The continuum hypothesis', nav: 'Continuum hypothesis',
+    desc: 'A free course on the continuum hypothesis, from pairing and Hilbert’s hotel to the proofs of Gödel and Cohen, without any background.',
+    head: 'Is there an infinity in between?', lead: 'Understand the first problem on Hilbert’s famous list in N short lessons, from a hotel that is always full to the worlds of Gödel and Cohen. No background needed.',
+    pitch: 'There are more points on a line than whole numbers. Is there a size in between? Find out why the rules of mathematics cannot answer this, and how anyone could prove that.',
+    art: 'data-paths', cap: 'This tree has only as many forks as there are whole numbers, but it has as many paths as a line has points. [Lesson 6](continuum-06-the-diagonal.html) shows why that is more. Drag to follow other paths.',
+    key: '**{g:Pink is always a collection}**: a list, a set, a line or a whole world. **{a:Blue is always a size}**, or what the rules say about it. The course asks how the two belong together, and the colours stay the same in every lesson.',
+    parts: [
+      ['Counting without numbers', 'Partners, a full hotel and endless lists.', 'Before you can compare infinities, you need a fair way to compare. It is simpler than counting, and it leads to surprises at once.'],
+      ['Larger than infinite', 'Cantor’s diagonal and what follows from it.', 'Here you meet the first proof that there is more than one infinity. Its trick is used to this day to find the limits of computers.'],
+      ['The hypothesis', 'A ladder of sizes, and the question on which rung the line stands.', 'Now the great question can be asked precisely. You also see why Cantor was so sure of the answer.'],
+      ['The rules and their limits', 'What a proof is, and how to show that there is none.', 'Whoever wants to prove that something is unprovable must know the rules and look at them from outside.'],
+      ['Two worlds', 'Gödel’s tidy world, and Cohen’s world with new numbers.', 'This is the heart of the course: the complete idea of the proof that the question cannot be decided.'],
+      ['The search goes on', 'Strange consequences, new rules and open problems.', 'The old rules are silent. Should there be new ones? Mathematicians argue about this today, with good reasons on several sides.'],
+    ] },
   // Thirty short courses in one: each part has its own page, and lessons are numbered within the part.
   { id: 'problems', prefix: 'problem-', home: 'great-problems.html', gloss: 'problem-glossary.html', open: 'problem-status.html', name: 'Thirty great problems', nav: 'Great problems', mini: true,
     desc: 'Thirty short courses that explain thirty great mathematical problems for which solutions were announced in 2026, without any background.',
@@ -164,18 +178,18 @@ const list = (c, cur, brief, only) => c.parts.map(([name, blurb, why], p) => onl
 <ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.k}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.k}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
 const js = f => `<script src="assets/${f}.js" defer></script>`;
 const low = c => c.nav || c.name.toLowerCase(); // a person's name keeps its capitals
-const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('plot') + js('moduli') : c.mini ? js('plot') + js('problems') : ''); // each file builds on the one before
+const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('plot') + js('moduli') : c.id === 'continuum' ? js('plot') + js('infinity') : c.mini ? js('plot') + js('problems') : ''); // each file builds on the one before
 const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
 
 fs.rmSync('docs', { recursive: true, force: true });
 fs.cpSync('assets', 'docs/assets', { recursive: true });
 fs.writeFileSync('docs/.nojekyll', '');
 fs.writeFileSync('docs/index.html', page({
-  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network') + js('plot') + js('moduli') + js('problems'),
-  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, algebraic graph theory, the work of Maryam Mirzakhani and thirty great problems for people who are not mathematicians.',
+  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network') + js('plot') + js('moduli') + js('infinity') + js('problems'),
+  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, algebraic graph theory, the work of Maryam Mirzakhani, the continuum hypothesis and thirty great problems for people who are not mathematicians.',
   main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
 <div class="courses">${COURSES.map(c => `<section><div class="surface" ${c.art}></div><h2><a href="${c.home}">${c.name}</a></h2><p>${c.pitch}</p><p class="count">${c.mini ? `${c.parts.length} short courses with ${c.lessons.length / c.parts.length} lessons each` : `${c.lessons.length} lessons, each with a figure to play with`}</p><p>${c.mini ? `<a class="go" href="${c.home}">Choose a problem</a>` : start(c, 'Start with lesson 1')}</p></section>`).join('')}</div>
-<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with graph theory, which needs only dots and lines. The course on Maryam Mirzakhani explains everything it needs on the way. If you only have half an hour, choose one of the thirty great problems.</p></main>` }));
+<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with graph theory, which needs only dots and lines. The courses on Maryam Mirzakhani and on the continuum hypothesis explain everything they need on the way. If you only have half an hour, choose one of the thirty great problems.</p></main>` }));
 const stand = (p, i) => `<dl class="stand"><div><dt>What is claimed</dt><dd>${p.claim}</dd></div><div><dt>Computer check</dt><dd>${p.lean}</dd></div><div><dt>People outside</dt><dd>${p.people}</dd></div><div><dt>Still open</dt><dd>${p.open}</dd></div><div><dt>Read more</dt><dd>${p.links.map(([t, u]) => `<a href="${esc(u)}">${t}</a>`).join(', ')}</dd></div></dl>`;
 function miniHomes(c) {
   const of = i => c.lessons.filter(l => +l.part === i + 1), go = i => start({ lessons: of(i) }, 'Start with lesson 1');
@@ -219,7 +233,7 @@ ${prev ? `<a href="${prev.slug}.html">Back to “${esc(prev.title)}”</a>` : ''
   }
   const entry = l => ([t, s, u]) => `<div><dt><a href="${l.slug}.html#${anchor(t)}">${inline(t)}</a></dt><dd>${inline(s)}${u ? ` <span class="use">${inline(u)}</span>` : ''} <span class="from">Lesson ${c.mini ? `${l.part}.${l.k}` : l.n}</span></dd></div>`;
   const total = lessons.reduce((s, l) => s + l.main.length + l.extra.length, 0);
-  fs.writeFileSync('docs/' + c.pages[0][0], page({ title: `${c.mini ? 'Theorems behind thirty great problems' : c.nav ? 'Theorems in the Maryam Mirzakhani course' : 'Theorems of ' + low(c)} | Mathify`, desc: `The important theorems and lemmas of ${c.mini ? 'thirty great problems' : low(c)} in plain language.`, cls: 'gloss', course: c, main:
+  fs.writeFileSync('docs/' + c.pages[0][0], page({ title: `${c.mini ? 'Theorems behind thirty great problems' : c.nav ? `Theorems in the course “${c.name}”` : 'Theorems of ' + low(c)} | Mathify`, desc: `The important theorems and lemmas of ${c.mini ? 'thirty great problems' : low(c)} in plain language.`, cls: 'gloss', course: c, main:
     `<main id="main"><h1>${c.mini ? 'The theorems of the thirty courses' : c.nav ? 'The theorems of this course' : 'The theorems of ' + low(c)}</h1><p>All ${total} results${c.mini ? '' : ' in the course'}, in plain words.${c.mini ? ` Some were only announced in 2026. The page on <a href="${c.open}">what has been checked</a> says how certain they are.` : ''} A <em>lemma</em> is a helper: a small theorem that is proved so that it can be used in larger proofs. Some lemmas end up more famous than the theorems they helped.</p>${c.parts.map(([n, , why], p) =>
       `<h2>${n}</h2><p>${why}</p><dl>${lessons.filter(l => +l.part === p + 1).map(l => [...l.main, ...l.extra].map(entry(l)).join('')).join('')}</dl>`).join('')}</main>` }));
   const u = parse(`lessons/${c.id}/applications.md`);
