@@ -31,7 +31,7 @@ This list gives the state on **23 December 2026**. The edge is moving fast, so l
 
 - **Brouwer's conjecture.** Add up the largest $k$ Laplacian eigenvalues. Andries Brouwer guessed that the sum is at most the number of lines plus $k(k + 1)/2$. In June 2026 Pravesh Kothari and Stefan Tudose posted a proof.
 - **Hearing with two ears.** Suppose you know the spectrum of a network *and* that of its opposite, in which exactly the missing lines are drawn. In October 2026 Ziqing Xiang posted a proof that this determines almost every network. With one ear, the question is still open.
-- **Hadwiger's conjecture.** Does a network that needs $k$ colours always contain $k$ separate groups, each in one piece, that all touch each other? This much stronger form of the four colour theorem dates from 1943. A disproof was claimed by OpenAI in October 2026.
+- **Hadwiger's conjecture.** Does a network that needs $k$ colours always contain $k$ separate groups, each in one piece, that all touch each other? This much stronger form of the four colour theorem dates from 1943. A disproof was claimed by OpenAI in October 2026. The [course on topological graph theory](surface-30-beyond-maps.html) tells what is still true.
 
 ## What holds it all together
 

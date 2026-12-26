@@ -1,4 +1,4 @@
-// Numbers, labels and plots shared by the figures in moduli.js, infinity.js and problems.js.
+// Numbers, labels and plots shared by the figures in moduli.js, infinity.js, embed.js and problems.js.
 (() => {
   const { C, text, poly, lerp } = window.Mathify;
   const PI = Math.PI, { cosh, sinh, tanh, acosh, sqrt, exp, floor, round, abs, sin, cos } = Math, range = (n, f = i => i) => Array.from({ length: n }, (_, i) => f(i)), sum = a => a.reduce((x, y) => x + y, 0);

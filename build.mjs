@@ -82,6 +82,20 @@ const COURSES = [
       ['Two worlds', 'Gödel’s tidy world, and Cohen’s world with new numbers.', 'This is the heart of the course: the complete idea of the proof that the question cannot be decided.'],
       ['The search goes on', 'Strange consequences, new rules and open problems.', 'The old rules are silent. Should there be new ones? Mathematicians argue about this today, with good reasons on several sides.'],
     ] },
+  { id: 'surfaces', prefix: 'surface-', home: 'topological-graph-theory.html', gloss: 'surface-glossary.html', open: 'surface-32-open-problems.html', name: 'Topological graph theory', nav: 'Topological graph theory',
+    desc: 'A free course on topological graph theory, from three houses and three wells to maps on surfaces with holes and the proofs of 2026, without any background.',
+    head: 'What can be drawn without crossings?', lead: 'Understand how networks and surfaces belong together in N short lessons, from five dots on a sheet of paper to maps on rings and the discoveries of 2026. No background needed.',
+    pitch: 'Five dots on paper cannot all be joined without crossings. On a ring even seven can. Follow this puzzle to the four colour theorem and to questions that are still open.',
+    art: 'data-seven', cap: 'This ring has only seven countries, and each touches all the others. So it needs seven colours, while four are enough on paper. [Lesson 11](surface-11-on-a-ring.html) explains why. Drag to turn it.',
+    key: '**{g:Pink is always the thing itself}**: a network, a map or a surface. **{a:Blue is always a number}** that you count, such as dots, colours or handles. The course shows how counting reveals the surface, and the colours stay the same in every lesson.',
+    parts: [
+      ['Drawing without crossings', 'Five dots, three wells and the one count that decides everything.', 'With one simple count you can prove that something is impossible, however long others may try. All later parts build on it.'],
+      ['Maps and colours', 'Twins, chains and the four colour theorem.', 'The question of the four colours drove the field for over a century. You will see how its proof works, and what was added in 2026.'],
+      ['Other surfaces', 'Rings, one-sided worlds and drawings without a picture.', 'What fails on paper may work on a ring. Here you learn to calculate how many holes a network needs.'],
+      ['Maps on surfaces with holes', 'Heawood’s formula and the 78 years until its proof.', 'It is the most beautiful success of the field: one formula for all surfaces, with a single exception.'],
+      ['Networks inside networks', 'Shrinking, finite lists and links in space.', 'Behind every impossible drawing there is a culprit. That this is true for every surface is one of the deepest theorems about networks.'],
+      ['At the frontier', 'Crossings, books, the Moon and what was proved in 2026.', 'The last part leads to today’s research. Several famous questions fell in 2026, and others are as open as ever.'],
+    ] },
   // Thirty short courses in one: each part has its own page, and lessons are numbered within the part.
   { id: 'problems', prefix: 'problem-', home: 'great-problems.html', gloss: 'problem-glossary.html', open: 'problem-status.html', name: 'Thirty great problems', nav: 'Great problems', mini: true,
     desc: 'Thirty short courses that explain thirty great mathematical problems for which solutions were announced in 2026, without any background.',
@@ -178,18 +192,18 @@ const list = (c, cur, brief, only) => c.parts.map(([name, blurb, why], p) => onl
 <ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.k}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.k}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
 const js = f => `<script src="assets/${f}.js" defer></script>`;
 const low = c => c.nav || c.name.toLowerCase(); // a person's name keeps its capitals
-const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('plot') + js('moduli') : c.id === 'continuum' ? js('plot') + js('infinity') : c.mini ? js('plot') + js('problems') : ''); // each file builds on the one before
+const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('plot') + js('moduli') : c.id === 'continuum' ? js('plot') + js('infinity') : c.id === 'surfaces' ? js('plot') + js('embed') : c.mini ? js('plot') + js('problems') : ''); // each file builds on the one before
 const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
 
 fs.rmSync('docs', { recursive: true, force: true });
 fs.cpSync('assets', 'docs/assets', { recursive: true });
 fs.writeFileSync('docs/.nojekyll', '');
 fs.writeFileSync('docs/index.html', page({
-  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network') + js('plot') + js('moduli') + js('infinity') + js('problems'),
-  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, algebraic graph theory, the work of Maryam Mirzakhani, the continuum hypothesis and thirty great problems for people who are not mathematicians.',
+  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network') + js('plot') + js('moduli') + js('infinity') + js('embed') + js('problems'),
+  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, algebraic graph theory, the work of Maryam Mirzakhani, the continuum hypothesis, topological graph theory and thirty great problems for people who are not mathematicians.',
   main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
 <div class="courses">${COURSES.map(c => `<section><div class="surface" ${c.art}></div><h2><a href="${c.home}">${c.name}</a></h2><p>${c.pitch}</p><p class="count">${c.mini ? `${c.parts.length} short courses with ${c.lessons.length / c.parts.length} lessons each` : `${c.lessons.length} lessons, each with a figure to play with`}</p><p>${c.mini ? `<a class="go" href="${c.home}">Choose a problem</a>` : start(c, 'Start with lesson 1')}</p></section>`).join('')}</div>
-<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with graph theory, which needs only dots and lines. The courses on Maryam Mirzakhani and on the continuum hypothesis explain everything they need on the way. If you only have half an hour, choose one of the thirty great problems.</p></main>` }));
+<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with one of the two courses on graphs, which need only dots and lines. The courses on Maryam Mirzakhani and on the continuum hypothesis explain everything they need on the way. If you only have half an hour, choose one of the thirty great problems.</p></main>` }));
 const stand = (p, i) => `<dl class="stand"><div><dt>What is claimed</dt><dd>${p.claim}</dd></div><div><dt>Computer check</dt><dd>${p.lean}</dd></div><div><dt>People outside</dt><dd>${p.people}</dd></div><div><dt>Still open</dt><dd>${p.open}</dd></div><div><dt>Read more</dt><dd>${p.links.map(([t, u]) => `<a href="${esc(u)}">${t}</a>`).join(', ')}</dd></div></dl>`;
 function miniHomes(c) {
   const of = i => c.lessons.filter(l => +l.part === i + 1), go = i => start({ lessons: of(i) }, 'Start with lesson 1');

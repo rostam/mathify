@@ -105,7 +105,7 @@
     cv.onkeydown = e => {
       if (e.key === ' ') { key = (key + 1) % pts.length; e.preventDefault(); return; }
       const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (!d) return;
-      e.preventDefault(); const p = pts[key], h = S.half / 40; put(p, p.x + d[0] * h, p.y + d[1] * h); S.paint();
+      e.preventDefault(); const p = pts[key %= pts.length], h = S.half / 40; put(p, p.x + d[0] * h, p.y + d[1] * h); S.paint();
     };
   }
   function orbit(S, yaw = .6, pitch = .35) {
