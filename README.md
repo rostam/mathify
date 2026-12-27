@@ -9,6 +9,7 @@ Courses for people who are not mathematicians, from first ideas to current resea
 - **The ideas of Maryam Mirzakhani**, 28 lessons, from rubber bands to the theorems behind her Fields Medal
 - **The continuum hypothesis**, 30 lessons, from Hilbert's hotel to the worlds of Gödel and Cohen
 - **Topological graph theory**, 32 lessons, from three houses and three wells to maps on surfaces with holes
+- **Knot theory**, 32 lessons, from a loop of string to the Jones polynomial, DNA and four dimensions
 - **Thirty great problems**, thirty short courses with 5 lessons each, on famous problems for which solutions were announced in 2026, such as the Riemann hypothesis
 
 **Read it here: https://rostam.github.io/mathify/**
@@ -17,7 +18,7 @@ Each lesson has a plain-language story, a figure to play with, the theorem, the 
 
 ## Editing
 
-Lessons are text files in `lessons/geometry/`, `lessons/topology/`, `lessons/differential/`, `lessons/graphs/`, `lessons/mirzakhani/`, `lessons/continuum/`, `lessons/surfaces/` and `lessons/problems/`. After changing one, rebuild with Node (nothing to install) and commit the result:
+Lessons are text files in `lessons/geometry/`, `lessons/topology/`, `lessons/differential/`, `lessons/graphs/`, `lessons/mirzakhani/`, `lessons/continuum/`, `lessons/surfaces/`, `lessons/knots/` and `lessons/problems/`. After changing one, rebuild with Node (nothing to install) and commit the result:
 
 ```sh
 node build.mjs                        # writes the site to docs/
@@ -31,7 +32,7 @@ GitHub Pages serves the `docs/` folder. Do not edit it by hand, since each build
 | `$x^2 + y_1$` | maths |
 | `{g:circle}`, `{a:degree}` | pink for shapes, blue for algebra |
 | `::: theorem Name` ... `:::` | the highlighted theorem box |
-| `::: demo name` ... `:::` | a figure from `assets/demos.js`, `assets/topology.js`, `assets/curvature.js`, `assets/network.js`, `assets/moduli.js`, `assets/infinity.js`, `assets/embed.js` or `assets/problems.js`, with its caption |
+| `::: demo name` ... `:::` | a figure from `assets/demos.js`, `assets/topology.js`, `assets/curvature.js`, `assets/network.js`, `assets/moduli.js`, `assets/infinity.js`, `assets/embed.js`, `assets/knots.js` or `assets/problems.js`, with its caption |
 | `::: precise`, `::: quiz`, `::: recap` | formal statement, questions, summary |
 
 `extras.md` in each folder holds, for every lesson, why it matters and further theorems and lemmas. The build puts them into the lessons and into the list of theorems. `applications.md` is the page on uses. The open problems are in the last lesson of each course and carry a date, so please check them again from time to time.
