@@ -110,6 +110,20 @@ const COURSES = [
       ['Geometry and four dimensions', 'Volumes, building plans for worlds and Conway’s knot.', 'Knots carry a geometry within them, and in four dimensions they behave quite differently. Here lie the deepest theorems of the course.'],
       ['Knots at work', 'Ropes, headphones, DNA, computers and open questions.', 'The last part shows where knots matter outside mathematics, and what nobody knows yet.'],
     ] },
+  { id: 'combinatorics', prefix: 'combinatorics-', home: 'algebraic-combinatorics.html', gloss: 'combinatorics-glossary.html', open: 'combinatorics-33-open-problems.html', name: 'Algebraic combinatorics', nav: 'Algebraic combinatorics',
+    desc: 'A free course on algebraic combinatorics, from clever counting to Young tableaux, symmetric functions, matroids and the open questions of today, without any background.',
+    head: 'What do these numbers count?', lead: 'Learn the art of counting with algebra in N short lessons, from brackets and necklaces to numbers in boxes, lines in space and frozen corners. No background needed.',
+    pitch: 'Fill a few boxes with numbers. This simple game explains symmetry, counts lines in space and says how long the best chain in a shuffled pack of cards is.',
+    art: 'data-cubes', cap: 'Cubes stacked at random in a corner. Near the edges all is orderly, and the disorder keeps to a circle. [Lesson 29](combinatorics-29-stacks-of-cubes.html) explains why. Drag to turn it.',
+    key: '**{g:Pink is always the thing you count}**: a path, a necklace, a shape made of boxes. **{a:Blue is always a number}** or a formula. The course asks why the two fit together, and the colours stay the same in every lesson.',
+    parts: [
+      ['Clever counting', 'Pairs, mirrors, coins and numbers split into pieces.', 'Whoever writes out lists soon gives up. With pairing, cancelling and formulas you can count things that nobody could ever list.'],
+      ['Symmetry', 'Shuffles, necklaces and worlds that move.', 'When do two patterns count as the same? The answer leads to groups, and from there straight to shapes made of boxes.'],
+      ['Numbers in boxes', 'Young tableaux, hooks, card games and a sliding puzzle.', 'This is the heart of the course. A game that a child can play turns out to be the key to symmetry and chance.'],
+      ['Shapes that multiply', 'Schur polynomials, sums of tables and lines in space.', 'Shapes can be multiplied like numbers. The same rule then answers questions from algebra, physics and geometry.'],
+      ['Order and shape', 'Teams, solids, free choice and rooms of mirrors.', 'Here counting meets geometry. The most celebrated proofs of recent years found the laws of a space where there is no space.'],
+      ['The living frontier', 'Cubes, ice, clusters, colours and open questions.', 'The last part leads to today’s research, to a conjecture that fell in 2024, and to numbers of which nobody knows what they count.'],
+    ] },
   // Thirty short courses in one: each part has its own page, and lessons are numbered within the part.
   { id: 'problems', prefix: 'problem-', home: 'great-problems.html', gloss: 'problem-glossary.html', open: 'problem-status.html', name: 'Thirty great problems', nav: 'Great problems', mini: true,
     desc: 'Thirty short courses that explain thirty great mathematical problems for which solutions were announced in 2026, without any background.',
@@ -206,18 +220,18 @@ const list = (c, cur, brief, only) => c.parts.map(([name, blurb, why], p) => onl
 <ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.k}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.k}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
 const js = f => `<script src="assets/${f}.js" defer></script>`;
 const low = c => c.nav || c.name.toLowerCase(); // a person's name keeps its capitals
-const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('plot') + js('moduli') : c.id === 'continuum' ? js('plot') + js('infinity') : c.id === 'surfaces' ? js('plot') + js('embed') : c.id === 'knots' ? js('plot') + js('knots') : c.mini ? js('plot') + js('problems') : ''); // each file builds on the one before
+const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('plot') + js('moduli') : c.id === 'continuum' ? js('plot') + js('infinity') : c.id === 'surfaces' ? js('plot') + js('embed') : c.id === 'knots' ? js('plot') + js('knots') : c.id === 'combinatorics' ? js('plot') + js('tableaux') : c.mini ? js('plot') + js('problems') : ''); // each file builds on the one before
 const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
 
 fs.rmSync('docs', { recursive: true, force: true });
 fs.cpSync('assets', 'docs/assets', { recursive: true });
 fs.writeFileSync('docs/.nojekyll', '');
 fs.writeFileSync('docs/index.html', page({
-  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network') + js('plot') + js('moduli') + js('infinity') + js('embed') + js('knots') + js('problems'),
-  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, algebraic graph theory, the work of Maryam Mirzakhani, the continuum hypothesis, topological graph theory, knot theory and thirty great problems for people who are not mathematicians.',
+  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network') + js('plot') + js('moduli') + js('infinity') + js('embed') + js('knots') + js('tableaux') + js('problems'),
+  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, algebraic graph theory, the work of Maryam Mirzakhani, the continuum hypothesis, topological graph theory, knot theory, algebraic combinatorics and thirty great problems for people who are not mathematicians.',
   main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
 <div class="courses">${COURSES.map(c => `<section><div class="surface" ${c.art}></div><h2><a href="${c.home}">${c.name}</a></h2><p>${c.pitch}</p><p class="count">${c.mini ? `${c.parts.length} short courses with ${c.lessons.length / c.parts.length} lessons each` : `${c.lessons.length} lessons, each with a figure to play with`}</p><p>${c.mini ? `<a class="go" href="${c.home}">Choose a problem</a>` : start(c, 'Start with lesson 1')}</p></section>`).join('')}</div>
-<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with one of the two courses on graphs, which need only dots and lines, or with knots, which need only a piece of string. The courses on Maryam Mirzakhani and on the continuum hypothesis explain everything they need on the way. If you only have half an hour, choose one of the thirty great problems.</p></main>` }));
+<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with one of the two courses on graphs, which need only dots and lines, or with knots, which need only a piece of string. If you like puzzles, try algebraic combinatorics, which begins with plain counting. The courses on Maryam Mirzakhani and on the continuum hypothesis explain everything they need on the way. If you only have half an hour, choose one of the thirty great problems.</p></main>` }));
 const stand = (p, i) => `<dl class="stand"><div><dt>What is claimed</dt><dd>${p.claim}</dd></div><div><dt>Computer check</dt><dd>${p.lean}</dd></div><div><dt>People outside</dt><dd>${p.people}</dd></div><div><dt>Still open</dt><dd>${p.open}</dd></div><div><dt>Read more</dt><dd>${p.links.map(([t, u]) => `<a href="${esc(u)}">${t}</a>`).join(', ')}</dd></div></dl>`;
 function miniHomes(c) {
   const of = i => c.lessons.filter(l => +l.part === i + 1), go = i => start({ lessons: of(i) }, 'Start with lesson 1');
