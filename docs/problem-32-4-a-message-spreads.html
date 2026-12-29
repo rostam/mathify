@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A message spreads | Mathify</title><meta name="description" content="Do not look at one person, look at groups.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Followers of followers</h2></div>
+<ol><li value="1"><a href="problem-32-1-followers-of-followers.html" data-lesson="problem-32-1-followers-of-followers"><span class="n">1</span><span class="t">The second circle</span></a></li><li value="2"><a href="problem-32-2-as-tight-as-can-be.html" data-lesson="problem-32-2-as-tight-as-can-be"><span class="n">2</span><span class="t">As tight as can be</span></a></li><li value="3"><a href="problem-32-3-the-last-in-the-ranking.html" data-lesson="problem-32-3-the-last-in-the-ranking"><span class="n">3</span><span class="t">The last in the ranking</span></a></li><li value="4"><a href="problem-32-4-a-message-spreads.html" data-lesson="problem-32-4-a-message-spreads" aria-current="page"><span class="n">4</span><span class="t">A message spreads</span></a></li><li value="5"><a href="problem-32-5-a-short-proof.html" data-lesson="problem-32-5-a-short-proof"><span class="n">5</span><span class="t">A short proof</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All thirty-two problems</a></p></nav>
+<main id="main" data-slug="problem-32-4-a-message-spreads"><p class="where"><a href="followers.html">Followers of followers</a>, lesson 4 of 5</p><h1>A message spreads</h1>
+
+<p>For general networks people first tried to prove <em>a little less</em>. In 2003 it was shown that somebody always has a second circle of at least <span class="a">65.7 percent</span> of the first. For twenty years nothing better was found. In 2024 it became <span class="a">71.5 percent</span>. It was still a long way to 100.</p>
+<p>The decisive change was another view. Do not look at one person, but at <span class="g">a whole group</span>. The group knows a message. Everybody passes it on along the arrows. How many people are new in each round?</p>
+<figure class="demo" data-demo="px-spread"><figcaption>Tap people to form a group. Then let the message run on.</figcaption></figure>
+
+<section class="theorem" id="from-people-to-groups"><h2>From people to groups</h2><p>Suppose there were <span class="g">a counterexample</span>. Then there would also be a network in which, <span class="g">for every group</span>, <span class="a">each round brings fewer new people</span> than the round before, until the message has reached everyone.</p></section>
+<p>So the new people would become fewer and fewer, whatever group you start with. That is a very strange network! It seems as if one only has to follow the message to find a contradiction. But that is not enough: the message simply reaches everybody at some point, and then it is over.</p>
+<p>Tyler Seacrest had worked out this view of groups in 2019. OpenAI's paper made his inequality stronger. That is the first half of the proof.</p>
+<details><summary>How a mathematician would write it</summary><p>For a set <span class="m"><i>X</i></span> let <span class="m"><i>X</i><sup>+</sup></span> be <span class="m"><i>X</i></span> together with all out-neighbours and <span class="m"><i>b</i>(<i>X</i>) = |<i>X</i><sup>+</sup>| − |<i>X</i>|</span>. A smallest counterexample leads to an oriented graph with <span class="m"><i>b</i>(<i>X</i><sup>+</sup>) &lt; <i>b</i>(<i>X</i>)</span> for every nonempty proper subset <span class="m"><i>X</i></span>. The constants are 0.657298 (Chen, Shen and Yuster, 2003) and 0.715538 (Huang and Peng, 2024). The conjecture was also known if somebody follows at most 7 people.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="hall-s-theorem-1935"><h3>Hall's Theorem (1935)</h3><p><span class="g">Everybody in a group</span> can get <span class="a">a partner of their own</span> exactly if <span class="a">every subgroup knows at least as many</span> candidates as it has members.</p><p class="use">It is a tool in the short proof of the next lesson.</p></div></section><section class="matters"><h2>Why it matters</h2><p>From one to many: this change of view helps with rumours, with epidemics and with networks that must not fail.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What would happen in a counterexample when a message spreads?</legend><button type="button" data-ok="1">Each round would bring fewer new people</button><button type="button" data-ok="0">The message would never arrive</button>
+      <p class="why" role="status" hidden>And that for every group with which one can start.</p></fieldset>
+<fieldset class="q"><legend>Why is this not yet a contradiction?</legend><button type="button" data-ok="1">The message could simply reach everybody and stop</button><button type="button" data-ok="0">Because messages do not travel</button>
+      <p class="why" role="status" hidden>A further idea is needed. It comes in the next lesson.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>If one looks at groups instead of single people, a counterexample becomes very strange: each round of a message brings fewer new people.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-32-5-a-short-proof.html" data-finish>Finish and go to “A short proof”</a>
+<a href="problem-32-3-the-last-in-the-ranking.html">Back to “The last in the ranking”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

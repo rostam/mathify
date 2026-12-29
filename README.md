@@ -11,7 +11,7 @@ Courses for people who are not mathematicians, from first ideas to current resea
 - **Topological graph theory**, 32 lessons, from three houses and three wells to maps on surfaces with holes
 - **Knot theory**, 32 lessons, from a loop of string to the Jones polynomial, DNA and four dimensions
 - **Algebraic combinatorics**, 33 lessons, from clever counting to numbers in boxes, lines in space and stacks of cubes
-- **Thirty great problems**, thirty short courses with 5 lessons each, on famous problems for which solutions were announced in 2026, such as the Riemann hypothesis
+- **Thirty-two great problems**, thirty-two short courses with 5 lessons each, on famous problems for which solutions were announced in 2026, such as the Riemann hypothesis
 
 **Read it here: https://rostam.github.io/mathify/**
 
@@ -33,11 +33,13 @@ GitHub Pages serves the `docs/` folder. Do not edit it by hand, since each build
 | `$x^2 + y_1$` | maths |
 | `{g:circle}`, `{a:degree}` | pink for shapes, blue for algebra |
 | `::: theorem Name` ... `:::` | the highlighted theorem box |
-| `::: demo name` ... `:::` | a figure from `assets/demos.js`, `assets/topology.js`, `assets/curvature.js`, `assets/network.js`, `assets/moduli.js`, `assets/infinity.js`, `assets/embed.js`, `assets/knots.js`, `assets/tableaux.js` or `assets/problems.js`, with its caption |
+| `::: demo name` ... `:::` | a figure from `assets/demos.js`, `assets/topology.js`, `assets/curvature.js`, `assets/network.js`, `assets/moduli.js`, `assets/infinity.js`, `assets/embed.js`, `assets/knots.js`, `assets/tableaux.js` or `assets/problems.js` (the snake game is in `assets/snaky.js`), with its caption |
 | `::: precise`, `::: quiz`, `::: recap` | formal statement, questions, summary |
 
 `extras.md` in each folder holds, for every lesson, why it matters and further theorems and lemmas. The build puts them into the lessons and into the list of theorems. `applications.md` is the page on uses. The open problems are in the last lesson of each course and carry a date, so please check them again from time to time.
 
-The thirty short courses are described in `lessons/problems/problems.mjs`: the question, what is claimed, what has been checked and the sources. When something changes, edit that file and its date `checked`. The last lesson of each short course tells the same story, so look at it too. Inside these lessons `[text](@4.1)` links to lesson 1 of course 4.
+The thirty-two short courses are described in `lessons/problems/problems.mjs`: the question, what is claimed, what has been checked and the sources. When something changes, edit that file and its date `checked`. The last lesson of each short course tells the same story, so look at it too. Inside these lessons `[text](@4.1)` links to lesson 1 of course 4.
+
+The strategy in `assets/snaky.js` comes from [openai/math](https://github.com/openai/math) and is used under the Apache License 2.0 (`assets/snaky-LICENSE.txt`).
 
 The fonts, Familjen Grotesk and Literata, are used under the SIL Open Font License.

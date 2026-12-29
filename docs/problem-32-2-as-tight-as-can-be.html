@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>As tight as can be | Mathify</title><meta name="description" content="Why the rule is needed, and why there is nothing to give away.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Followers of followers</h2></div>
+<ol><li value="1"><a href="problem-32-1-followers-of-followers.html" data-lesson="problem-32-1-followers-of-followers"><span class="n">1</span><span class="t">The second circle</span></a></li><li value="2"><a href="problem-32-2-as-tight-as-can-be.html" data-lesson="problem-32-2-as-tight-as-can-be" aria-current="page"><span class="n">2</span><span class="t">As tight as can be</span></a></li><li value="3"><a href="problem-32-3-the-last-in-the-ranking.html" data-lesson="problem-32-3-the-last-in-the-ranking"><span class="n">3</span><span class="t">The last in the ranking</span></a></li><li value="4"><a href="problem-32-4-a-message-spreads.html" data-lesson="problem-32-4-a-message-spreads"><span class="n">4</span><span class="t">A message spreads</span></a></li><li value="5"><a href="problem-32-5-a-short-proof.html" data-lesson="problem-32-5-a-short-proof"><span class="n">5</span><span class="t">A short proof</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All thirty-two problems</a></p></nav>
+<main id="main" data-slug="problem-32-2-as-tight-as-can-be"><p class="where"><a href="followers.html">Followers of followers</a>, lesson 2 of 5</p><h1>As tight as can be</h1>
+
+<p>Is the rule about not following back really needed? Imagine a group in which <em>everybody follows everybody</em>. Then the first circle contains all the others, and for the second nobody is left. So without the rule the statement is false.</p>
+<p>And is there somebody for whom it is trivial? Yes: whoever follows <span class="g">nobody</span>. Then both circles are empty, and 0 is at least 0. So a counterexample would need a network in which everybody follows at least one person.</p>
+<p>Now put people in a ring. Each follows the next few, clockwise.</p>
+<figure class="demo" data-demo="px-ringfollow"><figcaption>Change the number of people and how many each one follows.</figcaption></figure>
+<p>If each follows the next 3, then in two steps one gets 6 places further. The first circle has <span class="a">3</span> people, the second also <span class="a">3</span>. And this is true <span class="g">for everybody</span>, since all stand exactly alike.</p>
+<section class="theorem" id="no-room-to-spare"><h2>No room to spare</h2><p>There are <span class="g">networks</span> in which <span class="a">both circles are equally large</span> for <span class="g">every</span> person. So "at least as large" cannot be replaced by "larger".</p></section>
+<p>This is what makes the problem hard. An estimate that loses only a little is already not good enough. Such borderline cases are very different from each other, and a proof must fit all of them exactly.</p>
+<details><summary>How a mathematician would write it</summary><p>For <span class="m"><i>n</i> ≥ 2<i>k</i> + 1</span> take the vertices <span class="m">0, …, <i>n</i> − 1</span> on a circle with arrows from <span class="m"><i>i</i></span> to <span class="m"><i>i</i> + 1, …, <i>i</i> + <i>k</i></span>. Then <span class="m">|<i>N</i><sup>+</sup>| = <i>k</i></span> and <span class="m">|<i>N</i><sup>++</sup>| = <i>m</i><i>i</i><i>n</i>(<i>k</i>, <i>n</i> − 1 − <i>k</i>) = <i>k</i></span>. A vertex without outgoing arrows, a sink, always satisfies the conjecture.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="whoever-follows-nobody"><h3>Whoever follows nobody</h3><p>A <span class="g">person without arrows</span> always <span class="a">has the property</span>, with 0 and 0.</p><p class="use">So in the search for a counterexample one can start with networks in which everybody follows somebody.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Borderline cases show how good a statement is. Whoever knows them does not waste time on proofs that cannot work.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why must nobody follow back?</legend><button type="button" data-ok="1">If all follow each other, the second circle is empty</button><button type="button" data-ok="0">Because it is impolite</button>
+      <p class="why" role="status" hidden>Then the first circle already contains everybody.</p></fieldset>
+<fieldset class="q"><legend>What does the ring show?</legend><button type="button" data-ok="1">The two circles can be equally large for all</button><button type="button" data-ok="0">The conjecture is false</button>
+      <p class="why" role="status" hidden>A tie is allowed. The ring shows that one cannot ask for more.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Without the rule the statement would be false. In a ring both circles are equally large for everybody, so there is no room to spare.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-32-3-the-last-in-the-ranking.html" data-finish>Finish and go to “The last in the ranking”</a>
+<a href="problem-32-1-followers-of-followers.html">Back to “The second circle”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A wall of bricks | Mathify</title><meta name="description" content="How to block forever without thinking.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>The hunt for the snake</h2></div>
+<ol><li value="1"><a href="problem-31-1-a-game-with-animals.html" data-lesson="problem-31-1-a-game-with-animals"><span class="n">1</span><span class="t">A game with animals</span></a></li><li value="2"><a href="problem-31-2-a-wall-of-bricks.html" data-lesson="problem-31-2-a-wall-of-bricks" aria-current="page"><span class="n">2</span><span class="t">A wall of bricks</span></a></li><li value="3"><a href="problem-31-3-two-traps-at-once.html" data-lesson="problem-31-3-two-traps-at-once"><span class="n">3</span><span class="t">Two traps at once</span></a></li><li value="4"><a href="problem-31-4-a-proof-made-of-cards.html" data-lesson="problem-31-4-a-proof-made-of-cards"><span class="n">4</span><span class="t">A proof made of cards</span></a></li><li value="5"><a href="problem-31-5-play-against-the-proof.html" data-lesson="problem-31-5-play-against-the-proof"><span class="n">5</span><span class="t">Play against the proof</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All thirty-two problems</a></p></nav>
+<main id="main" data-slug="problem-31-2-a-wall-of-bricks"><p class="where"><a href="snaky.html">The hunt for the snake</a>, lesson 2 of 5</p><h1>A wall of bricks</h1>
+
+<p>How do you prove that somebody can <em>never</em> build a square, not even on an endless board after a million moves? With a trick that a child can learn.</p>
+<p>Cover the board in your mind with <span class="g">bricks</span> of two cells each, as in a wall. Whenever the builder takes one half of a brick, <span class="a">take the other half</span>. That is all.</p>
+<figure class="demo" data-demo="px-bricks"><figcaption>Try to build a square of 2 by 2 cells. Watch the bricks.</figcaption></figure>
+<p>Now look at any square of four cells. Wherever it lies, it contains <span class="g">a whole brick</span>. But the builder never gets both halves of a brick. So no square can ever be completed.</p>
+<section class="theorem" id="the-brick-trick"><h2>The brick trick</h2><p>If <span class="g">every possible position</span> of an animal contains <span class="a">a whole brick</span>, then the <span class="g">animal</span> is a loser.</p></section>
+<p>Different animals need different walls. With only <span class="a">five</span> patterns of bricks one can defeat all the losers that are known. And whoever contains a loser is a loser too: if you cannot build the square, you cannot build anything that contains a square.</p>
+<p>In this way almost everything was settled by 1979. All animals with seven or more cells lose. Only <span class="a">eleven</span> small ones are certain winners. And one single animal was left over, on which no wall worked.</p>
+<details><summary>How a mathematician would write it</summary><p>Such a strategy is called a pairing strategy. Harary counted twelve basic losers, that is, losers that contain no smaller loser. Harborth and Seemann showed in 1997 that no paving by dominoes defeats Snaky. Csernenszky, Martin and Pluhár later proved without a computer that no pairing of cells does.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="losers-inside-losers"><h3>Losers inside losers</h3><p>If an <span class="g">animal contains a loser</span>, then <span class="a">it is itself a loser</span>.</p><p class="use">So one only had to look at a few small animals, and all large ones were settled at once.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Pairing things off is one of the simplest ways of being safe: for every attack there is an answer laid out in advance.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Why does the brick trick work against the square?</legend><button type="button" data-ok="1">Every square contains a whole brick</button><button type="button" data-ok="0">The blocker is one move ahead</button>
+      <p class="why" role="status" hidden>Of each brick the builder gets only one half.</p></fieldset>
+<fieldset class="q"><legend>An animal contains the square of four cells. What follows?</legend><button type="button" data-ok="1">It is a loser</button><button type="button" data-ok="0">Nothing at all</button>
+      <p class="why" role="status" hidden>Whoever builds the large animal has also built the square, and that cannot be done.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>If you always answer in the same brick, you block every animal that contains a whole brick wherever it lies. This settled almost all animals.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-31-3-two-traps-at-once.html" data-finish>Finish and go to “Two traps at once”</a>
+<a href="problem-31-1-a-game-with-animals.html">Back to “A game with animals”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script><script src="assets/snaky.js" defer></script></body></html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A proof made of cards | Mathify</title><meta name="description" content="How a long plan is put together from small ones.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>The hunt for the snake</h2></div>
+<ol><li value="1"><a href="problem-31-1-a-game-with-animals.html" data-lesson="problem-31-1-a-game-with-animals"><span class="n">1</span><span class="t">A game with animals</span></a></li><li value="2"><a href="problem-31-2-a-wall-of-bricks.html" data-lesson="problem-31-2-a-wall-of-bricks"><span class="n">2</span><span class="t">A wall of bricks</span></a></li><li value="3"><a href="problem-31-3-two-traps-at-once.html" data-lesson="problem-31-3-two-traps-at-once"><span class="n">3</span><span class="t">Two traps at once</span></a></li><li value="4"><a href="problem-31-4-a-proof-made-of-cards.html" data-lesson="problem-31-4-a-proof-made-of-cards" aria-current="page"><span class="n">4</span><span class="t">A proof made of cards</span></a></li><li value="5"><a href="problem-31-5-play-against-the-proof.html" data-lesson="problem-31-5-play-against-the-proof"><span class="n">5</span><span class="t">Play against the proof</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All thirty-two problems</a></p></nav>
+<main id="main" data-slug="problem-31-4-a-proof-made-of-cards"><p class="where"><a href="snaky.html">The hunt for the snake</a>, lesson 4 of 5</p><h1>A proof made of cards</h1>
+
+<p>How do you write down a plan that works against <em>every</em> opponent? The number of possible games is unimaginably large. The trick is to remember only what matters.</p>
+<p>A <span class="g">card</span> says three things:</p>
+<ul><li>These <span class="g">stones</span> must be yours.</li><li>In this <span class="g">region</span> there must be no block.</li><li>Then you win within so many <span class="a">moves</span>.</li></ul>
+<p>What lies outside the region does not matter at all.</p>
+<figure class="demo" data-demo="px-cards"><figcaption>Go through the cards. Dots: your stones. Pale: must be free. Yellow: your next move.</figcaption></figure>
+<p>Now comes the step that carries everything. Take a cell, and look at several cards that you could use afterwards. Your opponent can place only <em>one</em> block. If there is no cell that lies in <span class="g">all</span> the regions at once, then <span class="a">at least one card stays untouched</span>. So you have a new card, with one move more.</p>
+<section class="theorem" id="how-cards-are-combined"><h2>How cards are combined</h2><p>Take <span class="g">a cell</span> and choose cards for afterwards. If <span class="g">the regions have no free cell in common</span>, then <span class="a">one block cannot spoil them all</span>. So this gives <span class="a">a new card that wins as well</span>.</p></section>
+<p>If the regions do have cells in common, you simply demand that those stones are already yours.</p>
+<p>In this way one climbs from easy cards to difficult ones. The goal is a card that demands <span class="a">no stones at all</span>: it works on the empty board. The paper from 2026 needs <span class="a">728</span> cards for this. The last one has a region of 251 cells and says: win within <span class="a">21</span> moves.</p>
+<details><summary>How a mathematician would write it</summary><p>A card is a triple <span class="m">(<i>A</i>, <i>T</i>, <i>h</i>)</span>. From cards <span class="m">(<i>A</i><sub><i>i</i></sub>, <i>T</i><sub><i>i</i></sub>, <i>h</i><sub><i>i</i></sub>)</span> and a cell <span class="m"><i>p</i></span> one gets <span class="m"><i>T</i></span> = <span class="m"><i>p</i></span> together with all <span class="m"><i>T</i><sub><i>i</i></sub></span>, <span class="m"><i>A</i></span> = all <span class="m"><i>A</i><sub><i>i</i></sub></span> and what all the <span class="m"><i>T</i><sub><i>i</i></sub></span> have in common, without <span class="m"><i>p</i></span>, and a height <span class="m"><i>h</i></span> one larger than the largest <span class="m"><i>h</i><sub><i>i</i></sub></span>. Similar proof trees were used by Nándor Sieben in 2008.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="a-block-changes-one-place"><h3>A block changes one place</h3><p><span class="g">Several plans</span> without a common free cell <span class="a">cannot be spoiled by a single block</span>.</p><p class="use">This one sentence, used hundreds of times, is the whole proof.</p></div></section><section class="matters"><h2>Why it matters</h2><p>To remember only what matters is the art of every long proof. Computers check chips and programs with such cards too.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does the card say about blocks outside its region?</legend><button type="button" data-ok="1">They do not matter</button><button type="button" data-ok="0">They make winning impossible</button>
+      <p class="why" role="status" hidden>That is why a card covers a huge number of positions at once.</p></fieldset>
+<fieldset class="q"><legend>What is special about the last card?</legend><button type="button" data-ok="1">It demands no stones, so it works from the start</button><button type="button" data-ok="0">It has the smallest region</button>
+      <p class="why" role="status" hidden>Its region with 251 cells is actually the largest.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>A card says which stones you need and which region must be free. Cards can be combined, and 728 of them lead to the empty board.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-31-5-play-against-the-proof.html" data-finish>Finish and go to “Play against the proof”</a>
+<a href="problem-31-3-two-traps-at-once.html">Back to “Two traps at once”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script><script src="assets/snaky.js" defer></script></body></html>

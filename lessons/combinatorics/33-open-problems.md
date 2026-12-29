@@ -20,15 +20,15 @@ The {a:Kronecker coefficients} are never negative, since they tell {g:how often 
 This list gives the state on **29 December 2026**. Look for news before you rely on it.
 
 - **A rule for the Kronecker coefficients.** Some experts suspect that there is none, and this too could perhaps be proved one day.
-- **Groups of groups.** Split 6 things into three pairs, or into two groups of three. Each choice gives a world on which shuffles act. In 1950 Herbert Foulkes suspected that the world with *many small* groups always contains everything that the world with *few large* groups contains. This is proved if the numbers are very different or if one of them is small.
+- **Groups of groups.** Split 6 things into three pairs, or into two groups of three. Each choice gives a world on which shuffles act. In 1950 Herbert Foulkes suspected that the world with *many small* groups always contains everything that the world with *few large* groups contains. This was known if the numbers are very different or if one of them is at most 5. In September 2026 OpenAI announced a proof for 6 as well. The general question is open.
 - **A rule for flags.** Lesson 21 counted lines. If you ask about points on lines on planes at once, the answers are again never negative, and there is no general rule. For some cases there is one, and new ones were added in 2026.
 - **Trees and colours.** Does Stanley’s function tell all trees apart (lesson 32)?
 - **Tables and stacks.** Is there a simple pairing (lesson 30)?
-- **Crumpled rooms.** Do the polynomials of Kazhdan and Lusztig (lesson 28) depend only on the pattern of who is above whom? In January 2026 this was proved for one of the coefficients. In September 2026 OpenAI announced a proof of the whole statement. We have found no independent confirmation.
+- **Crumpled rooms.** Do the polynomials of Kazhdan and Lusztig (lesson 28) depend only on the pattern of who is above whom? In January 2026 this was proved for one of the coefficients. In September 2026 OpenAI announced a proof of the whole statement. It has been checked by computer in Lean, but we have found no review by outside experts.
 
 ## What fell recently
 
-- **The Stanley–Stembridge conjecture** (2024, lesson 32).
+- **The Stanley–Stembridge conjecture** (2024, lesson 32). For its stronger version with a letter $q$ OpenAI announced a proof in September 2026.
 - **Saxl’s conjecture.** Look at the staircase 3 + 2 + 1 in the demo: multiplied by itself, it contains *every* shape. Jan Saxl suspected in 2012 that this is so for every staircase. In September 2026 OpenAI announced a proof written by an AI model. In December 2026 an easier version for human readers appeared.
 - **A symmetry with two dials.** There is a version of the Catalan numbers with two letters, $q$ and $t$. One may swap them, which was known for a long time from algebra. In December 2026 a paper gave a pairing that shows it. It has not been reviewed yet, as far as we know.
 

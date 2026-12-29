@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The second circle | Mathify</title><meta name="description" content="Whom do those follow whom you follow?">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Followers of followers</h2></div>
+<ol><li value="1"><a href="problem-32-1-followers-of-followers.html" data-lesson="problem-32-1-followers-of-followers" aria-current="page"><span class="n">1</span><span class="t">The second circle</span></a></li><li value="2"><a href="problem-32-2-as-tight-as-can-be.html" data-lesson="problem-32-2-as-tight-as-can-be"><span class="n">2</span><span class="t">As tight as can be</span></a></li><li value="3"><a href="problem-32-3-the-last-in-the-ranking.html" data-lesson="problem-32-3-the-last-in-the-ranking"><span class="n">3</span><span class="t">The last in the ranking</span></a></li><li value="4"><a href="problem-32-4-a-message-spreads.html" data-lesson="problem-32-4-a-message-spreads"><span class="n">4</span><span class="t">A message spreads</span></a></li><li value="5"><a href="problem-32-5-a-short-proof.html" data-lesson="problem-32-5-a-short-proof"><span class="n">5</span><span class="t">A short proof</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All thirty-two problems</a></p></nav>
+<main id="main" data-slug="problem-32-1-followers-of-followers"><p class="where"><a href="followers.html">Followers of followers</a>, lesson 1 of 5</p><h1>The second circle</h1>
+
+<p>In a network people <span class="g">follow</span> each other. Draw an arrow from you to everybody you follow. This is your <span class="g">first circle</span>. Those people follow others in turn. Whoever you reach in exactly two steps, but not in one, belongs to your <span class="g">second circle</span>.</p>
+<p>Which circle is larger? One would think the second, since everybody in the first circle brings new people along. But they may all follow <em>the same</em> people.</p>
+<p>There is one rule in this course: <span class="g">nobody follows back</span>. If you follow Anna, then Anna does not follow you.</p>
+<figure class="demo" data-demo="px-follow"><figcaption>Tap people one after the other. Who has a second circle at least as large as the first?</figcaption></figure>
+<p>You will always find somebody. In the 1990s the mathematician Paul Seymour suspected that this is no accident.</p>
+<section class="theorem" id="seymour-s-conjecture"><h2>Seymour's conjecture</h2><p>In <span class="g">every network without following back</span> there is at least one person whose <span class="a">second circle is at least as large as the first</span>.</p></section>
+<p>It sounds like a puzzle for a rainy afternoon. But for about thirty years nobody could prove it or find a counterexample.</p>
+<details><summary>How a mathematician would write it</summary><p>An oriented graph is a directed graph without loops and without pairs of opposite arrows. Let <span class="m"><i>N</i><sup>+</sup>(<i>v</i>)</span> be the set of vertices at distance exactly 1 from <span class="m"><i>v</i></span> and <span class="m"><i>N</i><sup>++</sup>(<i>v</i>)</span> the set at distance exactly 2. The conjecture says that some <span class="m"><i>v</i></span> has <span class="m">|<i>N</i><sup>++</sup>(<i>v</i>)| ≥ |<i>N</i><sup>+</sup>(<i>v</i>)|</span>. Dean and Latka recorded it in 1995.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="friends-have-more-friends-feld-1991"><h3>Friends have more friends (Feld, 1991)</h3><p>In a <span class="g">network of friendships</span> your friends have <span class="a">on average more friends</span> than people have in general.</p><p class="use">Popular people are counted often, since they are the friends of many. So do not be sad if it seems so to you.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Search engines and social networks work with such circles when they suggest whom you might know.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>Anna follows Ben and Clara. Both follow only Dora. How large are Anna's circles?</legend><button type="button" data-ok="1">First 2, second 1</button><button type="button" data-ok="0">First 2, second 2</button>
+      <p class="why" role="status" hidden>Dora counts only once, although two ways lead to her.</p></fieldset>
+<fieldset class="q"><legend>Does the conjecture hold for everybody in the network?</legend><button type="button" data-ok="0">Yes, for each person</button><button type="button" data-ok="1">No, only for at least one</button>
+      <p class="why" role="status" hidden>Many people can have a small second circle. But not all of them.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>The first circle are those you follow, the second those you reach in exactly two steps. Is there always somebody whose second circle is at least as large?</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-32-2-as-tight-as-can-be.html" data-finish>Finish and go to “As tight as can be”</a>
+</nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

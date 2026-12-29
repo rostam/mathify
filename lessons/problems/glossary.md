@@ -1,9 +1,12 @@
 ---
 title: Glossary
-blurb: The special words of all thirty courses, each in a sentence or two.
+blurb: The special words of all thirty-two courses, each in a sentence or two.
 ---
 3-SAT
 The puzzle with switches and wishes of three parts each (lesson 4.1).
+
+Animal
+A shape made of cells that one player tries to build. The technical word is polyomino (lesson 31.1).
 
 Approximation
 A result that is guaranteed to be close to the best one (lesson 5.3).
@@ -16,6 +19,9 @@ A number that says how quickly the number of touched boxes grows when the boxes 
 
 BPL
 The tasks that a computer with tiny memory can solve quickly with dice, with a small risk of error (lesson 29.3).
+
+Card
+A piece of a plan: these stones are mine, this region is free, so I win within so many moves (lesson 31.4).
 
 Chromatic number
 The smallest number of colours that is enough (lesson 1.1).
@@ -119,6 +125,9 @@ A puzzle of this kind into which all others can be translated (lesson 4.3).
 P
 The puzzles that can be solved quickly (lesson 4.3).
 
+Pairing strategy
+A plan for blocking: whenever the opponent takes one half of a pair, take the other (lesson 31.2).
+
 Percolation
 The study of when chance connections form a way from one end to the other (lesson 27.1).
 
@@ -149,11 +158,17 @@ The number of guests from which on a group of friends or of strangers of the wan
 Rank
 The number of independent starting points on an elliptic curve (lesson 8.3).
 
+Second circle
+The people you reach in exactly two steps along the arrows, but not in one (lesson 32.1).
+
 Simplex method
 A walk from corner to better corner that ends at the best plan (lesson 19.2).
 
 Simply connected
 Without holes (lesson 20.4).
+
+Snaky
+An animal with six cells, four in a row and two shifted to the side (lesson 31.3).
 
 Sunflower
 Several sets of which any two share exactly the same elements (lesson 11.1).
@@ -163,6 +178,9 @@ A cube of numbers, or an even higher arrangement, just as a table is a square of
 
 Tiling
 A covering with copies of a tile, without gaps and without overlaps (lesson 17.1).
+
+Tournament
+A network in which there is exactly one arrow between any two people (lesson 32.3).
 
 Undecidable
 A question type for which no method can always give the right answer (lesson 9.2).

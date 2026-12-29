@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A short proof | Mathify</title><meta name="description" content="What was announced in 2026, and how people made it short.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Followers of followers</h2></div>
+<ol><li value="1"><a href="problem-32-1-followers-of-followers.html" data-lesson="problem-32-1-followers-of-followers"><span class="n">1</span><span class="t">The second circle</span></a></li><li value="2"><a href="problem-32-2-as-tight-as-can-be.html" data-lesson="problem-32-2-as-tight-as-can-be"><span class="n">2</span><span class="t">As tight as can be</span></a></li><li value="3"><a href="problem-32-3-the-last-in-the-ranking.html" data-lesson="problem-32-3-the-last-in-the-ranking"><span class="n">3</span><span class="t">The last in the ranking</span></a></li><li value="4"><a href="problem-32-4-a-message-spreads.html" data-lesson="problem-32-4-a-message-spreads"><span class="n">4</span><span class="t">A message spreads</span></a></li><li value="5"><a href="problem-32-5-a-short-proof.html" data-lesson="problem-32-5-a-short-proof" aria-current="page"><span class="n">5</span><span class="t">A short proof</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All thirty-two problems</a></p></nav>
+<main id="main" data-slug="problem-32-5-a-short-proof"><p class="where"><a href="followers.html">Followers of followers</a>, lesson 5 of 5</p><h1>A short proof</h1>
+
+<p>In OpenAI's collection, published in October 2026, there is a proof of Seymour's conjecture. A computer has checked it, but its second half is hard to read. Then something happened that one would wish for with every one of these papers.</p>
+<section class="theorem" id="seymour-s-second-neighbourhood-conjecture-announced-in-2026"><h2>Seymour's second neighbourhood conjecture (announced in 2026)</h2><p>In <span class="g">every network without following back</span> somebody has a <span class="a">second circle at least as large as the first</span>.</p></section>
+<p>On 24 November 2026 Romain Bourneuf, Pierre Charbit, Samuel Coulomb and Stéphan Thomassé published a proof of <span class="a">four pages</span>. Thomassé is the one with the ranking from lesson 3. They keep the first half, about groups, and replace the second.</p>
+<h2>The idea</h2>
+<p>Start with <span class="g">one group for each person</span> at the same time, not with a single group. The groups grow, but they <span class="a">keep each other in check</span>: if Ben is in Anna's group, then Anna must not be in Ben's. So it is again a network without following back.</p>
+<p>Before each step the groups first <span class="a">shrink</span> a little, so that this rule still holds after growing. Now take the state in which the groups together bring as few new people as possible. The four show: shrinking does not raise this number, and growing lowers it. So one could get <em>below</em> the smallest possible number. That is a contradiction, and there is no counterexample.</p>
+<p>The authors say openly how they worked. They discussed the problem with several AI models. They suggested starting from tournaments, and Claude, the AI model that also helped to write this course, then found the argument. They take full responsibility for the proof.</p>
+<h2>Has it been checked?</h2>
+<p>The theorem has been checked by computer in Lean. And with the short proof, experts have understood the statement and proved it in another way. We found no publication in a journal by 29 December 2026.</p>
+<h2>What follows, and what does not</h2>
+<p>Suppose everybody follows at least <span class="a">a third</span> of all people <em>and</em> is followed by at least a third. Then there are always three people who follow each other in a circle.</p>
+<figure class="demo" data-demo="px-threecycle"><figcaption>Look for a round trip of three. When does it stop working?</figcaption></figure>
+<p>Is it enough if everybody <em>follows</em> a third, without the second condition? Louis Caccetta and Roland Häggkvist suspected this in 1978. As far as we could find, this question is <span class="a">still open</span>.</p>
+<details><summary>How a mathematician would write it</summary><p>With <span class="m"><i>b</i></span> as in lesson 4 the authors minimise <span class="m">Φ(<i>H</i>) = ∑<i>b</i>(<i>H</i><sub><i>v</i></sub>)</span> over all oriented supergraphs <span class="m"><i>H</i></span> of <span class="m"><i>G</i></span>. For the residual <span class="m"><i>R</i></span>, the largest graph with <span class="m"><i>G</i><i>R</i> ⊆ <i>H</i></span>, they show <span class="m">Φ(<i>R</i>) ≤ Φ(<i>H</i>)</span> and <span class="m">Φ(<i>R</i><sup>+</sup>) &lt; Φ(<i>R</i>)</span>. The base case is that <span class="m"><i>H</i></span> is a tournament. The induction uses Hall's theorem and submodularity.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="triangles-in-dense-networks"><h3>Triangles in dense networks</h3><p>If <span class="g">everybody follows a third of all and is followed by a third</span>, there are <span class="a">three in a circle</span>.</p><p class="use">It follows from Seymour's conjecture in a few lines. For each person one of the circles would otherwise become too large.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Here one sees how people and machines can work together: a machine finds something, people understand it, shorten it and put it in its place.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What did the four mathematicians do?</legend><button type="button" data-ok="1">They replaced the hard half of the proof with a short argument</button><button type="button" data-ok="0">They found a mistake in the conjecture</button>
+      <p class="why" role="status" hidden>They kept the first half of OpenAI's proof.</p></fieldset>
+<fieldset class="q"><legend>What is still open?</legend><button type="button" data-ok="1">Whether it is enough for a round trip of three that everybody follows a third</button><button type="button" data-ok="0">Whether somebody has a large second circle</button>
+      <p class="why" role="status" hidden>This is the conjecture of Caccetta and Häggkvist from 1978.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>Seymour's conjecture is proved according to a paper from 2026. Four mathematicians have found a short proof that people can read.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="followers.html" data-finish>Finish the course</a>
+<a href="problem-32-4-a-message-spreads.html">Back to “A message spreads”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>

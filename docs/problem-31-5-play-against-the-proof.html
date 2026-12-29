@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Play against the proof | Mathify</title><meta name="description" content="What was announced in 2026. And you may try to refute it.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>The hunt for the snake</h2></div>
+<ol><li value="1"><a href="problem-31-1-a-game-with-animals.html" data-lesson="problem-31-1-a-game-with-animals"><span class="n">1</span><span class="t">A game with animals</span></a></li><li value="2"><a href="problem-31-2-a-wall-of-bricks.html" data-lesson="problem-31-2-a-wall-of-bricks"><span class="n">2</span><span class="t">A wall of bricks</span></a></li><li value="3"><a href="problem-31-3-two-traps-at-once.html" data-lesson="problem-31-3-two-traps-at-once"><span class="n">3</span><span class="t">Two traps at once</span></a></li><li value="4"><a href="problem-31-4-a-proof-made-of-cards.html" data-lesson="problem-31-4-a-proof-made-of-cards"><span class="n">4</span><span class="t">A proof made of cards</span></a></li><li value="5"><a href="problem-31-5-play-against-the-proof.html" data-lesson="problem-31-5-play-against-the-proof" aria-current="page"><span class="n">5</span><span class="t">Play against the proof</span></a></li></ol></section>
+<p class="back"><a href="great-problems.html#lessons">All thirty-two problems</a></p></nav>
+<main id="main" data-slug="problem-31-5-play-against-the-proof"><p class="where"><a href="snaky.html">The hunt for the snake</a>, lesson 5 of 5</p><h1>Play against the proof</h1>
+
+<p>In September 2026 OpenAI dated a paper that gives the answer: <span class="g">Snaky wins</span>. It was published in October. This is one of the few proofs in this collection against which you can <em>play</em>. The computer follows the 728 cards from the paper. If you manage to block for 21 moves, the proof is wrong.</p>
+<figure class="demo" data-demo="px-snaky"><figcaption>You are the blocker. Tap a cell after each move of the computer.</figcaption></figure>
+
+<section class="theorem" id="snaky-is-a-winner-announced-in-2026"><h2>Snaky is a winner (announced in 2026)</h2><p>On <span class="g">a large empty board</span> the builder can always complete <span class="g">Snaky</span>, in <span class="a">at most 21 moves</span>, whatever the opponent does.</p></section>
+<p>So Harary's list is complete. There are exactly <span class="a">twelve</span> winners among all animals, and Snaky is the largest of them.</p>
+<h2>Has it been checked?</h2>
+<p>Yes, and in several ways. The statement has been checked by computer in Lean. Others have worked through the list of cards with programs of their own. When this lesson was made, we did so too: the cards fit together, and in 8,000 test games the strategy won every time within 21 moves. We found no article in a journal.</p>
+<h2>What came after</h2>
+<p>Within weeks others made the plan better, partly with AI models:</p>
+<ul><li>Nándor Sieben, who had worked on the snake for more than twenty years, found a shorter plan. A plan with <span class="a">18</span> moves on a board of 17 by 17 has been checked in Lean.</li><li>Trevor Morris published a plan for a board of <span class="a">15 by 15</span>. That is the size Harary had guessed.</li><li>According to Morris the blocker wins on 9 by 9.</li></ul>
+<h2>What is still open</h2>
+<ul><li>What is the smallest board on which the snake wins? Something from <span class="a">10</span> to <span class="a">15</span>.</li><li>How many moves are really needed? Harary guessed about 13.</li><li>What if both players want to build the snake? This game is still a riddle.</li><li>Is there a proof that a human can understand without a list?</li></ul><section class="also"><h2>Also worth knowing</h2><div class="fact" id="the-size-of-the-board-morris-2026"><h3>The size of the board (Morris, 2026)</h3><p><span class="g">Snaky</span> wins on <span class="a">15 by 15</span> cells and loses on <span class="a">9 by 9</span>.</p><p class="use">Both were checked by computer, though not in a journal. Only the sizes 10 to 14 are missing.</p></div></section><section class="matters"><h2>Why it matters</h2><p>It is a proof that everybody can test, without understanding any formula. One seldom finds that in mathematics.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What does the paper claim?</legend><button type="button" data-ok="1">The builder can always complete the snake</button><button type="button" data-ok="0">Nobody can ever build the snake</button>
+      <p class="why" role="status" hidden>At most 21 moves are needed on a large enough board.</p></fieldset>
+<fieldset class="q"><legend>How could you refute the proof by playing?</legend><button type="button" data-ok="1">By blocking for 21 moves</button><button type="button" data-ok="0">By building the snake yourself</button>
+      <p class="why" role="status" hidden>It will hardly work. A computer has checked all the cards.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>According to a paper from 2026 Snaky wins in at most 21 moves. The proof is a list of cards, and it has been checked by computer several times.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="snaky.html" data-finish>Finish the course</a>
+<a href="problem-31-4-a-proof-made-of-cards.html">Back to “A proof made of cards”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script><script src="assets/snaky.js" defer></script></body></html>

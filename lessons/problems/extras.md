@@ -619,3 +619,43 @@ Packings of balls in 24 dimensions are no mere game: they are codes that correct
 @ 150
 Why is there order in the world? For the plane there is now a proof that simple repulsion leads to a perfect pattern.
 + Poisson's formula | For {g:every grid} the sum over its points equals {a:a sum over the points of its mirror grid}. | This formula connects the helper function with its waves. It is the engine of all proofs in this course.
+
+@ 151
+Games with clear rules are a testing ground for planning ahead. The same methods later help with schedules and with checking programs.
++ The second player cannot win | If both players build {g:the same animal} and whoever finishes first wins, then the {g:second player} can {a:never have a winning plan}. | Otherwise the first player could make any move and then use that plan. An extra stone never does harm.
+
+@ 152
+Pairing things off is one of the simplest ways of being safe: for every attack there is an answer laid out in advance.
++ Losers inside losers | If an {g:animal contains a loser}, then {a:it is itself a loser}. | So one only had to look at a few small animals, and all large ones were settled at once.
+
+@ 153
+Computer programs for chess and Go also look for double threats. Here one can see in a small space why they decide the game.
++ Every animal wins somewhere (Sieben, 2004) | On a board with {a:enough dimensions} the builder can complete {g:every animal}. | With more dimensions there are more directions for traps. For Snaky 41 dimensions were enough at first, and later three.
+
+@ 154
+To remember only what matters is the art of every long proof. Computers check chips and programs with such cards too.
++ A block changes one place | {g:Several plans} without a common free cell {a:cannot be spoiled by a single block}. | This one sentence, used hundreds of times, is the whole proof.
+
+@ 155
+It is a proof that everybody can test, without understanding any formula. One seldom finds that in mathematics.
++ The size of the board (Morris, 2026) | {g:Snaky} wins on {a:15 by 15} cells and loses on {a:9 by 9}. | Both were checked by computer, though not in a journal. Only the sizes 10 to 14 are missing.
+
+@ 156
+Search engines and social networks work with such circles when they suggest whom you might know.
++ Friends have more friends (Feld, 1991) | In a {g:network of friendships} your friends have {a:on average more friends} than people have in general. | Popular people are counted often, since they are the friends of many. So do not be sad if it seems so to you.
+
+@ 157
+Borderline cases show how good a statement is. Whoever knows them does not waste time on proofs that cannot work.
++ Whoever follows nobody | A {g:person without arrows} always {a:has the property}, with 0 and 0. | So in the search for a counterexample one can start with networks in which everybody follows somebody.
+
+@ 158
+Rankings from single comparisons are needed in sport, in elections and in search engines. The question with the fewest contradictions is hard in general.
++ There is always a king (Landau, 1953) | In {g:every tournament} there is a player who reaches {a:everybody in at most two steps}. | The player with the most wins is one. Landau found this when he studied the pecking order of hens.
+
+@ 159
+From one to many: this change of view helps with rumours, with epidemics and with networks that must not fail.
++ Hall's Theorem (1935) | {g:Everybody in a group} can get {a:a partner of their own} exactly if {a:every subgroup knows at least as many} candidates as it has members. | It is a tool in the short proof of the next lesson.
+
+@ 160
+Here one sees how people and machines can work together: a machine finds something, people understand it, shorten it and put it in its place.
++ Triangles in dense networks | If {g:everybody follows a third of all and is followed by a third}, there are {a:three in a circle}. | It follows from Seymour's conjecture in a few lines. For each person one of the circles would otherwise become too large.

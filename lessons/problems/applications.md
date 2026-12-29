@@ -1,5 +1,5 @@
 ---
-title: What these thirty problems are good for
+title: What these thirty-two problems are good for
 blurb: Honest answers, from passwords to space and time, with the course behind each use.
 ---
 None of these proofs will change your day tomorrow. Some of the *questions*, however, are closer to everyday life than you might think. This page says plainly what is used today and what is not.
@@ -55,4 +55,6 @@ Tap the dots to change their team, or let the computer improve step by step.
 - [Percolation](@27.2) describes water in rock, forest fires, and how a disease or a rumour spreads. The sudden change at the threshold is the important part.
 - [Points that repel](@30.2) form triangles in nature too, for example electrons in thin layers and vortices in superconductors.
 - [The densest packing in dimension 24](@30.4) belongs to a family of codes that correct errors. A relative of it sent pictures from the Voyager probes to Earth.
+- [Cards that say only what matters](@31.4) are used in a similar form to prove that computer chips and programs have no faults.
+- [Circles of followers](@32.1) are studied in social networks, for example to suggest contacts or to follow the path of a rumour.
 - [Counting distances](@24.3) gave rise to tools that today help with sums, products and data in the plane.

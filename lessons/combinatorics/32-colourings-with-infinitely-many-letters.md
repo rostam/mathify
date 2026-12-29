@@ -26,7 +26,7 @@ Stanley and John Stembridge had asked this in 1993, in an even broader form. Mat
 So in the end the answer was found with the favourite toy: numbers in boxes.
 
 ::: precise
-$X_G = ∑ x_{κ(1)}…x_{κ(n)}$ over proper colourings $κ$. For the claw, $X = e_{211} - 2e_{22} + 5e_{31} + 4e_4$. The conjecture concerns incomparability graphs of $(3 + 1)$-free posets. By Guay-Paquet (2013) it reduces to unit interval graphs. The stronger version of Shareshian and Wachs, with a variable $q$, was still open at the end of 2026 as far as we could find.
+$X_G = ∑ x_{κ(1)}…x_{κ(n)}$ over proper colourings $κ$. For the claw, $X = e_{211} - 2e_{22} + 5e_{31} + 4e_4$. The conjecture concerns incomparability graphs of $(3 + 1)$-free posets. By Guay-Paquet (2013) it reduces to unit interval graphs. Shareshian and Wachs conjectured a stronger version with a variable $q$. OpenAI announced a proof of it in September 2026, with a computer check in Lean. We have found no review by outside experts.
 :::
 
 ::: quiz

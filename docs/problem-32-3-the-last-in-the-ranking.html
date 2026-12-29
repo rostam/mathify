@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The last in the ranking | Mathify</title><meta name="description" content="When everybody has played everybody.">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="lesson"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site"><a href="great-problems.html">Great problems</a><a href="problem-theorems.html">Theorems</a><a href="problem-applications.html">Uses</a><a href="problem-status.html">What is checked</a><a href="problem-glossary.html">Glossary</a></nav></header>
+<div class="wrap"><nav class="side" aria-label="Lessons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="part"><div><h2>Followers of followers</h2></div>
+<ol><li value="1"><a href="problem-32-1-followers-of-followers.html" data-lesson="problem-32-1-followers-of-followers"><span class="n">1</span><span class="t">The second circle</span></a></li><li value="2"><a href="problem-32-2-as-tight-as-can-be.html" data-lesson="problem-32-2-as-tight-as-can-be"><span class="n">2</span><span class="t">As tight as can be</span></a></li><li value="3"><a href="problem-32-3-the-last-in-the-ranking.html" data-lesson="problem-32-3-the-last-in-the-ranking" aria-current="page"><span class="n">3</span><span class="t">The last in the ranking</span></a></li><li value="4"><a href="problem-32-4-a-message-spreads.html" data-lesson="problem-32-4-a-message-spreads"><span class="n">4</span><span class="t">A message spreads</span></a></li><li value="5"><a href="problem-32-5-a-short-proof.html" data-lesson="problem-32-5-a-short-proof"><span class="n">5</span><span class="t">A short proof</span></a></li></ol></section><p class="back"><a href="great-problems.html#lessons">All thirty-two problems</a></p></nav>
+<main id="main" data-slug="problem-32-3-the-last-in-the-ranking"><p class="where"><a href="followers.html">Followers of followers</a>, lesson 3 of 5</p><h1>The last in the ranking</h1>
+
+<p>One case was solved early: the <span class="g">tournament</span>. Everybody plays everybody once, and there is no draw. Draw an arrow from the winner to the loser. Now there is an arrow between any two people.</p>
+<p>David Fisher proved the conjecture for tournaments in 1996 with a calculation of chances. In 2000 Frédéric Havet and Stéphan Thomassé found a wonderfully simple way. It uses <span class="g">a ranking</span>.</p>
+<p>Put the players in a row so that as few arrows as possible point <span class="a">against the order</span>, that is, from someone further back to someone further forward.</p>
+<figure class="demo" data-demo="px-ranking"><figcaption>Look at the last player in the best order. Then try another order.</figcaption></figure>
+
+<section class="theorem" id="the-last-one-has-the-property-havet-and-thomasse-2000"><h2>The last one has the property (Havet and Thomassé, 2000)</h2><p>Put a <span class="g">tournament</span> in an <span class="a">order with as few arrows against it as possible</span>. Then the <span class="g">last player</span> has a <span class="a">second circle at least as large as the first</span>.</p></section>
+<p>Why just the last one? Whoever stands last in a best order has not simply been put there. If the last player had beaten more than half of those in a stretch just before the end, one could move them forward and get a better order. So the wins of the last player are <span class="a">spread thinly</span>, and for each beaten player there is another who can be reached through someone.</p>
+<p>But in a general network <em>many arrows are missing</em>. Two people may have nothing to do with each other. Then the argument has holes, and nobody could fill them for a quarter of a century.</p>
+<details><summary>How a mathematician would write it</summary><p>A median order maximises the number of forward arcs. Its last vertex is called a feed vertex. The proof is by induction with the local property that in each interval the last vertex has at least as many in-neighbours as out-neighbours. Fisher proved Dean's conjecture, as the tournament case is known, with a losing density from Farkas' lemma.</p></details>
+<section class="also"><h2>Also worth knowing</h2><div class="fact" id="there-is-always-a-king-landau-1953"><h3>There is always a king (Landau, 1953)</h3><p>In <span class="g">every tournament</span> there is a player who reaches <span class="a">everybody in at most two steps</span>.</p><p class="use">The player with the most wins is one. Landau found this when he studied the pecking order of hens.</p></div></section><section class="matters"><h2>Why it matters</h2><p>Rankings from single comparisons are needed in sport, in elections and in search engines. The question with the fewest contradictions is hard in general.</p></section>
+<section class="quiz"><h2>Check yourself</h2><fieldset class="q"><legend>What is special about a tournament?</legend><button type="button" data-ok="1">There is an arrow between any two people</button><button type="button" data-ok="0">There is always a clear best player</button>
+      <p class="why" role="status" hidden>There can be round trips in it: A beats B, B beats C and C beats A.</p></fieldset>
+<fieldset class="q"><legend>Who has the property in a best order?</legend><button type="button" data-ok="1">The last one</button><button type="button" data-ok="0">The first one</button>
+      <p class="why" role="status" hidden>The first one often beat many, and then there is little left for the second circle.</p></fieldset></section>
+
+<section class="recap"><h2>Take away</h2><p>In a tournament you find the right person by making a ranking with as few arrows against it as possible. The last in the ranking has the property.</p></section>
+
+<nav class="step" aria-label="Next and previous"><a class="go" href="problem-32-4-a-message-spreads.html" data-finish>Finish and go to “A message spreads”</a>
+<a href="problem-32-2-as-tight-as-can-be.html">Back to “As tight as can be”</a></nav></main></div>
+<script src="assets/site.js" defer></script><script src="assets/demos.js" defer></script><script src="assets/topology.js" defer></script><script src="assets/plot.js" defer></script><script src="assets/problems.js" defer></script></body></html>
