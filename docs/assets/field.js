@@ -3,7 +3,7 @@
   const el = document.querySelector('[data-field]'); if (!el) return;
   const cv = el.querySelector('canvas'), c = cv.getContext('2d'), dots = [...el.querySelectorAll('button')], still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   let W = 0, H = 0, P, moved = false, held = null, flow = 0, vis = false, raf = 0, last = 0;
-  const place = () => { if (!moved) P = W < 800 ? [[.24, .73], [.74, .82]] : W < 1250 ? [[.74, .24], [.86, .64]] : [[.58, .34], [.83, .66]]; dots.forEach((d, i) => { d.style.left = P[i][0] * W + 'px'; d.style.top = P[i][1] * H + 'px'; }); };
+  const place = () => { if (!moved) P = W < 800 ? [[.22, .78], [.76, .8]] : W < 1250 ? [[.74, .24], [.86, .64]] : [[.58, .34], [.83, .66]]; dots.forEach((d, i) => { d.style.left = P[i][0] * W + 'px'; d.style.top = P[i][1] * H + 'px'; }); };
   const circle = (x, y, r) => { if (r > 4e4 || !(r > .5)) return; c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke(); };
   function draw() {
     if (!W) return; const d = Math.min(devicePixelRatio || 1, 2); c.setTransform(d, 0, 0, d, 0, 0); c.clearRect(0, 0, W, H);
