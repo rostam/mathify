@@ -12,6 +12,16 @@
     const all = a.dataset.resume.split(' '), i = all.findIndex(s => !done.includes(s));
     if (i > 0) { a.href = all[i] + '.html'; a.textContent = 'Continue with lesson ' + (i + 1); }
   }
+  // front page: how far you are in each course, and a way straight back to the last one
+  for (const p of document.querySelectorAll('[data-progress]')) {
+    const all = p.dataset.progress.split(' '), n = all.filter(s => done.includes(s)).length;
+    if (n) { p.textContent = n === all.length ? `All ${n} lessons finished` : `${n} of ${all.length} lessons finished`; p.insertAdjacentHTML('beforeend', `<span class="bar"><span style="width:${100 * n / all.length}%"></span></span>`); }
+  }
+  const back = document.querySelector('[data-last]');
+  if (back) for (const s of [...done].reverse()) {
+    const a = [...document.querySelectorAll('[data-resume]')].find(a => a.dataset.resume.split(' ').includes(s)), next = a?.dataset.resume.split(' ').find(s => !done.includes(s));
+    if (next) { back.href = next + '.html'; back.textContent = 'Continue with ' + a.closest('.tile').querySelector('h3').textContent.replace(/^(The|Al|Co|Di|To|Kn)/, m => m.toLowerCase()); break; }
+  }
   document.querySelector('[data-finish]')?.addEventListener('click', () => {
     const s = document.querySelector('main').dataset.slug;
     if (!done.includes(s)) { done.push(s); save(); }

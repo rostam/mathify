@@ -124,6 +124,20 @@ const COURSES = [
       ['Order and shape', 'Teams, solids, free choice and rooms of mirrors.', 'Here counting meets geometry. The most celebrated proofs of recent years found the laws of a space where there is no space.'],
       ['The living frontier', 'Cubes, ice, clusters, colours and open questions.', 'The last part leads to today’s research, to a conjecture that fell in 2024, and to numbers of which nobody knows what they count.'],
     ] },
+  { id: 'complex', prefix: 'complex-', home: 'complex-analysis.html', gloss: 'complex-glossary.html', open: 'complex-33-open-problems.html', name: 'Complex analysis',
+    desc: 'A free course on complex analysis, from a number that means a quarter turn to residues, wings, the zeta function and the open questions of today, without any background.',
+    head: 'One small rule, endless consequences', lead: 'Learn complex analysis in N short lessons, from a number that means a quarter turn to wings, fractals and the secret of the primes. No background needed.',
+    pitch: 'Give numbers a second direction, and hard questions become easy. Paint functions, walk around their gaps, and find out why a tiny piece already knows the whole.',
+    art: 'data-gamma', cap: 'The landscape of the gamma function, which continues the factorials to the whole plane. [Lesson 28](complex-28-the-factorial-of-a-half.html) explains the chimneys. Drag to turn it.',
+    key: '**{g:Pink is always a shape}**: a path, a region, a surface. **{a:Blue is always a number}** or a formula. Only in the paintings of functions do all colours take part, and lesson 6 gives you the key to them.',
+    parts: [
+      ['Numbers that turn', 'A page of numbers, the most famous formula and a point at infinity.', 'Multiplying becomes turning. This one picture replaces a whole collection of rules, and it is why engineers love these numbers.'],
+      ['Functions as pictures', 'Paintings, bent grids and a car park without end.', 'You learn to see functions with four dimensions. And you meet the one small demand from which everything else follows.'],
+      ['Walking and adding up', 'Paths, loops and the number that appears every time.', 'Cauchy’s theorem carries the whole field. After it you know that the edge of a region already contains everything inside.'],
+      ['What follows from it', 'No summits, no surprises, and poles that give themselves away.', 'Here the harvest comes in: every polynomial has a zero, and sums that looked hopeless can be done in three lines.'],
+      ['Shapes', 'Heat, wings, Riemann’s disc and touching circles.', 'Holomorphic functions bend shapes without changing an angle. With them one can calculate with heat, voltage and air.'],
+      ['Great functions and open questions', 'Factorials, primes, wallpaper, fractals and what nobody knows.', 'Some functions are so rich that people have studied them for centuries. The last part leads up to what was proved in 2026.'],
+    ] },
   // Thirty-two short courses in one: each part has its own page, and lessons are numbered within the part.
   { id: 'problems', prefix: 'problem-', home: 'great-problems.html', gloss: 'problem-glossary.html', open: 'problem-status.html', name: 'Thirty-two great problems', nav: 'Great problems', mini: true,
     desc: 'Thirty-two short courses that explain thirty-two great mathematical problems for which solutions were announced in 2026, without any background.',
@@ -137,7 +151,7 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 const math = s => '<span class="m">' + esc(s)
   .replace(/\^\{([^}]*)\}|\^(\S)/g, (_, a, b) => `⟦${a ?? b}⟧`)
   .replace(/_\{([^}]*)\}|_(\S)/g, (_, a, b) => `⟪${a ?? b}⟫`)
-  .replace(/&(?:amp|lt|gt);|deg|dim|Spec|max|[A-Za-zℓ]/g, c => c.length > 1 ? c : `<i>${c}</i>`)
+  .replace(/&(?:amp|lt|gt);|deg|dim|Spec|max|limsup|lim|log|exp|sin|cos|arg|Res|[A-Za-zℓ]/g, c => c.length > 1 ? c : `<i>${c}</i>`)
   .replace(/-/g, '−').replace(/\*/g, '·')
   .replace(/⟦/g, '<sup>').replace(/⟧/g, '</sup>').replace(/⟪/g, '<sub>').replace(/⟫/g, '</sub>') + '</span>';
 const at = (p, k) => { const l = COURSES.find(c => c.mini).lessons.find(l => +l.part === p && l.k === k); if (!l) throw Error(`no lesson ${p}.${k}`); return l; }; // links such as [text](@4.1)
@@ -213,25 +227,39 @@ const page = ({ title, desc, main, cls = '', scripts = '', course }) => `<!docty
 <link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/style.css"></head>
 <body class="${cls}"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="index.html">Mathify</a><nav aria-label="Site">${course
-  ? `<a href="${course.home}">${course.nav || course.name}</a>${course.pages.map(([f, t]) => `<a href="${f}">${t}</a>`).join('')}` : COURSES.map(c => `<a href="${c.home}">${c.nav || c.name}</a>`).join('')}</nav></header>
+  ? `<a href="${course.home}">${course.nav || course.name}</a>${course.pages.map(([f, t]) => `<a href="${f}">${t}</a>`).join('')}` : `<a href="#courses">Courses</a><a href="great-problems.html">Great problems</a>`}</nav></header>
 ${main}
 <script src="assets/site.js" defer></script>${scripts}</body></html>`;
 const list = (c, cur, brief, only) => c.parts.map(([name, blurb, why], p) => only && only !== p + 1 ? '' : `<section class="part"><div><h${brief ? 2 : 3}>${name}</h${brief ? 2 : 3}>${brief ? '' : `<p>${blurb}</p><p class="partwhy"><strong>Why it matters.</strong> ${why}</p>`}</div>
 <ol>${c.lessons.filter(l => +l.part === p + 1).map(l => `<li value="${l.k}"><a href="${l.slug}.html" data-lesson="${l.slug}"${cur === l.n ? ' aria-current="page"' : ''}><span class="n">${l.k}</span><span class="t">${esc(l.title)}</span>${brief ? '' : `<span class="b">${esc(l.blurb)}</span>`}</a></li>`).join('')}</ol></section>`).join('\n');
 const js = f => `<script src="assets/${f}.js" defer></script>`;
 const low = c => c.nav || c.name.toLowerCase(); // a person's name keeps its capitals
-const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('plot') + js('moduli') : c.id === 'continuum' ? js('plot') + js('infinity') : c.id === 'surfaces' ? js('plot') + js('embed') : c.id === 'knots' ? js('plot') + js('knots') : c.id === 'combinatorics' ? js('plot') + js('tableaux') : c.mini ? js('plot') + js('problems') : ''); // each file builds on the one before
+const figures = c => js('demos') + (c.id === 'geometry' ? '' : js('topology')) + (c.id === 'differential' ? js('curvature') : c.id === 'graphs' ? js('network') : c.id === 'mirzakhani' ? js('plot') + js('moduli') : c.id === 'continuum' ? js('plot') + js('infinity') : c.id === 'surfaces' ? js('plot') + js('embed') : c.id === 'knots' ? js('plot') + js('knots') : c.id === 'combinatorics' ? js('plot') + js('tableaux') : c.id === 'complex' ? js('plot') + js('contour') : c.mini ? js('plot') + js('problems') : ''); // each file builds on the one before
 const start = (c, label) => `<a class="go" href="${c.lessons[0].slug}.html" data-resume="${c.lessons.map(l => l.slug).join(' ')}">${label}</a>`;
 
 fs.rmSync('docs', { recursive: true, force: true });
 fs.cpSync('assets', 'docs/assets', { recursive: true });
 fs.writeFileSync('docs/.nojekyll', '');
-fs.writeFileSync('docs/index.html', page({
-  title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: js('surface') + js('demos') + js('topology') + js('curvature') + js('network') + js('plot') + js('moduli') + js('infinity') + js('embed') + js('knots') + js('tableaux') + js('problems'),
-  desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, algebraic graph theory, the work of Maryam Mirzakhani, the continuum hypothesis, topological graph theory, knot theory, algebraic combinatorics and thirty-two great problems for people who are not mathematicians.',
-  main: `<main id="main"><h1>Deep mathematics, told simply</h1><p class="lead">Free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p>
-<div class="courses">${COURSES.map(c => `<section><div class="surface" ${c.art}></div><h2><a href="${c.home}">${c.name}</a></h2><p>${c.pitch}</p><p class="count">${c.mini ? `${c.parts.length} short courses with ${c.lessons.length / c.parts.length} lessons each` : `${c.lessons.length} lessons, each with a figure to play with`}</p><p>${c.mini ? `<a class="go" href="${c.home}">Choose a problem</a>` : start(c, 'Start with lesson 1')}</p></section>`).join('')}</div>
-<p class="lead">You can take them in any order. If you are unsure, begin with topology, which needs the fewest formulas, or with one of the two courses on graphs, which need only dots and lines, or with knots, which need only a piece of string. If you like puzzles, try algebraic combinatorics, which begins with plain counting. The courses on Maryam Mirzakhani and on the continuum hypothesis explain everything they need on the way. If you only have half an hour, choose one of the thirty-two great problems.</p></main>` }));
+// The front page: two groups, sorted by what you need to begin. The first course of each group is shown large.
+const GROUPS = [
+  ['Begin with string, dots and counting', 'These five start without a single formula. If you are not sure where to begin, begin with topology.', ['topology', 'knots', 'surfaces', 'graphs', 'combinatorics']],
+  ['Begin with a formula', 'It is enough to know what a letter like <em>x</em> stands for. Everything else is explained on the way.', ['complex', 'geometry', 'differential', 'mirzakhani', 'continuum']],
+];
+const EASY = ['friends-and-strangers', 'tiles-without-repetition', 'egyptian-fractions', 'crossing-lines', 'colouring-the-plane', 'riemann-hypothesis'];
+const tile = (id, big) => { const c = COURSES.find(c => c.id === id); return `<section class="tile${big ? ' big' : ''}"><div class="surface" ${c.art}></div><div class="about"><h3><a href="${c.home}">${c.name}</a></h3><p>${c.pitch}</p><p class="count" data-progress="${c.lessons.map(l => l.slug).join(' ')}">${c.lessons.length} lessons</p><p>${big ? start(c, 'Start with lesson 1') : start(c, 'Start with lesson 1').replace('class="go"', 'class="begin"')}</p></div></section>`; };
+{
+  const grouped = GROUPS.flatMap(g => g[2]).sort().join(), full = COURSES.filter(c => !c.mini), mini = COURSES.find(c => c.mini);
+  if (grouped !== full.map(c => c.id).sort().join()) throw Error('every course needs a place on the front page');
+  fs.writeFileSync('docs/index.html', page({
+    title: 'Mathify: advanced mathematics in plain language', cls: 'hub', scripts: ['field', 'surface', 'demos', 'topology', 'curvature', 'network', 'plot', 'moduli', 'infinity', 'embed', 'knots', 'tableaux', 'contour', 'problems'].map(js).join(''),
+    desc: 'Free courses on algebraic geometry, algebraic topology, differential geometry, complex analysis, algebraic graph theory, the work of Maryam Mirzakhani, the continuum hypothesis, topological graph theory, knot theory, algebraic combinatorics and thirty-two great problems for people who are not mathematicians.',
+    main: `<main id="main"><section class="open" data-field><canvas role="img" aria-label="Pink and blue circles that cross at right angles everywhere"></canvas><button type="button" aria-label="First dot. Move it with the arrow keys."></button><button type="button" aria-label="Second dot. Move it with the arrow keys."></button>
+<div class="say"><h1>Deep mathematics, told simply</h1><p>Free courses for curious people. Each starts from almost nothing and climbs, one short lesson at a time, to ideas that mathematicians work on today.</p><p class="first"><a class="go" href="#courses" data-last>Choose a course</a><a href="${mini.home}">I only have half an hour</a></p></div>
+<p class="cap">Drag a yellow dot. Pink and blue always cross at right angles, and <a href="complex-08-no-angle-is-lost.html">this lesson</a> tells you why.</p></section>
+<div id="courses">${GROUPS.map(([name, text, ids]) => `<section class="group"><h2>${name}</h2><p>${text}</p><div class="tiles">${ids.map((id, i) => tile(id, !i)).join('')}</div></section>`).join('')}</div>
+<section class="half"><div class="surface" ${mini.art}></div><div><h2><a href="${mini.home}">${mini.name}</a></h2><p>${mini.pitch}</p><ul>${EASY.map(f => { const p = problems.find(p => p.file === f); if (!p) throw Error('no problem ' + f); return `<li><a href="${p.file}.html">${p.name}</a><span>${p.ask}</span></li>`; }).join('')}</ul><p><a class="go" href="${mini.home}#lessons">See all thirty-two</a></p></div></section>
+<footer><p>Mathify is free and needs no account. Which lessons you have finished is stored only in your browser. The text and the figures are <a href="https://github.com/rostam/mathify">on GitHub</a>.</p></footer></main>` }));
+}
 const stand = (p, i) => `<dl class="stand"><div><dt>What is claimed</dt><dd>${p.claim}</dd></div><div><dt>Computer check</dt><dd>${p.lean}</dd></div><div><dt>People outside</dt><dd>${p.people}</dd></div><div><dt>Still open</dt><dd>${p.open}</dd></div><div><dt>Read more</dt><dd>${p.links.map(([t, u]) => `<a href="${esc(u)}">${t}</a>`).join(', ')}</dd></div></dl>`;
 function miniHomes(c) {
   const of = i => c.lessons.filter(l => +l.part === i + 1), go = i => start({ lessons: of(i) }, 'Start with lesson 1');
